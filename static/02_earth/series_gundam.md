@@ -718,9 +718,10 @@ A mass-produced cruiser that has remained in service through successive rounds o
 
 ##### Other Factions / Civilians
 Colony residents in the Frontier Side, as well as research organizations such as S.N.R.I. (Strategic Naval Research Institute), were also caught up in the conflict.
+
 ##### Space Ark
 Originally a vessel of the Earth Federation Forces, it was later operated by a mixed crew of surviving Federation personnel, civilians, and students. It is a Federation training cruiser built based on the *Clop*-class design. Following the deaths of the regular crew, trainees and civilians—including Seabook and his companions—took over the operation of the ship, which served as the mothership for the Gundam F91.
-• Space Boat / Civilian Transport
+##### Space Boat / Civilian Transport
 Used by residents of the Frontier Side, these are large spacecraft designed for travel between colonies or for evacuation. Many were utilized as escape vessels for refugees fleeing the conflict.
 #### Anaheim Electric 
 
