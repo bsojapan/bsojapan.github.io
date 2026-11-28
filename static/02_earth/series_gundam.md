@@ -677,28 +677,7 @@ Ultimately, Carozzo's daughter Cecily (Berah Ronah), despairing over her father'
 </details>
 
 #### The Cosmo Babylonia (the Crossbone Vanguard / the Buch Concern)
-
-Crossbone Vanguard
-
-A military organization of Cosmo Babylonia, originating from the private army of the Buch Concern. It possessed uniquely designed vessels specialized for colony subjugation and the deployment of mobile suits (MS).
-##### Zamouth Garr-class Flagship/Battleship
-Large vessels that served as fleet flagships for the Crossbone Vanguard; examples include the *Zamouth Garr* and *Zamouth Jess*. They feature a large, ram-like structure at the bow and are capable of carrying a large number of mobile suits.
-##### Zamouth Nada-class
-• Vessel Type: Space Cruiser
-• Overview: A mass-produced, scaled-down version of the *Zamouth Garr* class. These served as the core of the fleet, handling escort duties and playing a central role in colony subjugation operations.
-##### Zamouth Giri-class Space Cruiser
-Along with the *Zamouth Nada* class, this is one of the primary space cruisers of the Crossbone Vanguard. It balances high mobility with effective mobile suit deployment capabilities.
-#### Earth Federation Forces
-Following a long period of peace, the military had become corrupt and hollowed out; it continued to operate vessels whose basic designs remained unchanged since the U.C. 0090s (the era of *Char's Counterattack*).
-##### Clop-class Space Cruiser
-The primary space cruiser of the Federation Forces during this period. The *Space Ark*—the ship boarded by the protagonist Seabook Arno and his companions—is a training ship based on the *Clop* class.
-##### Ra Cailum-class Space Battleship
-The primary battleship (flagship-class) of the Federation Forces' space fleet. It was deployed for the defense of the Frontier Side and as a flagship for reinforcements, but it struggled to keep pace with the high mobility of the Crossbone Vanguard’s new-model mobile suits (such as the Den'an Zon).
-##### Salamis Kai-class Space Cruiser
-A mass-produced cruiser that has remained in service through successive rounds of modernization since the One Year War. While it helped sustain the fleet through sheer numbers, its obsolescence had become quite apparent.
-
-
-#### Crossbone Vanguard
+Crossbone Vanguard. 
 A military organization of Cosmo Babylonia, originating from the private army of the Buch Concern. It possessed uniquely designed vessels specialized for colony subjugation and the deployment of mobile suits (MS).
 ##### Zamouth Garr-class Flagship/Battleship
 Large vessels that served as fleet flagships for the Crossbone Vanguard; examples include the *Zamouth Garr* and *Zamouth Jess*. They feature a large, ram-like structure at the bow and are capable of carrying a large number of mobile suits.
@@ -716,13 +695,14 @@ The primary battleship (flagship-class) of the Federation Forces' space fleet. I
 ##### Salamis Kai-class Space Cruiser
 A mass-produced cruiser that has remained in service through successive rounds of modernization since the One Year War. While it helped sustain the fleet through sheer numbers, its obsolescence had become quite apparent.
 
-##### Other Factions / Civilians
+#### Other Factions / Civilians
 Colony residents in the Frontier Side, as well as research organizations such as S.N.R.I. (Strategic Naval Research Institute), were also caught up in the conflict.
 
 ##### Space Ark
 Originally a vessel of the Earth Federation Forces, it was later operated by a mixed crew of surviving Federation personnel, civilians, and students. It is a Federation training cruiser built based on the *Clop*-class design. Following the deaths of the regular crew, trainees and civilians—including Seabook and his companions—took over the operation of the ship, which served as the mothership for the Gundam F91.
 ##### Space Boat / Civilian Transport
 Used by residents of the Frontier Side, these are large spacecraft designed for travel between colonies or for evacuation. Many were utilized as escape vessels for refugees fleeing the conflict.
+
 #### Anaheim Electric 
 
 ### The Zanscare War 
