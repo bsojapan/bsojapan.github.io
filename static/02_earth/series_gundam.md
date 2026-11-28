@@ -443,7 +443,7 @@ Meanwhile, the asteroid base "Axis"—which had returned from the Jupiter sphere
   
 #### Anti-Earth Union Group (A.E.U.G.)
 ##### Argama-class Assault Cruiser (Flagship: Argama)
-##### Irish class 
+##### Irish-class 
 ##### Salamis-class (Refit)
 #### E.F.F. Titans
 #### E.F.F.
@@ -692,9 +692,23 @@ Ultimately, Carozzo's daughter Cecily (Berah Ronah), despairing over her father'
   
 </details>
 #### Zanscare 
-#####  battleship 
+##### Adrastea-class battleship 
 <details markdown ="1">
   
   <summary>summary</summary> 
 
 </details>
+##### Lysithea-class
+##### Amalthea-class
+##### Callisto-class
+##### Squid-class
+##### Sinope-class
+##### Marilyn-class
+
+##### Battle Bike
+###### Ohtu: A standard, single-rider combat bike used for reconnaissance, communications, and ground combat. 
+###### Kou: An attack-oriented combat bike featuring enhanced weaponry.
+##### Einerad
+A large, single-wheeled armored vehicle (support weapon) that a mobile suit can pilot from within to achieve high-speed movement and engage in combat.
+##### Twinrad
+A heavily armored variant consisting of two Einerads linked together, offering increased stability and greater firepower.
