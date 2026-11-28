@@ -691,6 +691,25 @@ Ultimately, Carozzo's daughter Cecily (Berah Ronah), despairing over her father'
   <summary>Overview of historical events</summary>
   
 </details>
+#### League Militaire
+##### Reinforce Junior – Space Battleship
+A flagship created by combining and modifying the Federation Forces' *Reinforce* and the special-mission ship *Gaunland*.
+##### White Ark – General-Purpose Spacecraft
+A small assault ship/mothership capable of carrying mobile suits.
+##### Squid-class – Space Battleship (Captured Vessel)
+Includes ships such as the *Jeanne d'Arc*, seized from the Zanscare Empire.
+#### Earth Federation Force
+#####	Clop-class Space cruiser 
+The capital ship; the *Leinhorse* is also a ship of this class.
+##### Ra Cailum-class	Space battleship 
+large flagship class; includes vessels such as the *Jeanne d'Arc*
+##### Alexandria-class Space heavy cruiser
+vessels from the earlier Gryps Conflict era that remain in service
+##### Salamis Kai-class	Space cruiser 
+mass-produced, older-model cruiser
+##### Javelin-carrying transport	—	Space transport 
+includes large vessels of unknown class, as well as Columbus Kai-class ships, etc.
+ 
 #### Zanscare 
 ##### Adrastea-class battleship 
 <details markdown ="1">
