@@ -585,6 +585,7 @@ For equipment, the ship features a "grapple boom," which allows for momentum exc
 Commanded by Captain Suberoa Zinnerman, the *Garencieres* was involved in the "Laplace Conflict." Following a battle at the site of the Laplace incident, it recovered the Unicorn Gundam as it descended toward Earth, ultimately making an emergency landing on the planet's surface. The crew later rescued Mineva Lao Zabi from the *Garuda*—an operation that involved traveling to a location specified by the "Laplace Program" and engaging in mobile suit combat—and subsequently broke away from the policies of Full Frontal, the leader of the Sleeves. They later made contact with the *Nahel Argama* in space. The ship was later used as an unmanned, automated decoy and was set to self-destruct during an inspection by the Sleeves.
 Zinnerman later became the captain of the *Garencieres Jr.*, which served the faction loyal to Mineva.
 </details>
+
 #### Anaheim Electronics
 #### Earth Federation Forces / E.F.F.
 
