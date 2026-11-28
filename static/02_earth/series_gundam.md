@@ -98,7 +98,7 @@ On this page, we employ the following categorization:
 - The "Substream" covers supplementary works—such as feature films and OVAs (Original Video Animations)—placed within the context of specific events and time periods.
 - The "Related Stream" encompasses spin-offs, side stories, and works that offer alternative interpretations.
 
-Please note that some works may shift between these categories. Furthermore, this overview does not encompass every single title in the franchise; for instance, it does not include certain game scenarios that have the potential to be adapted into visual media later on.
+Please note that some works may shift between these categories. Furthermore, this overview does not encompass every title in the franchise; for instance, it does not include certain game scenarios that have the potential to be adapted into visual media later on.
 
 We hope this overview proves helpful to you.
 </details>
@@ -189,7 +189,7 @@ The theater of war shifted once again to space. Following intense battles for th
 </details>
   
 #### Earth Federation Forces（E.F.F.）
-##### Pegasus-class / White Base-class Assault Carrier） 
+##### Pegasus-class / White Base-class Assault Carrier
 <details markdown ="1">
   
   <summary>summary</summary> 
@@ -213,13 +213,13 @@ The second ship, *White Base*, entered service first. While on a top-secret miss
 
 
 </details>
-##### sa
+##### Saramis-class
 <details markdown ="1">
   
   <summary>summary</summary> 
 
 </details>
-##### mazeran class 
+##### Magellan-class
 <details markdown ="1">
   
   <summary>summary</summary> 
