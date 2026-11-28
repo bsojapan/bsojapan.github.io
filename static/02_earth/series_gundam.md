@@ -691,6 +691,7 @@ Ultimately, Carozzo's daughter Cecily (Berah Ronah), despairing over her father'
   <summary>Overview of historical events</summary>
   
 </details>
+
 #### League Militaire
 ##### Reinforce Junior – Space Battleship
 A flagship created by combining and modifying the Federation Forces' *Reinforce* and the special-mission ship *Gaunland*.
