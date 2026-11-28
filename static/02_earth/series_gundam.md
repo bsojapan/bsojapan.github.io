@@ -471,7 +471,6 @@ Deployed to Karaba, this vessel was placed in long-term storage following the co
 
 </details>
 
-### The Second N
 ##### Salamis-class (Refit)
 #### E.F.F. Titans
 #### E.F.F.
