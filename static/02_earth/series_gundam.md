@@ -93,7 +93,7 @@ The *Gundam* series is generally categorized into three distinct groups. Over th
 
 On this page, we employ the following categorization:
 
-- Only the works within the "Universal Century" (UC) timeline is covered.
+- Only the works within the "Universal Century" (UC) timeline are covered.
 - The "Mainstream" focuses on the core television series, anchored to the primary timeline.
 - The "Substream" covers supplementary works—such as feature films and OVAs (Original Video Animations)—placed within the context of specific events and time periods.
 - The "Related Stream" encompasses spin-offs, side stories, and works that offer alternative interpretations.
