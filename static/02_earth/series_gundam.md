@@ -456,13 +456,34 @@ This variant features an extended overall length and a comprehensive redesign. I
 - *Nikaya*.
 Deployed to Karaba, this vessel was placed in long-term storage following the conclusion of the First Neo Zeon War. It was subsequently requisitioned and utilized by the Federation Survey Service, an auxiliary agency of the Earth Federation.
 </details>
+##### Nehel Argama-Class 
+<details markdown ="1">
+  
+  <summary>summary</summary> 
 
+</details>
+
+### The Second N
 ##### Irish-class 
+<details markdown ="1">
+  
+  <summary>summary</summary> 
+
+</details>
+
+### The Second N
 ##### Salamis-class (Refit)
 #### E.F.F. Titans
 #### E.F.F.
 #### Axis 
+##### SHIP
+<details markdown ="1">
+  
+  <summary>summary</summary> 
 
+</details>
+
+### The Second N
 ### The First Neo Zeon War
 (U.C.0088.02.29 - 0089.01.17)
 <details markdown ="1">
