@@ -678,6 +678,44 @@ Ultimately, Carozzo's daughter Cecily (Berah Ronah), despairing over her father'
 
 #### The Cosmo Babylonia (the Crossbone Vanguard / the Buch Concern)
 
+Crossbone Vanguard
+
+A military organization of Cosmo Babylonia, originating from the private army of the Buch Concern. It possessed uniquely designed vessels specialized for colony subjugation and the deployment of mobile suits (MS).
+##### Zamouth Garr-class Flagship/Battleship
+Large vessels that served as fleet flagships for the Crossbone Vanguard; examples include the *Zamouth Garr* and *Zamouth Jess*. They feature a large, ram-like structure at the bow and are capable of carrying a large number of mobile suits.
+##### Zamouth Nada-class
+• Vessel Type: Space Cruiser
+• Overview: A mass-produced, scaled-down version of the *Zamouth Garr* class. These served as the core of the fleet, handling escort duties and playing a central role in colony subjugation operations.
+##### Zamouth Giri-class Space Cruiser
+Along with the *Zamouth Nada* class, this is one of the primary space cruisers of the Crossbone Vanguard. It balances high mobility with effective mobile suit deployment capabilities.
+#### Earth Federation Forces
+Following a long period of peace, the military had become corrupt and hollowed out; it continued to operate vessels whose basic designs remained unchanged since the U.C. 0090s (the era of *Char's Counterattack*).
+##### Clop-class Space Cruiser
+The primary space cruiser of the Federation Forces during this period. The *Space Ark*—the ship boarded by the protagonist Seabook Arno and his companions—is a training ship based on the *Clop* class.
+##### Ra Cailum-class Space Battleship
+The primary battleship (flagship-class) of the Federation Forces' space fleet. It was deployed for the defense of the Frontier Side and as a flagship for reinforcements, but it struggled to keep pace with the high mobility of the Crossbone Vanguard’s new-model mobile suits (such as the Den'an Zon).
+##### Salamis Kai-class Space Cruiser
+A mass-produced cruiser that has remained in service through successive rounds of modernization since the One Year War. While it helped sustain the fleet through sheer numbers, its obsolescence had become quite apparent.
+
+
+#### Crossbone Vanguard
+A military organization of Cosmo Babylonia, originating from the private army of the Buch Concern. It possessed uniquely designed vessels specialized for colony subjugation and the deployment of mobile suits (MS).
+##### Zamouth Garr-class Flagship/Battleship
+Large vessels that served as fleet flagships for the Crossbone Vanguard; examples include the *Zamouth Garr* and *Zamouth Jess*. They feature a large, ram-like structure at the bow and are capable of carrying a large number of mobile suits.
+##### Zamouth Nada-class Space Cruiser
+A mass-produced, scaled-down version of the *Zamouth Garr* class. These served as the core of the fleet, handling escort duties and playing a central role in colony subjugation operations.
+##### Zamouth Giri-class Space Cruiser
+Along with the *Zamouth Nada* class, this is one of the primary space cruisers of the Crossbone Vanguard. It balances high mobility with effective mobile suit deployment capabilities.
+
+#### Earth Federation Forces
+Following a long period of peace, the military had become corrupt and hollowed out; it continued to operate vessels whose basic designs remained unchanged since the U.C. 0090s (the era of *Char's Counterattack*).
+##### Clop-class Space Cruiser
+The primary space cruiser of the Federation Forces during this period. The *Space Ark*—the ship boarded by the protagonist Seabook Arno and his companions—is a training ship based on the *Clop* class.
+##### Ra Cailum-class Space Battleship
+The primary battleship (flagship-class) of the Federation Forces' space fleet. It was deployed for the defense of the Frontier Side and as a flagship for reinforcements, but it struggled to keep pace with the high mobility of the Crossbone Vanguard’s new-model mobile suits (such as the Den'an Zon).
+##### Salamis Kai-class Space Cruiser
+A mass-produced cruiser that has remained in service through successive rounds of modernization since the One Year War. While it helped sustain the fleet through sheer numbers, its obsolescence had become quite apparent.
+
 ##### Other Factions / Civilians
 Colony residents in the Frontier Side, as well as research organizations such as S.N.R.I. (Strategic Naval Research Institute), were also caught up in the conflict.
 ##### Space Ark
@@ -706,6 +744,7 @@ A flagship created by combining and modifying the Federation Forces' *Reinforce*
 A small assault ship/mothership capable of carrying mobile suits.
 ##### Squid-class – Space Battleship (Captured Vessel)
 Includes ships such as the *Jeanne d'Arc*, seized from the Zanscare Empire.
+
 #### Earth Federation Force
 #####	Clop-class Space cruiser 
 The capital ship; the *Leinhorse* is also a ship of this class.
