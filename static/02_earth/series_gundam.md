@@ -573,6 +573,18 @@ Ultimately, Banagher reaches the original stone monument containing the Universa
 
 #### Londo Bell
 #### The Sleeves / Neo Zeon Remnants
+##### *Garencieres*-class Camouflaged Cargo Ship
+<details markdown ="1">
+  
+  <summary>summary</summary> 
+
+A cargo ship capable of transporting mobile suits, operated by the "Sleeves." It bears the markings of a civilian company, "Livercona Cargo." The vessel is equipped for atmospheric entry, atmospheric flight, and ascent into space without the need for external boosters. During vertical take-off and landing, the bridge—which features a panoramic, all-encompassing monitor—rotates.
+Other ships of this class include the *Brandamour* and the *Garencieres Jr.*
+For equipment, the ship features a "grapple boom," which allows for momentum exchange via a tether with orbital vessels or other objects during ascent into space. It carries no standard, built-in weaponry; instead, it relies on the armaments of the four mobile suits it carries, as well as external assets like the *Skule* mobile artillery unit.
+
+Commanded by Captain Suberoa Zinnerman, the *Garencieres* was involved in the "Laplace Conflict." Following a battle at the site of the Laplace incident, it recovered the Unicorn Gundam as it descended toward Earth, ultimately making an emergency landing on the planet's surface. The crew later rescued Mineva Lao Zabi from the *Garuda*—an operation that involved traveling to a location specified by the "Laplace Program" and engaging in mobile suit combat—and subsequently broke away from the policies of Full Frontal, the leader of the Sleeves. They later made contact with the *Nahel Argama* in space. The ship was later used as an unmanned, automated decoy and was set to self-destruct during an inspection by the Sleeves.
+Zinnerman later became the captain of the *Garencieres Jr.*, which served the faction loyal to Mineva.
+</details>
 #### Anaheim Electronics
 #### Earth Federation Forces / E.F.F.
 
