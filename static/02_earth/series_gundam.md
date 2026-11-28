@@ -442,28 +442,20 @@ Meanwhile, the asteroid base "Axis"—which had returned from the Jupiter sphere
 </details>
   
 #### Anti-Earth Union Group (A.E.U.G.)
-##### Argama-class Assault Cruiser (Flagship: Argama)
+##### Argama-class Assault Space Cruiser (Flagship: Argama)
 <details markdown ="1">
   
   <summary>summary</summary> 
 
-##### *Argama*-class Assault Space Cruiser
 Manufactured by Anaheim Electronics. It lacks the capability for atmospheric flight. Its design—featuring dual-row catapults and a stowage system for mega-particle cannons—shows the influence of the *Pegasus*-class. It incorporates an extendable, rotating life module and an extendable main deck. The mobile suit (MS) deck utilizes a two-layered structure, including an airtight section, to improve operational efficiency. The vessel boasts powerful thrust, providing excellent acceleration, and is equipped with volute-style thrusters for deceleration. While compact and highly effective for MS operations and maneuvering, it was significantly less heavily armed than the *Pegasus*-class and reportedly had higher production costs; nevertheless, several sister ships were constructed. The design later evolved into the *Irish*-class and the *Nahel Argama*-class.
-
-First ship (nameship): *Argama*.
+- First ship (nameship): *Argama*.
 Served as the flagship for the AEUG during the Gryps Conflict and through the first half of the First Neo Zeon War, before being replaced by the *Nahel Argama*. It underwent refits during the First Neo Zeon War. Its status following the handover of the flagship role—whether it was retired or relegated to rear-echelon support—remains unclear.
-
-Second ship: *Pegasus III*. Operated by the Earth Federation Forces, it was deployed during the Pezun Rebellion as the flagship of "Task Force Alpha," the vanguard unit of the fleet tasked with suppressing the New Desides.
-
-*Argama Kai*-class (modified): *Yuron*.
+- Second ship: *Pegasus III*. Operated by the Earth Federation Forces, it was deployed during the Pezun Rebellion as the flagship of "Task Force Alpha," the vanguard unit of the fleet tasked with suppressing the New Desides.
+- *Argama Kai*-class (modified): *Yuron*.
 This variant features an extended overall length and a comprehensive redesign. It was commissioned after the AEUG General Staff shifted its strategic focus toward countering Neo Zeon.
-
-*Nikaya*.
+- *Nikaya*.
 Deployed to Karaba, this vessel was placed in long-term storage following the conclusion of the First Neo Zeon War. It was subsequently requisitioned and utilized by the Federation Survey Service, an auxiliary agency of the Earth Federation.
 </details>
-
-####
-
 
 ##### Irish-class 
 ##### Salamis-class (Refit)
