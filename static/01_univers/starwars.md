@@ -427,6 +427,10 @@ During the Separatist movement led by Lord Sidious, Chairman of the High Council
 ---
 ## About Starship Manufacturing in Star Wars World
 
+<details markdown ="1">
+   
+   <summary>contents</summary>
+   
 While the "Legends" continuity is now classified as non-canon, its sheer volume of information as of 2025 still vastly outpaces the current Disney "Canon." Of course, as Disney continues to pump out new spin-offs, Canon is expanding rapidly, inevitably leading to contradictions between the two timelines. But honestly, just like in the real world, history is often rewritten depending on who is in power, their perspective, or the oral traditions passed down. This is, after all, a story from a long time ago in a galaxy far, far away.
 
 Here, we’ve woven both threads together to give you a grand overview. Hopefully, the charm of this corporate narrative sparks your curiosity!
@@ -569,6 +573,7 @@ Following the catastrophic collapse of the Empire at the Battle of Endor, the Du
 With their freedom restored, they immediately revived the legendary "Duros Space Manufacturing" brand. Though exhausted by years of Imperial oppression, their engineering genius and passion for the stars remained completely intact. Backed by the newly formed New Republic government, DSM officially re-established its ancient, tens-of-thousands-of-years-old alliance with the liberated Corellian Engineering Corporation (CEC). Together, they began co-developing next-generation cargo haulers to heal the galaxy’s broken trade routes, alongside brand-new capital ships for the New Republic Defense Fleet, marking a triumphant return to the galactic stage.
 
 [return](#index)
+</details>
 
 ---
 ## About Planets in Star Wars world
@@ -585,7 +590,10 @@ https://64.media.tumblr.com/be321fd6de5abb057ca417590fd558ab/2500a2af89d56293-9f
 
 
 Now, Let's go for Virtual Galactic Drive.
-
+<details markdown ="1">
+   
+   <summary>contents</summary>
+   
 ### The Prequel Trilogy (Episodes I?III)
 
 #### Episode I: The Phantom Menace
@@ -738,10 +746,15 @@ A peaceful Mid Rim world located at the terminus of the Great Grain Run, and the
 A vibrant agricultural planet located in the Expansion Region along the Corellian Trade Spine. It is the homeworld of the gentle, three-eyed Gran species. Blessed with endless, rolling prairies and fertile farmlands, Kinyen acts as a major breadbasket for the galaxy. During the Imperial era, its peaceful population suffered a horrific massacre when the Empire brutally cracked down on localized resistance.
 
 [return](#index)
+</details>
 
 ---
 ## The Midi-chlorians in Star Wars world
 
+<details markdown ="1">
+   
+   <summary>contents</summary>
+   
 Midi-chlorians?they’re those microscopic life-forms that act as a link between living beings and the Force.
 While their introduction stirred up quite a debate among fans, they made their official, canonical debut right there in the dialogue of Episode I.
 If we take a closer look at how they fit into the lore, it actually opens up a whole new way to enjoy the history of the Star Wars galaxy!
@@ -769,7 +782,7 @@ Around 25,000 BBY, in a galaxy free from the Rakata, individuals guided by the F
 Their early philosophers began listening to the cosmic will of the "Living Force," forming a philosophy of living in harmony with it. They believed that Tython’s two moons, Ashla and Bogan, triggered storms and earthquakes whenever the midi-chlorians reacted to the emotional states of the inhabitants.
 
 Later on, they moved from the chaotic Deep Core to the stable Outer Rim world of Ossus. There, they built the Great Library and aligned themselves with the Galactic Republic's vision of peace and freedom.
-
+</details>
 
 [return](#index)
 
