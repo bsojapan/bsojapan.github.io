@@ -150,7 +150,7 @@ The fragile mirror was destroyed, leading to a collapse caused by kinematic inst
   
   <summary>summary</summary> 
   
-  The Salamis-class Space Security Boat was an early space patrol vessel operated by the Earth Federation Forces around Universal Century 0001. Unlike its much larger cruiser descendants used during the One Year War, this original model was a compact, unarmored craft resembling modern space station modules, featuring an exposed truss frame and large solar panels. Designed primarily for orbital security and perimeter defense rather than fleet-to-fleet combat, it deployed remote-controlled dolone laser satellites to form an automated defense network around key facilities such as the Prime Minister's Official Residence, Laplace.
+  The Salamis-class Space Security Boat was an early space patrol vessel operated by the Earth Federation Forces around Universal Century 0001. Unlike its much larger cruiser descendants used during the One Year War, this original model was a compact, unarmored craft resembling modern space station modules, featuring an exposed truss frame and large solar panels. Designed primarily for orbital security and perimeter defense rather than fleet-to-fleet combat, it deployed remote-controlled drone laser satellites to form an automated defense network around key facilities such as the Prime Minister's Official Residence, Laplace.
 
 The entire fleet was lost after being caught up in the collapse of Laplace.
 </details>
@@ -221,7 +221,7 @@ The second ship, *White Base*, entered service first. While on a top-secret miss
 
 
 </details>
-##### Saramis-class
+##### Salamis-class
 <details markdown ="1">
   
   <summary>summary</summary> 
@@ -275,7 +275,7 @@ Underwent modernization prior to the outbreak of war: engines were replaced with
   
   <summary>summary</summary> 
 
-July, U.C. 0075
+U.C. 007507
 Designed from the ground up as the first-ever mothership intended for mobile suit operations. It entered service in tandem with the rollout of the Zaku I and became the mainstay of the Zeon mobile fleet.
 </details>
 
@@ -284,7 +284,7 @@ Designed from the ground up as the first-ever mothership intended for mobile sui
   
   <summary>summary</summary> 
 
-July, U.C. 0076
+U.C. 007607
 A purpose-built, large-scale space battleship, constructed to serve as a fleet flagship for the Zabi family and others. With the arrival of this class, the Chivvay-class relinquished its status as a battleship.
 </details>
 
@@ -446,7 +446,7 @@ New type ship/similar type ship
   
 The Gryps Conflict began when the new Gundam Mk-II mobile suit was seized at "Green Noah 1"—a facility in Side 7 where the original Gundam had undergone final assembly during the One Year War (and which the Titans referred to by the codename "Gryps 1"). Kamille Bidan, the son of the unit's designers, stole the Mk-II (Unit 3) and joined the Anti-Earth Union Group (AEUG); the other two units were also captured by the AEUG.
 
-After delivering Units 1 and 2 to their sponsor, Anaheim Electronics, in the lunar city of Amman, the AEUG rendezvoused with the reinforcements ship *Radish* in space. A fleet centered on the flagship *Argama* then descended to Earth to attack the Earth Federation headquarters at Jaburo, though they barely managed to escape a nuclear self-destruct trap set by the Titans.
+After delivering Units 1 and 2 to their sponsor, Anaheim Electronics, in the lunar city of Amman, the AEUG rendezvoused with the reinforcements ship *Radish* in space. A fleet centered on the flagship *Argama* then MS units descended to Earth to attack the Earth Federation headquarters at Jaburo, though they barely managed to escape a nuclear self-destruct trap set by the Titans.
 
 Meanwhile, the asteroid base "Axis"—which had returned from the Jupiter sphere with designs on seizing control of the Earth sphere—intervened, with Haman Karn positioning Mineva, the last surviving heir of the Zabi family, as a figurehead. A three-way struggle ensued between the AEUG (now fielding the new Zeta Gundam), the Titans, and Axis, centered around the "Gryps 2" colony laser. Finding themselves at a disadvantage, the AEUG fired the colony laser at the Titans' fleet. The resulting strike destroyed the Titans, wiping out both their leadership and their fleet. However, the AEUG also suffered heavy losses, including the *Radish* and many of their ace pilots. The conflict ultimately concluded with Axis—which had effectively preserved its military strength—emerging as the new dominant power.
 </details>
@@ -521,13 +521,13 @@ Deployed to Karaba, this vessel was placed in long-term storage following the co
 </details>
 
 #### Anti-Earth Union Group (A.E.U.G.)
-##### Space Battleship *Nehel Argama* 
+##### Space Battleship *Nahel Argama* 
 <details markdown ="1">
   
   <summary>summary</summary> 
 
 Constructed at the Anaheim Electronics Granada plant, this vessel is a one-of-a-kind ship. It was designed as the new flagship for the AEUG, specifically to counter the Axis forces (later known as Neo Zeon) led by Haman Karn. Its mobile suit (MS) operational capabilities were significantly enhanced through the addition of five catapults and a dedicated rear landing deck. The *Argama*'s original shortcomings in weaponry were also addressed, with the new systems supporting remote operation from the bridge and other stations. The ship also incorporates a gravity-controlled residential section. During the final stages of the First Neo Zeon War, it served as a flagship, providing operational support to the main MS squadrons.
-Following the war, the ship was transferred to the Earth Federation’s independent mobile fleet, "Londo Bell," serving as its flagship until the *Ra Cailum* entered service in U.C. 0092. Subsequently, under the command of Captain Otto, it was assigned to independent, single-ship operations. In May U.C. 0090—during post-war efforts to hunt down remnants of the Zeon forces—the ship engaged with a faction of former Haman-loyalists (the Danji-Dan faction). It sustained heavy damage to its propulsion systems and other components, forcing a retreat to the lunar city of Amman, where it underwent repairs sufficient only to restore basic functionality. In U.C. 0093, the ship underwent a comprehensive modernization and upgrade program, being reclassified as an assault landing ship. This refit included a 30% increase in MS capacity, the enhancement and reconfiguration of its armament, and the standardization of parts and modules with the *Clap*-class, which helped resolve ongoing maintenance issues. Consequently, the ship did not participate in the Second Neo Zeon War. During the "Laplace Conflict" in U.C. 0096, the ship’s port-side catapult deck was severely damaged during the battle at Industrial 7, though it still managed to provide support to Banagher. Given the extent of the damage, it is possible that the vessel was abandoned shortly thereafter.
+Following the war, the ship was transferred to the Earth Federation’s independent mobile fleet, "Londo Bell," serving as its flagship until the *Ra Cailum* entered service in U.C. 0092. Subsequently, under the command of Captain Otto, it was assigned to independent, single-ship operations. In May U.C. 0090—during post-war efforts to hunt down remnants of the Zeon forces—the ship engaged with a faction of former Haman-loyalists (the Danji-Dan faction). It sustained heavy damage to its propulsion systems and other components, forcing a retreat to the lunar city of Amman, where it underwent repairs sufficient only to restore basic functionality. In U.C. 0093, the ship underwent a comprehensive modernization and upgrade program, being reclassified as an assault landing ship. This refit included a 30% increase in MS capacity, the enhancement and reconfiguration of its armament, and the standardization of parts and modules with the *Clop*-class, which helped resolve ongoing maintenance issues. Consequently, the ship did not participate in the Second Neo Zeon War. During the "Laplace Conflict" in U.C. 0096, the ship’s port-side catapult deck was severely damaged during the battle at Industrial 7, though it still managed to provide support to Banagher. Given the extent of the damage, it is possible that the vessel was abandoned shortly thereafter.
 </details>
 
 #### Earth Federation Forces/ E.F.F.
@@ -777,7 +777,7 @@ Used by residents of the Frontier Side, these are large spacecraft designed for 
 ---
 
 ### The Zanscare War 
-(U.C.0153.04.05 - 0153.06.23)
+(U.C.0149.0x.0x - 0153.06.23)
 <details markdown ="1">
   
   <summary>related works</summary>
@@ -795,11 +795,11 @@ A flagship created by combining and modifying the Federation Forces' *Reinforce*
 ##### White Ark – General-Purpose Spacecraft
 A small assault ship/mothership capable of carrying mobile suits.
 ##### Squid-class – Space Battleship (Captured Vessel)
-Includes ships such as the *Jeanne d'Arc*, seized from the Zanscare Empire.
+Includes seized from the Zanscare Empire.
 
 #### Earth Federation Force
 #####	Clop-class Space cruiser 
-The capital ship; the *Leinhorse* is also a ship of this class.
+The capital ship; the *Reinforce* is also a ship of this class.
 ##### Ra Cailum-class	Space battleship 
 large flagship class; includes vessels such as the *Jeanne d'Arc*
 ##### Alexandria-class Space heavy cruiser
