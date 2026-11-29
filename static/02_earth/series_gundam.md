@@ -103,7 +103,11 @@ Please note that some works may shift between these categories. Furthermore, thi
 We hope this overview proves helpful to you.
 </details>
 
+---
+
 ## Vehicles
+
+---
 
 ### The Laplace Incident (Terrorist Attack)
 (U.C. 0001.01.01)
@@ -148,6 +152,8 @@ The fragile mirror was destroyed, leading to a collapse caused by kinematic inst
 
 The entire fleet was lost after being caught up in the collapse of Laplace.
 </details>
+
+---
 
 ### The One Year War 
 (U.C. 0079.01.03-0080.01.01)
@@ -302,6 +308,7 @@ An ultra-large space carrier capable of housing anywhere from several dozen to o
 A large transport vessel developed as a successor to the aging Papua-class.
 </details>
 
+---
 
 ### The Delaz Conflict  
 (U.C.0083.10.13 - 0083.11.13) 
@@ -405,6 +412,7 @@ New type ship/similar type ship
 
 </details>
 
+---
 
 ### The Gryps Conflict
 (U.C.0087.03.02 - 0088.02.22)
@@ -475,6 +483,8 @@ Deployed to Karaba, this vessel was placed in long-term storage following the co
 
 </details>
 
+---
+
 ### The First Neo Zeon War
 (U.C.0088.02.29 - 0089.01.17)
 <details markdown ="1">
@@ -526,6 +536,8 @@ Following the war, the ship was transferred to the Earth Federation’s independ
 
 </details>
 
+---
+
 ### The Second Neo Zeon War
 (U.C.0093.03.03 - 0093.03.12)
 <details markdown ="1">
@@ -558,6 +570,8 @@ Following the war, the ship was transferred to the Earth Federation’s independ
 #### Neo Zeon / Char's Neo Zeon / The Reborn Neo Zeon by Char Aznable.
 #### Londo Bell
 #### Earth Federation Forces / E.F.F.
+
+---
 
 ### The Laplace Conflict
 (U.C.0096.04.07-0096.05.04)
@@ -624,6 +638,7 @@ Zinnerman later became the captain of the *Garencieres Jr.*, which served the fa
 #### Anaheim Electronics
 #### Earth Federation Forces / E.F.F.
 
+---
 
 ### The Mafty Uprising
 (U.C.0105.04.19 - 0105.04.26)
@@ -671,6 +686,8 @@ Having lost the capacity for new production, space entered a period of technolog
 As existing nations and public institutions fell into complete dysfunction, the foundation of the era shifted toward voluntary organizations led by private individuals, pioneered by groups such as the Space Pirates Crossbone Vanguard and the League Militaire. In this age of turmoil and regression, it was no longer regular state armies or public infrastructure, but rather private transporters—exemplified by Muteki Transport—and networks of determined individuals that emerged as the new protagonists, sustaining the lifelines of fragmented humanity and civilization.
 </details>
 
+---
+
 ### The First and Second Oldsmobile Campaign 
 (U.C.0120.10.27 - 0121.03.16)/(U.C.0121.09.29 - 0122.12)
 
@@ -702,6 +719,8 @@ In October 0120, they attacked the Earth Federation Forces (EFF) transport ship 
 
 Following the war, the "Jupiter Phantom"—a remnant force from the Jovian region that had withdrawn its remaining troops and Earth-sphere units—sought to make a comeback. In 0122, they launched the "Second Oldsmobile Campaign," plotting to drop meteorites onto Earth using a mass driver in Epsilon city on moon they had seized on the Moon("Second Operation Tears of Water Heaven" or "Second Operation Varuna's Tears"). However, they were annihilated by forces including the Earth Federation's "Fastest Formula" unit, resulting in the total eradication of the Oldsmobile faction.
 </details>
+
+---
 
 ### The Cosmo Babylonia War
 (U.C.0123.03.16 - 0123.03.30)
@@ -752,6 +771,8 @@ Originally a vessel of the Earth Federation Forces, it was later operated by a m
 Used by residents of the Frontier Side, these are large spacecraft designed for travel between colonies or for evacuation. Many were utilized as escape vessels for refugees fleeing the conflict.
 
 #### Anaheim Electric 
+
+---
 
 ### The Zanscare War 
 (U.C.0153.04.05 - 0153.06.23)
