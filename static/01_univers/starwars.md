@@ -97,6 +97,10 @@ Afterward, it participated in the Battle of Hoth, the pursuit of the Millennium 
 {% endcapture %}
 {% include multitile.html data=my_tiles size="150" %}
 
+<details>
+   
+   <summary>contents</summary>
+   
 A Corellian Engineering CR90 corvette, also known as the Corellian corvette or Blockade runner, operated by the Organa royal family of the planet Alderaan as a Senate diplomatic vessel. Due to its modular design, it was easy to modify various parts for different purposes. Equipped with 11 Koniex F-31 sublight engines, two medium turbolasers, and four light turbolasers as standard, it was a small, high-speed light capital ship, making it widely used by both military and civilian forces. Although it blended in with many similar ships, the Empire marked it as being used by the Rebel Alliance.
 
 A corvette firing it's weapons backwards flies away over a brown planet. The first spaceship in the opening sequence.
@@ -106,15 +110,23 @@ Princess Leia Organa's support for the Rebel Alliance was an open secret and was
 The Tantive IV, captured near Tatooine, was reported by the Empire as a meteorite impact accident due to its uncontrollable nature, and information about any survivors was covered up. Later (before Star Wars: The Rise of Skywalker), the Tantive IV, left abandoned in the outskirts, was repaired and secretly returned to Leia. After being used as a Resistance communications base and power generator, it participated in the Battle of Exegol, but was apparently rendered uncontrollable by Palpatine's powerful Force lightning and crashed to the surface, ending its history.
 
 [return](#index)
+</details> 
+
 ##### Sandcrawler
 {% capture my_tiles %}
 https://64.media.tumblr.com/42ba56d7039336adec48d60a0c61465c/7a6998eec64f6f75-53/s2048x3072/8440b0d84bcfdf24c7a2c5042418fab377ee0ec8.jpg?w=400|https://www.tumblr.com/webcateyes/817093428872658944/originally-these-ore-transport-vehicles-were?source=share
 {% endcapture %}
 {% include multitile.html data=my_tiles size="150" %}
 
+<details>
+   
+   <summary>contents</summary>
+   
 The Sandcrowler was a digercrowler built as massive mobile mining and smelting facilities brought to the sandy planet Tatooine by the Corellia Mining Corporation. It was 40m long and 20m tall. This is twice the length of the Imperial AT-AT and almost the same height. Later, it was discovered that there were no mineral resources underground but on the surface, and the digercrowler was discarded. The Java people reused them, using them as a scrap collection and recycling workshop, a mobile shop, and a dwelling. The Java people also use them on Arvala-7, which has a similar environment. The interior is divided into several layers (5-6 layers), and opening the front door creates a huge ramp, allowing a view of the interior. It is equipped with eight tracks. Powered by a robust fusion reactor, it was capable of reliable operation. It was also equipped with a magnetic suction tube for scrap collection.
 
 [return](#index)
+</details>
+   
 ##### Corellian Engineering Corporation YT-1300  cargo ship "Millennium Falcon"
 {% capture my_tiles %}
 https://64.media.tumblr.com/0ea066f495e609530ccdcb4e5ecded74/9d2b855d852680e6-f7/s2048x3072/624d807c08832bb0a2f34cf43981a0217825e46e.jpg?w=400|https://www.tumblr.com/webcateyes/817291902808375296
