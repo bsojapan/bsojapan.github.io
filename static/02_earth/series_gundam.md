@@ -88,6 +88,8 @@ To assist newcomers, this site provides a bold, simplified introduction to the f
 
 The *Gundam* series is generally categorized into three distinct groups. Over the course of the franchise’s expansion, content has been tailored not only for core fans but also for children, women, and a global audience. Given that these works cannot be neatly organized from a single perspective, this site focuses primarily on the main television series, presenting them as a cohesive history. We also embrace conflicting interpretations by framing them as multiple, valid historical viewpoints. It is worth noting that recent official announcements have also moved toward a simplified classification of the works.
 
+One of the appeals of the original *Gundam* series may be that it successfully manifested a "paradigm shift"—the introduction of mobile suits—within the realm of science fiction, much like the historical shifts seen during World War II. Perhaps the key lies in the fact that the escalation in power is not merely a case of "power creep," but is instead built upon a foundational paradigm shift.
+Subsequent entries in the franchise have continued to depict technological innovations—from Newtypes, Psycho Gundams, psycho-mu weaponry, and cyber-enhanced humans to Psycho-Frames, miniaturized mobile suits, and GN particles. Yet, arguably, none of these represent a paradigm shift as intuitively clear to a general audience as the initial arrival of the mobile suit. We may well be approaching a time when concepts like the remote operation of mobile suits, "wingman" systems, and the deployment of massive, specialized mobile armors—reminiscent of the Big-Zam—become a reality.
 
 #### Categories for works in this page
 
