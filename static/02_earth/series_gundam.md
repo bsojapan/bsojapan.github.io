@@ -456,15 +456,6 @@ This variant features an extended overall length and a comprehensive redesign. I
 - *Nikaya*.
 Deployed to Karaba, this vessel was placed in long-term storage following the conclusion of the First Neo Zeon War. It was subsequently requisitioned and utilized by the Federation Survey Service, an auxiliary agency of the Earth Federation.
 </details>
-##### Nehel Argama-Class 
-<details markdown ="1">
-  
-  <summary>summary</summary> 
-
-##### Space Battleship *Nehel Argama*
-Constructed at the Anaheim Electronics Granada plant, this vessel is a one-of-a-kind ship. It was designed as the new flagship for the AEUG, specifically to counter the Axis forces (later known as Neo Zeon) led by Haman Karn. Its mobile suit (MS) operational capabilities were significantly enhanced through the addition of five catapults and a dedicated rear landing deck. The *Argama*'s original shortcomings in weaponry were also addressed, with the new systems supporting remote operation from the bridge and other stations. The ship also incorporates a gravity-controlled residential section. During the final stages of the First Neo Zeon War, it served as a flagship, providing operational support to the main MS squadrons.
-Following the war, the ship was transferred to the Earth Federation’s independent mobile fleet, "Londo Bell," serving as its flagship until the *Ra Cailum* entered service in U.C. 0092. Subsequently, under the command of Captain Otto, it was assigned to independent, single-ship operations. In May U.C. 0090—during post-war efforts to hunt down remnants of the Zeon forces—the ship engaged with a faction of former Haman-loyalists (the Danji-Dan faction). It sustained heavy damage to its propulsion systems and other components, forcing a retreat to the lunar city of Amman, where it underwent repairs sufficient only to restore basic functionality. In U.C. 0093, the ship underwent a comprehensive modernization and upgrade program, being reclassified as an assault landing ship. This refit included a 30% increase in MS capacity, the enhancement and reconfiguration of its armament, and the standardization of parts and modules with the *Clap*-class, which helped resolve ongoing maintenance issues. Consequently, the ship did not participate in the Second Neo Zeon War. During the "Laplace Conflict" in U.C. 0096, the ship’s port-side catapult deck was severely damaged during the battle at Industrial 7, though it still managed to provide support to Banagher. Given the extent of the damage, it is possible that the vessel was abandoned shortly thereafter.
-</details>
 
 ##### Irish-class 
 <details markdown ="1">
@@ -484,7 +475,6 @@ Following the war, the ship was transferred to the Earth Federation’s independ
 
 </details>
 
-### The Second N
 ### The First Neo Zeon War
 (U.C.0088.02.29 - 0089.01.17)
 <details markdown ="1">
@@ -519,6 +509,15 @@ Following the war, the ship was transferred to the Earth Federation’s independ
 </details>
 
 #### Anti-Earth Union Group (A.E.U.G.)
+##### Space Battleship *Nehel Argama* 
+<details markdown ="1">
+  
+  <summary>summary</summary> 
+
+Constructed at the Anaheim Electronics Granada plant, this vessel is a one-of-a-kind ship. It was designed as the new flagship for the AEUG, specifically to counter the Axis forces (later known as Neo Zeon) led by Haman Karn. Its mobile suit (MS) operational capabilities were significantly enhanced through the addition of five catapults and a dedicated rear landing deck. The *Argama*'s original shortcomings in weaponry were also addressed, with the new systems supporting remote operation from the bridge and other stations. The ship also incorporates a gravity-controlled residential section. During the final stages of the First Neo Zeon War, it served as a flagship, providing operational support to the main MS squadrons.
+Following the war, the ship was transferred to the Earth Federation’s independent mobile fleet, "Londo Bell," serving as its flagship until the *Ra Cailum* entered service in U.C. 0092. Subsequently, under the command of Captain Otto, it was assigned to independent, single-ship operations. In May U.C. 0090—during post-war efforts to hunt down remnants of the Zeon forces—the ship engaged with a faction of former Haman-loyalists (the Danji-Dan faction). It sustained heavy damage to its propulsion systems and other components, forcing a retreat to the lunar city of Amman, where it underwent repairs sufficient only to restore basic functionality. In U.C. 0093, the ship underwent a comprehensive modernization and upgrade program, being reclassified as an assault landing ship. This refit included a 30% increase in MS capacity, the enhancement and reconfiguration of its armament, and the standardization of parts and modules with the *Clap*-class, which helped resolve ongoing maintenance issues. Consequently, the ship did not participate in the Second Neo Zeon War. During the "Laplace Conflict" in U.C. 0096, the ship’s port-side catapult deck was severely damaged during the battle at Industrial 7, though it still managed to provide support to Banagher. Given the extent of the damage, it is possible that the vessel was abandoned shortly thereafter.
+</details>
+
 #### Earth Federation Forces/ E.F.F.
 ##### ship
 <details markdown ="1">
