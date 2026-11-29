@@ -832,7 +832,14 @@ includes large vessels of unknown class, as well as Columbus Kai-class ships, et
   
   <summary>summary</summary> 
 
+- Adrastea (Ship 1)
+The flagship of the Motorad Fleet (commanded by Duker Iq). In early June, during a decisive battle in the North American desert (near the Lup-la-Ge base), the ship sustained heavy damage to its bridge area following a desperate, suicidal ramming attack by Oliver Inoe’s V2 Core Fighter. Shortly thereafter, it was struck by an attack from Uso’s V2 Gundam (utilizing its "Wings of Light") and subsequently exploded and sank.
+- Lasteo (Ship 2)
+A sister ship serving as an escort (commanded by Cronicle Asher). Shortly after the sinking of the Adrastea—or perhaps during the ongoing, intense engagement—it was also destroyed by the V2 Gundam’s "Wings of Light" and concentrated fire from ground forces. This marked the total annihilation of the Motorad Fleet that had descended to Earth (Cronicle Asher managed to escape and return to space).
+- Gaunland
+- Le Sillon
 </details>
+
 ##### Lysithea-class
 ##### Amalthea-class
 ##### Callisto-class
