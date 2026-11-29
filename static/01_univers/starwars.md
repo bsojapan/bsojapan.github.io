@@ -53,12 +53,16 @@ Generally speaking, the exterior design of the vehicles changes in the two older
 Star Wars is composed of three trilogies. In order of release, they are the Original Trilogy (Classic Trilogy), the Prequel Trilogy, and the Sequel Trilogy.
 
 ### The Original Trilogy
-
+<details>
+   
+   <summary>contents</summary>
+   
 While the timeline may be slightly out of order in terms of in-universe chronology, George Lucas's Star Wars saga begins with Episode IV: A New Hope. Princess Leia, having escaped from another battlefield with the crucial schematics, is captured by Darth Vader and taken to the Empire's new superweapon, the planet-destroying Death Star. After the escaped droids are dispatched with their message, Luke Skywalker joins the fight. The Empire's plan to destroy Yavin 4, where the Rebel base is located, with the Death Star sees the Alliance retaliating against Imperial arrogance. Ultimately, the Empire's overconfidence in their own strength leads to the loss of the Death Star and key Imperial officers.
 
 Star Wars Episode V: The Empire Strikes Back begins with the Battle of Hoth (the evacuation from Echo Base). The Empire launches a full-scale counterattack, finally discovering the Rebel hidden outpost. The Rebel Alliance uses the V-150 Planet Defender ion cannon installed at Echo Base to temporarily neutralize the Galactic Empire's Imperial-class Star Destroyer, allowing their transports to escape. Despite this, the Rebels are scattered in defeat. Later, through Darth Vader's machinations on Cloud City, Han Solo is carbon-frozen and Leia is captured.
 
 In Star Wars Episode VI: Return of the Jedi, following his defeat at Cloud City, Luke heads to Tatooine to rescue Han Solo and his friends, before returning to Dagobah to receive his final training from Yoda. Meanwhile, the Empire was constructing an even more powerful Death Star II in orbit around the forest moon of the giant gas planet Endor. The Rebels attempt to destroy the Death Star II before its completion based on stolen data; however, this is a trap set by the Emperor. While the battle station was indeed unfinished, its primary weapon, the superlaser, was already fully operational.With the help of Solo and the native Ewoks, they destroy the shield generator on the forest moon. Around that time, Luke and Vader were locked in a fierce lightsaber duel on the Death Star. Upon seeing the Sith Lord trying to lure Luke to the dark side of the Force, Darth Vader has a change of heart. Redeemed as Anakin Skywalker, he throws the Emperor down the reactor shaft to save Luke, and the Dark Lord's physical body is annihilated by the surging energy.
+</details>
 
 #### Star Wars Episode IV: - A New Hope
 
@@ -73,6 +77,10 @@ https://64.media.tumblr.com/63ed95980a1d0c62edf1113ee505e6ce/0c6a77b33d657da2-2c
 {% endcapture %}
 {% include multitile.html data=my_tiles size="150" %}
 
+<details>
+   
+   <summary>contents</summary>
+   
 The colossal battleship that graced the opening scene. The flagship of the 501st Legion, directly under Supreme Commander Darth Vader, it measured 1600 meters in length. The Devastator was one of the last and most advanced Imperial I-class battleships, boasting cutting-edge improvements to its special weapons systems, giving it performance equal to, or even exceeding, that of other battleships of the time (Imperial II-class). Equipped with 60 turbolaser cannons and tractor beam generators, it carried tens of thousands of assault stormtroopers and numerous TIE fighters. It demonstrated incredible power in planetary conquest and maintaining order.
 
 The Devastator arrived at the end of the Battle of Scarif, attempting to neutralize the Rebel flagship, the Profundity, and prevent the leak of design data. However, by a narrow margin, Princess Leia's Tantive IV, along with the Profundity's recently received blueprints, escaped via hyperspace. Lord Vader quickly returned to his ship, and the Devastator pursued.
@@ -82,7 +90,8 @@ In the opening scene of the first Star Wars film, it completely swallowed and ca
 Afterward, it participated in the Battle of Hoth, the pursuit of the Millennium Falcon, and numerous other battles, but was shot down and severely damaged under heavy fire during the Battle of Endor.
 
 [return](#index)
-
+</details>
+  
 ##### Corellian Engineering Corporation CR90 Corvette "Tantive IV"
 {% capture my_tiles %}https://64.media.tumblr.com/267e9921fe567ac14e3097f5f0fec4f7/53fbd28bc797d5de-88/s2048x3072/33d0591a149ecd632fecb413210f1a447c31cccc.jpg?w=400|https://www.tumblr.com/webcateyes/817126283415781376
 {% endcapture %}
