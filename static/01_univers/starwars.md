@@ -267,6 +267,10 @@ https://64.media.tumblr.com/a50ad468a387d83d4522270e6cc0f3a3/412fe14017969837-c8
 {% endcapture %}
 {% include multitile.html data=my_tiles size="150" %}
 
+<details markdown ="1">
+   
+   <summary>contents</summary>
+   
 The AT-AT (All Terrain Armored Transport) was developed by Kuat Drive Yards (KDY) under Imperial orders, with its origins tracing back to the late stages of the Clone Wars. 
 The early prototype (AT-AT/P) was remarkably massive, measuring over 31 meters in height, but the modernized mass-production models deployed during the Galactic Civil War were scaled down to a more practical height of 22.5 meters. 
 During the First Order era, the military legacy evolved into a heavily augmented successor known as the AT-M6.
@@ -277,17 +281,25 @@ The main troop compartment (torso) carries speeder bikes and a platoon of ground
 While its heavy plating makes it nearly impervious to conventional weapons, the movable leg mechanisms are vulnerable to being tripped by tow cables, and the flexible neck remains a primary structural weak point. However, due to their terrifying battlefield presence, operations utilizing AT-ATs are usually deemed highly successful even if tactical losses are incurred.
 
 [return](#index)
+</details>
+
 ##### AT-ST
 {% capture my_tiles %}
 https://64.media.tumblr.com/a50ad468a387d83d4522270e6cc0f3a3/412fe14017969837-c8/s2048x3072/1658b70f1055af7347cede3d4c27af071c489d6c.jpg?w=400|https://www.tumblr.com/webcateyes/817213628178644992
 {% endcapture %}
 {% include multitile.html data=my_tiles size="150" %}
 
-The AT-ST is an all-terrain scout transporter. Its prototype appeared during the Clone Wars and it is one of the Empire's main ground combat weapons. It is bipedal and capable of traveling at 100 km/h. It has a crew of two: a pilot and a gunner. It is equipped with a medium-sized twin blaster, light blasters in the left and right pods, and concussion grenade launchers.
+<details markdown ="1">
+   
+   <summary>contents</summary>
+   
+   The AT-ST is an all-terrain scout transporter. Its prototype appeared during the Clone Wars and it is one of the Empire's main ground combat weapons. It is bipedal and capable of traveling at 100 km/h. It has a crew of two: a pilot and a gunner. It is equipped with a medium-sized twin blaster, light blasters in the left and right pods, and concussion grenade launchers.
 
 During the Battle of Hoth, it guarded the legs of the large ground combat weapon, the AT-AT. During the Battle of Endor, it guarded the entrance to the second Death Star's shield generator with overwhelming firepower. However, it was thrown into disarray by a log attack by the native Ewoks, who opened the hatch and hijacked it.
 
 [return](#index)
+</details>
+
 ##### Snowspeeder
 
 {% capture my_tiles %}
@@ -295,18 +307,28 @@ https://64.media.tumblr.com/b5fdc61963f197cbc1062abec57aaaba/69c8eaddad5ffc56-ec
 {% endcapture %}
 {% include multitile.html data=my_tiles size="150" %}
 
-The Incom Corporation's T-47 Airspeeder is a low-altitude speeder that levitates using a repulsor coil, an anti-gravity device that depends on its distance from the ground. Its high-power generator and high-thrust ion thrusters allowed for user modifications through its modular design.
+<details markdown ="1">
+   
+   <summary>contents</summary>
+   
+   The Incom Corporation's T-47 Airspeeder is a low-altitude speeder that levitates using a repulsor coil, an anti-gravity device that depends on its distance from the ground. Its high-power generator and high-thrust ion thrusters allowed for user modifications through its modular design.
 
 The Rebel Alliance's Snowspeeder was based on the T-47, adapted for the cold climate of their base at Hoth, and featured two laser cannons mounted on each shoulder, utilizing its abundant power. It also included a fire control system and added armor, but lacked shields. The use of cargo handling cables as a countermeasure against AT-ATs was also used in subsequent battles.
 
 [return](#index)
+</details>
+
 ##### Gallofrey Yards GR-75 Medium Transport Ship
 {% capture my_tiles %}
 https://64.media.tumblr.com/b5fdc61963f197cbc1062abec57aaaba/69c8eaddad5ffc56-ec/s2048x3072/e275292f5ce2090803347d7955037896c668715e.jpg?w=400|https://www.tumblr.com/webcateyes/817196079655321600
 {% endcapture %}
 {% include multitile.html data=my_tiles size="150" %}
 
-Meanwhile, the Gallofrey Yards GR-75 medium transport ship (commonly known as the "Tuna Ship") was used to evacuate the base personnel.
+<details markdown ="1">
+   
+   <summary>contents</summary>
+   
+   Meanwhile, the Gallofrey Yards GR-75 medium transport ship (commonly known as the "Tuna Ship") was used to evacuate the base personnel.
 
 Length: 90 meter
 
@@ -322,6 +344,7 @@ During the Battle of Hoth, two ships operated in pairs to attempt an evacuation.
 - Duty Free
 
 [return](#index)
+</details>
 
 ##### The Kuat Systems Engineering Firespray-31 class patrol attack craft
 
@@ -330,12 +353,16 @@ https://64.media.tumblr.com/ec6c4d92649f35949d495ae027f13c97/6754587674c3732e-93
 {% endcapture %}
 {% include multitile.html data=my_tiles size="150" %}
 
-The Kuat Systems Engineering Firespray-31 class patrol attack craft (Firespray-class interceptor and Firespray gunship) was used for security and patrol of the prison moon Ovo 4. The Firespray has a flat rear end that faces downwards when landing. While in flight, it rotates its attitude by 90 degrees, and the design intent for this increased target area is unclear. Fett's Slave was heavily armed, including proton bombs, through modifications.
+<details markdown ="1">
+   
+   <summary>contents</summary>
+   
+   The Kuat Systems Engineering Firespray-31 class patrol attack craft (Firespray-class interceptor and Firespray gunship) was used for security and patrol of the prison moon Ovo 4. The Firespray has a flat rear end that faces downwards when landing. While in flight, it rotates its attitude by 90 degrees, and the design intent for this increased target area is unclear. Fett's Slave was heavily armed, including proton bombs, through modifications.
 
 Jango Fett, a bounty hunter clad in anti-Force capabilities Mandalorian armor, also known as a DNA donor for clone troopers, stole a Firespray-class vessel used it for two generations of his family. Jango named the ship Slave I as a lesson learned from his capture. Boba Fett (his clone son) used it throughout his career, and later named his vessels Slave as well. Fett's fire spray, under Darth Vader's orders, transported Solo, who had been carbon-frozen in Cloud City on the planet Bespin where he and Leia had taken refuge, to Jabba the Hutt on Tatooine.
 
 Another bounty hunter, Koshka Frost, and a corrupt merchant from the Outer Rim during the Clone Wars also personally piloted Firespray 31.
-
+</details>
 
 #### Star Wars: Episode VI - Return of the Jedi
 
@@ -348,13 +375,18 @@ https://64.media.tumblr.com/96cb66547b0437ab1fcf71fe05fb6a78/ab79191c428a492a-63
 {% endcapture %}
 {% include multitile.html data=my_tiles size="150" %}
 
-The Bantha II cargo skiff, manufactured by Ubrikkian Industries, was an anti-gravity general-purpose vehicle.
+<details markdown ="1">
+   
+   <summary>contents</summary>
+   
+   The Bantha II cargo skiff, manufactured by Ubrikkian Industries, was an anti-gravity general-purpose vehicle.
 
 It had a single open deck with a simple cockpit near the rear, making it easy to operate.
 
 An anti-gravity engine mounted beneath the deck allowed it to levitate up to 50 meters above the ground, and a rear thrust nozzle enabled it to move forward at a maximum speed of 250 kilometers per hour. It had a pair of rear steering fins, but these were unstable when restrained. Being non-combatant, it was easily disabled by attack.
 
 The skiff, capable of carrying approximately 100 tons of cargo, was equipped with a retractable magnetic lifter and loading ramp for loading onto the deck. The deck could be modified to accommodate a cabin with up to 16 seats and the addition of defensive armor.
+</details>
 
 ### The Prequel Trilogy
 
@@ -368,7 +400,10 @@ https://64.media.tumblr.com/6cbd9e2e42b102ef6cb90efdb4f8b3ce/b12ce46fef14fdeb-39
 {% endcapture %}
 {% include multitile.html data=my_tiles size="150" %}
 
-The Lucrehulk-class LH-3210 cargo freighter, manufactured by Horsch-Kessel Drive, was a super massive cargo ship of the Trade Federation. It was used by the Confederacy of Independent Systems during the Clone Wars.
+<details markdown ="1">
+   
+   <summary>contents</summary>
+   The Lucrehulk-class LH-3210 cargo freighter, manufactured by Horsch-Kessel Drive, was a super massive cargo ship of the Trade Federation. It was used by the Confederacy of Independent Systems during the Clone Wars.
 
 The basic specifications of the Lucrehulk-class were a length of 3,356.9 meters, a width of 3,009 meters, and a height of 1,030 meters, making it the largest ship of its time, far exceeding the size of later Star Destroyer-type battleships. By regulation, it was only permitted to be equipped with 42 quadruple turbolasers for self-defense. Despite its size, the crew was highly automated and droid-based, consisting of 25 biological crew members and 150 droid crew members for ship operation. As a commercial transport ship, it had a particularly enormous internal volume, with a cargo capacity of 5 million tons (equivalent to more than 10 supertankers).
 
@@ -379,19 +414,27 @@ When the Trade Federation launched the Naboo blockade and the Clone Wars, these 
 By the time of the Clone Wars, these ships had been in service for decades. They were used in the Clone Wars, including the blockade and invasion of Naboo, the First Battle of Geonosis, and the Battle of Coruscant.
 
 [return](#index)
+</details>
+
 ##### J-327 Nubian ship（Modified）　Naboo Royal starship
 {% capture my_tiles %}
 https://64.media.tumblr.com/d0a26508928f7daf7802c7559880602f/f0dcde259d2ccfe1-9c/s2048x3072/a070ae13b7de84355a9a345f115a2c8435943724.jpg?w=400|https://www.tumblr.com/webcateyes/817365224204206080
 {% endcapture %}
 {% include multitile.html data=my_tiles size="150" %}
 
-The Royal Naboo Starship embodies the craftsmanship and industrial design that symbolizes the Republic's peaceful era. This beautifully polished, streamlined vessel lacks offensive weaponry but boasts powerful shields and a high-performance hyperdrive.
+<details markdown ="1">
+   
+   <summary>contents</summary>
+   
+   The Royal Naboo Starship embodies the craftsmanship and industrial design that symbolizes the Republic's peaceful era. This beautifully polished, streamlined vessel lacks offensive weaponry but boasts powerful shields and a high-performance hyperdrive.
 
 During the Trade Federation's invasion of Naboo, Queen Amidala and her entourage traveled to the Naboo Starship to present their case to the Council. The T-14 hyperdrive generator was replaced on Tatooine due to damage during their escape. It was during this time that Anakin Skywalker met the Royal Amidala and traveled to the Council aboard the ship.
 
 It also participated in the surprise attack during the recapture of Naboo. After the Clone Wars, it was used for the Queen's and Senator Padme's travel and diplomatic missions. After a period of retirement, it came into the possession of the Imperial Sith Lord Darth Vader (Anakin Skywalker) and was kept as part of his personal collection.
 
 [return](#index)
+</details>
+
 ##### Naboo N-1 starfighter
 [return](#index)
 ##### The Baktoid Armor Workshop's Armored Assault Tank (AAT)
@@ -400,7 +443,11 @@ https://64.media.tumblr.com/306f1df4e9015cad18872eb91556a5e4/9e6ea0d2afc156e1-33
 {% endcapture %}
 {% include multitile.html data=my_tiles size="150" %}
 
-The Baktoid Armor Workshop's Armored Assault Tank (AAT) was a hover vehicle utilizing repulsorlift technology, piloted by B1 battle droids used by the Trade Federation since the invasion of Naboo.
+<details markdown ="1">
+   
+   <summary>contents</summary>
+   
+   The Baktoid Armor Workshop's Armored Assault Tank (AAT) was a hover vehicle utilizing repulsorlift technology, piloted by B1 battle droids used by the Trade Federation since the invasion of Naboo.
 
 Heavily armored and highly firepowered, it featured a rotating long-range laser cannon mounted on the upper central section, two pylon-mounted auxiliary laser cannons on the sides, and a short-range blaster cannon on the front. It also had six energy projectile launchers on its underside, capable of firing high-velocity, high-penetration projectiles shielded by plasma, special armor-piercing rounds, and high-explosive rounds.
 
@@ -409,7 +456,7 @@ The crew consisted of six droids (one commander, one pilot, and two gunners). OO
 During the Battle of Naboo, it fought alongside large troop transports and single trooper aerial platforms against the Naboo/Gungan coalition forces.
 
 During the Separatist movement led by Lord Sidious, Chairman of the High Council Palpatine, the Federation joined the Confederacy of Independent Systems, and as a result, armored assault tanks were also used as part of the Separatist droid army's forces.
-
+</details>
 
 #### Star Wars Episode II - Attack of the Clones
 [return](#index)
@@ -421,7 +468,11 @@ During the Separatist movement led by Lord Sidious, Chairman of the High Council
 #### Star Wars Episode VII - The Force Awakens
 #### Star Wars Episode VIII - The Last Jedi
 #### Star Wars: Episode IX - The Rise of Skywalker
+<details markdown ="1">
+   
+   <summary>contents</summary>
 
+</details>   
 [return](#index)
 
 ---
