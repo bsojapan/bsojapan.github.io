@@ -133,16 +133,26 @@ https://64.media.tumblr.com/0ea066f495e609530ccdcb4e5ecded74/9d2b855d852680e6-f7
 {% endcapture %}
 {% include multitile.html data=my_tiles size="150" %}
 
+<details>
+   
+   <summary>summary</summary>
+
 The YT series consisted of light freighters manufactured by the Corellian Engineering Corporation and came in many variations. The Corellian YT-1300 was one of them, equipped with a high-performance power unit, a near-light-speed sublight engine, a hyperdrive, and an advanced control and navigation computer. There were three configurations, distinguished by the designations p, f, and fp: passenger, cargo, and cargo-passenger. The f and fp types featured reinforced frames and repulsorlifts for cargo handling, along with a five-legged landing gear configuration. Options included heavy armor for navigating hostile territory and equipment to double its cargo capacity. Thanks to its modular design, it allowed for a wide variety of combinations of cockpit positions and engines, making it a favorite for frequent customization. It was also capable of pushing external freight containers mounted on the bow.
 
 The Millennium Falcon was a heavily modified vessel based on the YT-1300f?an older model manufactured around 60 BBY. The Falcon was registered under various aliases as a smuggling vessel. During a heist while the ship was still owned by Lando Calrissian, Han Solo famously set the record for the shortest distance traveled through the Kessel Run, a dangerous route passing through a black hole cluster. Shortly after, Han won the Millennium Falcon from Lando in a card game. Han and Chewbacca's private upgrades to its armament, engines, and hyperdrive ultimately earned the ship its famous nickname, "the fastest hunk of junk in the galaxy." Later, after being forced to dump a shipment of spice, Han owed a massive debt to Jabba the Hutt. To pay it off, he and Obi-Wan Kenobi agreed on a transport job on Tatooine. Ultimately, moved by his feelings for Princess Leia and his bond with Luke, Han joined the Rebel Alliance. Decades later, after Han was killed by his son Ben, Rey teamed up with Chewbacca. The Millennium Falcon, by then nearly a century old, eventually became the property of Rey Skywalker.
 
 [return](#index)
+</details>
+
 ##### The Y-Wing Starfighter
 {% capture my_tiles %}
 https://64.media.tumblr.com/941f4917318ce2ee0ac6092db8f01be0/54c5087b9a75c181-29/s2048x3072/e08ebf295b9199a4aa1e09da853b71613c34846f.jpg?w=400|https://www.tumblr.com/webcateyes/817220932401856512
 {% endcapture %}
 {% include multitile.html data=my_tiles size="150" %}
+
+<details>
+   
+<summary>contents</summary>
 
 The Y-wing starfighter is a versatile, multi-role starfighter built on Koensayr Manufacturing’s BTL series. From its early days with the Galactic Republic during the Clone Wars, to its iconic service with the Rebel Alliance, and all the way into the Sequel Trilogy era, this reliable ship has seen an incredibly long service life.
 
@@ -174,12 +184,18 @@ During the massive fleet battle over the Second Death Star, Y-wings flew as "Gra
 In the final showdown of the saga, the Y-wing made a triumphant return. Among the massive civilian armada, you could spot fully-armored models reminiscent of the old Republic days (BTL-B), alongside upgraded modern variants, all dropping payloads onto the Sith Eternal’s shieldless Star Destroyers.
 
 [return](#index)
+</details>
+
 ##### Incom T-65 X-wing Starfighter sereis
 {% capture my_tiles %}
 https://64.media.tumblr.com/af685d982c45a68fd3cc2f8d5f188094/3a13c703ed1c0c2f-34/s2048x3072/57ebcfef40aebc08a96af9c9bf97dd52a4449d2d.jpg?w=400|https://www.tumblr.com/webcateyes/817281492696842240
 {% endcapture %}
 {% include multitile.html data=my_tiles size="150" %}
 
+<details>
+   
+   <summary></summary>
+  
 The Incom Corporation T-65 X-wing is a highly functional multi-role starfighter that determined the victory of the Rebel Alliance and the New Republic. Incom Corporation developed the X-wing in secrecy as a private venture for an Empire procurement bid, fusing the technologies of the Z-95 Headhunter, a single-wing bestselling light starfighter, and the ARC-170 starfighter, a heavy starfighter for the Republic during the Clone Wars jointly developed by Incom/Subpro.
 
 The X-wing has a design philosophy that is the polar opposite of the TIE series: "high survivability, independent operational capability, and heavy armament for hit-and-run tactics." Namely, its equipment includes: deployable wings called "S-foils (Strike Foils)" which expand the laser fire arcs at the wingtips and increase cooling efficiency; a deflector shield generator; a hyperdrive; astromech droid (R2-series, etc.) compatibility; proton torpedo launchers; anti-starfighter lasers; and heavy bombing capabilities.
@@ -203,6 +219,8 @@ The highest-tier, state-of-the-art heavy starfighter that was deployed exclusive
 The historic first victory of destroying the Death Star. The X-wings of "Red Squadron" scrambled.
 
 [return](#index)
+ </details>
+ 
 ##### Sienar Fleet Systems TIE fighter series
 {% capture my_tiles %}
 https://64.media.tumblr.com/ba40377e1e3a04409ee4ee59a061094e/ff6408c2c2981d84-2a/s2048x3072/a98f8695788754db2b216f12846546960406d57e.jpg?w=400|https://www.tumblr.com/webcateyes/817329127303544832/tei-ln-fighter
@@ -212,6 +230,10 @@ https://64.media.tumblr.com/af39c00a199cf253e9d18a6df8efd511/8ad44e264ece483d-a7
 {% endcapture %}
 {% include multitile.html data=my_tiles size="150" %}
 
+<details>
+   
+   <summary>summary</summary>
+  
 The design of the Eta-2 Actis-class light interceptor, manufactured by Kuat Systems Engineering and used during the Clone Wars, influenced Sienar Fleet Systems and became the technological basis for the TIE series. For the first decade or so after the founding of the Galactic Empire, the TIE/ln starfighter served as the primary backbone of the Imperial fleet. However, following the devastating defeat at the Battle of Yavin?which resulted in the destruction of the first Death Star?and a shift in the Rebel Alliance's effective hit-and-run tactics, the variety of the TIE series expanded dramatically within just a few years.
 Until that pivotal defeat, the Empire had relied on a "reign of terror" (the Tarkin Doctrine) driven by overwhelming force and massive capital weaponry, such as Star Destroyers and the Death Star, concentrating its immense funding there. For their starfighter doctrine, the TIE/ln was mass-produced as a cost-effective, carrier-based fighter where swarming mass production was the top priority. Consequently, TIE/ln fighters were always deployed in overwhelming numbers.
 The Rebel Alliance's success with high-performance, small fighters equipped with deflector shields and hyperdrives (such as the X-wing) forced a strategic shift in Imperial starfighter development.
@@ -229,7 +251,8 @@ The Rebel Alliance's success with high-performance, small fighters equipped with
 
    - TIE Defender :  The "ultimate absolute superiority fighter" that disregarded cost. Developed under the leadership of Grand Admiral Thrawn, this ultra-high-performance aircraft features three solar panels. Equipped with powerful shields, a hyperdrive, and even ion cannons and warhead launchers, it was a "TIE where the pilot could survive," capable of single-handedly taking down several X-wings. However, Imperial resources were concentrated on superweapons such as the Death Star, and the destruction of key production facilities further delayed the program. As a result, the Empire collapsed before the TIE Defender could be deployed on a large scale.
 
-
+[return](#index)
+ </details>
 
 #### Star Wars: Episode V - The Empire Strikes Back
 Episode 5 tells the story of Luke learning about his true family, a story he hadn't been told in detail. He learns about his parents and siblings, and the beginnings of his sisterly love are also depicted.
