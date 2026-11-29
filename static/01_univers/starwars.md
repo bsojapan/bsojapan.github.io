@@ -53,7 +53,7 @@ Generally speaking, the exterior design of the vehicles changes in the two older
 Star Wars is composed of three trilogies. In order of release, they are the Original Trilogy (Classic Trilogy), the Prequel Trilogy, and the Sequel Trilogy.
 
 ### The Original Trilogy
-<details>
+<details markdown ="1">
    
    <summary>contents</summary>
    
@@ -77,7 +77,7 @@ https://64.media.tumblr.com/63ed95980a1d0c62edf1113ee505e6ce/0c6a77b33d657da2-2c
 {% endcapture %}
 {% include multitile.html data=my_tiles size="150" %}
 
-<details>
+<details markdown ="1">
    
    <summary>contents</summary>
    
@@ -97,7 +97,7 @@ Afterward, it participated in the Battle of Hoth, the pursuit of the Millennium 
 {% endcapture %}
 {% include multitile.html data=my_tiles size="150" %}
 
-<details>
+<details markdown ="1">
    
    <summary>contents</summary>
    
@@ -118,7 +118,7 @@ https://64.media.tumblr.com/42ba56d7039336adec48d60a0c61465c/7a6998eec64f6f75-53
 {% endcapture %}
 {% include multitile.html data=my_tiles size="150" %}
 
-<details>
+<details markdown ="1">
    
    <summary>contents</summary>
    
@@ -133,7 +133,7 @@ https://64.media.tumblr.com/0ea066f495e609530ccdcb4e5ecded74/9d2b855d852680e6-f7
 {% endcapture %}
 {% include multitile.html data=my_tiles size="150" %}
 
-<details>
+<details markdown ="1">
    
    <summary>summary</summary>
 
@@ -150,7 +150,7 @@ https://64.media.tumblr.com/941f4917318ce2ee0ac6092db8f01be0/54c5087b9a75c181-29
 {% endcapture %}
 {% include multitile.html data=my_tiles size="150" %}
 
-<details>
+<details markdown ="1">
    
 <summary>contents</summary>
 
@@ -192,7 +192,7 @@ https://64.media.tumblr.com/af685d982c45a68fd3cc2f8d5f188094/3a13c703ed1c0c2f-34
 {% endcapture %}
 {% include multitile.html data=my_tiles size="150" %}
 
-<details>
+<details markdown ="1">
    
    <summary></summary>
   
@@ -230,7 +230,7 @@ https://64.media.tumblr.com/af39c00a199cf253e9d18a6df8efd511/8ad44e264ece483d-a7
 {% endcapture %}
 {% include multitile.html data=my_tiles size="150" %}
 
-<details>
+<details markdown ="1">
    
    <summary>summary</summary>
   
