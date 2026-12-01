@@ -585,6 +585,9 @@ Due to its excellent overall balance—making it well-suited for both serving as
 The bridge structure includes a combat bridge located directly beneath the main bridge; in emergencies, this combat bridge can also function as an escape pod.
 
 Following operational testing of the lead ship, Ra Cailum, the class was mass-produced. Around the same period, the Clop class—a variant featuring a single catapult—was also developed. Both classes remained in service as primary capital ships for approximately 60 years.
+- 1 st. ship Ra Cailum (name ship)
+ 
+- 
 </details>
 
 ##### Clop-class Space Cruiser
