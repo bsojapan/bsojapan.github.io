@@ -586,7 +586,7 @@ The bridge structure includes a combat bridge located directly beneath the main 
 
 Following operational testing of the lead ship, Ra Cailum, the class was mass-produced. Around the same period, the Clop class—a variant featuring a single catapult—was also developed. Both classes remained in service as primary capital ships for approximately 60 years.
 - 1 st. ship Ra Cailum (name ship)
- 
+Following the First Neo Zeon War, this vessel was assigned as the flagship for the Londo Bell unit—an external force serving as the successor to the Titans—taking over the role while the *Nahel Argama* underwent repairs for damage. Bright Noa served as its captain. During the Second Neo Zeon War, the ship attempted to break apart the asteroid Axis using nuclear missiles, though the task of ultimately halting it was left to the mobile suit units. During the Raptus Conflict, the ship was on Earth conducting tests of a Minovsky Flight system; it subsequently ascended to space to provide rear-echelon support for the *Nahel Argama*. During the McAfee Disturbance, it joined the 13th Independent Mobile Fleet to assist in the securing of McAfee.
 - 
 </details>
 
