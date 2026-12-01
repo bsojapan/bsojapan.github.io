@@ -573,7 +573,7 @@ Following the war, the ship was transferred to the Earth Federation’s independ
 ##### Rewloola-class
 ##### Musaka-class
 #### Londo Bell / E.F.F.
-- Ra Cailum-class
+##### Ra Cailum-class
 <details><summary>summary</summary>
   
 The Ra Cailum-class is a primary space battleship of the Earth Federation Forces, which entered service in U.C. 0093 during the Second Neo Zeon War. It is also referred to as the Ra Cailum class. It has an overall length of 487 meters; its total height and width are unknown. The design features a slender bow—reminiscent of the Salamis class—leading to a hull that steps up in elevation toward the center. It is equipped with two propulsion modules, each featuring three nozzles, along with two additional propulsion nozzles located behind the bridge. Beneath the propulsion modules are large power-generation and heat-dissipation panel assemblies that extend significantly toward the bow. A pair of mobile suit (MS) catapults are positioned diagonally outward near the midsection of the hull, and a landing deck is located at the stern.
