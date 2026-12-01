@@ -571,6 +571,20 @@ Following the war, the ship was transferred to the Earth Federation’s independ
 
 #### Neo Zeon / Char's Neo Zeon / The Reborn Neo Zeon by Char Aznable.
 #### Londo Bell
+- Ra Cailum-class
+<details><summary>summary</summary>
+  
+The Ra Cailum-class is a primary space battleship of the Earth Federation Forces, which entered service in U.C. 0093 during the Second Neo Zeon War. It is also referred to as the Ra Cailum class. It has an overall length of 487 meters; its total height and width are unknown. The design features a slender bow—reminiscent of the Salamis class—leading to a hull that steps up in elevation toward the center. It is equipped with two propulsion modules, each featuring three nozzles, along with two additional propulsion nozzles located behind the bridge. Beneath the propulsion modules are large power-generation and heat-dissipation panel assemblies that extend significantly toward the bow. A pair of mobile suit (MS) catapults are positioned diagonally outward near the midsection of the hull, and a landing deck is located at the stern.
+
+The class possesses strong combat capabilities, featuring four twin mega particle cannon turrets and 22 anti-aircraft laser guns, making it highly effective in both ship-to-ship combat and the interception of enemy craft. Additionally, the bow is equipped with six launch tubes for large anti-ship missiles.
+
+Due to its excellent overall balance—making it well-suited for both serving as a fleet flagship and operating independently—it is referred to as a "mobile battleship" (移動戦艦).
+
+The bridge structure includes a combat bridge located directly beneath the main bridge; in emergencies, this combat bridge can also function as an escape pod.
+
+Following operational testing of the lead ship, Ra Cailum, the class was mass-produced. Around the same period, the Clop class—a variant featuring a single catapult—was also developed. Both classes remained in service as primary capital ships for approximately 60 years.
+</details>
+
 #### Earth Federation Forces / E.F.F.
 
 ---
