@@ -646,9 +646,11 @@ Ultimately, Banagher reaches the original stone monument containing the Universa
 
  
 
-#### Londo Bell
-#### The Sleeves / Neo Zeon Remnants
-##### *Garencieres*-class Camouflaged Cargo Ship
+#### The Cardeas Vist/Banagher Links faction, which seeks to disclose information
+
+##### Nahel Argama (Londo Bell)
+##### Ra Cailum (Lond Bell)
+##### *Garencieres*-class Camouflaged Cargo Ship (Sleeves)
 <details markdown ="1">
   
   <summary>summary</summary> 
@@ -661,8 +663,10 @@ Commanded by Captain Suberoa Zinnerman, the *Garencieres* was involved in the "L
 Zinnerman later became the captain of the *Garencieres Jr.*, which served the faction loyal to Mineva.
 </details>
 
-#### Anaheim Electronics
-#### Earth Federation Forces / E.F.F.
+#### The status-quo faction, which aims to conceal information to preserve the interests of the Earth Federation
+
+#### The revisionist faction, which seeks to leverage information to expand the rights of Spacenoids
+##### The Sleeves / Neo Zeon Remnants
 
 ---
 
