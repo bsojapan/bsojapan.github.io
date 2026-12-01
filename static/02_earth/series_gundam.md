@@ -649,7 +649,7 @@ Ultimately, Banagher reaches the original stone monument containing the Universa
 #### The Cardeas Vist/Banagher Links faction, which seeks to disclose information
 
 ##### Nahel Argama (Londo Bell)
-##### Ra Cailum (Lond Bell)
+##### Ra Cailum (Londo Bell)
 ##### *Garencieres*-class Camouflaged Cargo Ship (Sleeves)
 <details markdown ="1">
   
