@@ -571,7 +571,7 @@ Following the war, the ship was transferred to the Earth Federation’s independ
 ##### Rewloola-class
 ##### Musaka-class
 #### Londo Bell / E.F.F.
-##### Ra Cailum-class
+##### Ra Cailum-class space battleship
 <details>
   
   <summary>summary</summary>
@@ -587,12 +587,11 @@ The bridge structure includes a combat bridge located directly beneath the main 
 Following operational testing of the lead ship, Ra Cailum, the class was mass-produced. Around the same period, the Clop class—a variant featuring a single catapult—was also developed. Both classes remained in service as primary capital ships for approximately 60 years.
 </details>
 
-***** Clop-class Space Cruiser
-***** Nahel Argama
+##### Clop-class Space Cruiser
+##### Nahel Argama
 #### Earth Federation Forces / E.F.F.
-***** Salamis KAI-class Space Cruiser
-*****
-***** Columbus-class
+##### Salamis KAI-class Space Cruiser
+##### Columbus-class
 
 
 ---
