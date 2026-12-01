@@ -572,7 +572,7 @@ Following the war, the ship was transferred to the Earth Federation’s independ
 ##### Musaka-class
 #### Londo Bell / E.F.F.
 ##### Ra Cailum-class space battleship
-<details>
+<details markdown = "1">
   
   <summary>summary</summary>
   
