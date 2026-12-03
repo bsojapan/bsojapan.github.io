@@ -232,7 +232,9 @@ The ship is armed with a main battery of six single-barrel mega particle cannons
 
 During the One Year War, the effectiveness of these optical and radar targeting systems was severely diminished by the deployment of Minovsky particles. In the Battle of Loum, while they held the advantage in conventional fleet engagements, they suffered a crushing defeat when faced with Zeon mobile suits.
 
-Subsequently, the class underwent extensive refits—including the addition of mobile suit (MS) launch platforms and deck space—and modernised variants remained in active service through U.C. 0153.</details>
+Subsequently, the class underwent extensive refits—including the addition of mobile suit (MS) launch platforms and deck space—and modernised variants remained in active service through U.C. 0153.
+</details>
+
 ##### Magellan-class
 <details markdown ="1">
   
