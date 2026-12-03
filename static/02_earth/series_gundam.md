@@ -226,7 +226,13 @@ The second ship, *White Base*, entered service first. While on a top-secret miss
   
   <summary>summary</summary> 
 
-</details>
+The Salamis-class space cruiser is a capital ship that served as the backbone of the Earth Federation Space Force. Mass production began in the U.C. 0060s, following the establishment of the Republic of Zeon. Its dimensions are 228 meters (212 meters) in overall length, 68.3 meters (62.2 meters) in overall width, and 61.3 meters (71.4 meters) in overall height. It features a re-entry capsule located on the underside of the forward hull, designed for landing on Earth. It is equipped with one main bridge and a sub-bridge on each side.
+
+The ship is armed with a main battery of six single-barrel mega particle cannons (three forward and three aft), two missile pods on the hull sides, eight anti-ship missile launch tubes at the bow, and multiple anti-aircraft machine gun emplacements. Its fire-control systems, integrated with radar equipment, originally allowed for high-precision long-range attacks; the class combined strong firepower and speed with the high mobility afforded by its relatively compact size.
+
+During the One Year War, the effectiveness of these optical and radar targeting systems was severely diminished by the deployment of Minovsky particles. In the Battle of Loum, while they held the advantage in conventional fleet engagements, they suffered a crushing defeat when faced with Zeon mobile suits.
+
+Subsequently, the class underwent extensive refits—including the addition of mobile suit (MS) launch platforms and deck space—and modernised variants remained in active service through U.C. 0153.</details>
 ##### Magellan-class
 <details markdown ="1">
   
