@@ -54,6 +54,7 @@ that captivates viewers despite inherent contradictions
 in physical scaling laws, 
 setting it apart from the simulated physical realism pursued 
 by Western CGI. 
+
 Its follow-up series, 
 Ultraman (TBS / Tsuburaya Productions, 1966), 
 established the canonical "giant hero from outer space vs. giant monster" battle format, 
@@ -91,7 +92,7 @@ it places a heavy demand on the natural-scientific intuition of the CG artist.
 If full-scale, physics-driven VFX represents "Class-A," 
 Japanese technique strives to be a masterclass in top-tier "Class-B" artisanal craftsmanship.
 
-In contrast, the newer entry Ultra Q: Dark Stories conveys an entirely different tone 
+In contrast, the newer entry Ultra Q: Dark Fantasy(2004, 26 episods)  conveys an entirely different tone 
 from the original Ultra Q. 
 By replacing physical Tokusatsu with lightweight CGI, 
 the production settles into a purely visual narrative construct—
