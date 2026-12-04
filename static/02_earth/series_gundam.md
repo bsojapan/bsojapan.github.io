@@ -103,6 +103,16 @@ On this page, we employ the following categorization:
 Please note that some works may shift between these categories. Furthermore, this overview does not encompass every title in the franchise; for instance, it does not include certain game scenarios that have the potential to be adapted into visual media later on.
 
 We hope this overview proves helpful to you.
+
+####  So, where should you begin, and how should you proceed?
+
+When diving into the Gundam series, here is one recommended approach:
+- The most natural way to start—much like Japanese fans do—is with the main television series (there are four primary ones).
+- You don’t need to worry too much about the in-universe chronology; spin-off works are generally designed with the television series or other previously released titles as their starting point.
+- If a title includes a four-digit number, it almost certainly refers to a year within the "Universal Century" (U.C.) timeline. These dates can be helpful for understanding where a work fits into the broader narrative.
+- You can also watch OVAs, films, and titles that were later adapted into television series by following their in-universe chronological order. (Examples include *0083*, *Char’s Counterattack*, *Unicorn*, *Hathaway*, and *F91*.)
+
+Once you’ve explored these, you likely won’t need any further guidance—you’ll be well-equipped to enjoy works from other timelines as well!
 </details>
 
 ---
