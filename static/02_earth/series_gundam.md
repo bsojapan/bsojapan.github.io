@@ -104,15 +104,15 @@ Please note that some works may shift between these categories. Furthermore, thi
 
 We hope this overview proves helpful to you.
 
-####  So, where should you begin, and how should you proceed?
+### So, where should you begin your viewing, and how should you proceed?
 
 When diving into the Gundam series, here is one recommended approach:
-- The most natural way to start—much like Japanese fans do—is with the main television series (there are four primary ones).
-- You don’t need to worry too much about the in-universe chronology; spin-off works are generally designed with the television series or other previously released titles as their starting point.
-- If a title includes a four-digit number, it almost certainly refers to a year within the "Universal Century" (U.C.) timeline. These dates can be helpful for understanding where a work fits into the broader narrative.
-- You can also watch OVAs, films, and titles that were later adapted into television series by following their in-universe chronological order. (Examples include *0083*, *Char’s Counterattack*, *Unicorn*, *Hathaway*, and *F91*.)
+- The most natural starting point—much like the path taken by many Japanese fans—is to watch the main television series (there are four primary ones).
+- There is no need to worry too much about the in-universe chronology; spin-off works are generally designed with the television series or previously released titles as their foundation.
+- If a title includes a four-digit number, it almost certainly refers to a year within the "Universal Century" (U.C.) timeline. These in-universe dates serve as a helpful guide for situating each work.
+- You may also choose to watch OVAs, films, and titles that were later adapted into television series based on their in-universe chronological order (examples include *0083*, *Char’s Counterattack*, *Unicorn*, *Hathaway*, and *F91*).
 
-Once you’ve explored these, you likely won’t need any further guidance—you’ll be well-equipped to enjoy works from other timelines as well!
+Please feel free to use the charts and diagrams on this site as a guide. Once you’ve explored these, you likely won’t need any further advice—you’ll be well-equipped to enjoy works from other timelines, and even engage in discussions about their respective merits!
 </details>
 
 ---
