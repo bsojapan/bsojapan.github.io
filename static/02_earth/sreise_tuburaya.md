@@ -75,7 +75,7 @@ Featuring a more elaborate and diverse fleet of defense vehicles,
 the show boldly addressed socio-political taboos and human drama 
 within its storylines—echoing the thematic depth of Godzilla. 
 This is also why the opponents they face are 
-more often powerful extraterrestrials rather than rampaging monsters.
+more often powerful, intelligent extraterrestrials rather than rampaging monsters.
 It stands as perhaps the most exceptional, 
 sophisticated sci-fi masterpiece in the entire Ultra series, 
 engineered to engage audiences of all ages.
