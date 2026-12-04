@@ -42,8 +42,8 @@ super-weapons themselves became central protagonists.
 
 ### Demands of the Television Era
 To meet the rising demand for entertainment programming 
-on Japan’s emerging television networks, 
-Tsuburaya concurrently established Tsuburaya Productions. 
+on emerging Japan’s television networks, 
+Tsuburaya concurrently established "Tsuburaya Productions." 
 Its debut project, Ultra Q (TBS / Tsuburaya Productions, 1966)—Japan’s first full-fledged, 
 serialized TV sci-fi Tokusatsu series—seamlessly rendered 
 mysterious phenomena and giant monsters on screen. 
