@@ -101,10 +101,12 @@ On this page, we employ the following categorization:
 - The "Related Stream" encompasses spin-offs, side stories, and works that offer alternative interpretations.
 
 Please note that some works may shift between these categories. Furthermore, this overview does not encompass every title in the franchise; for instance, it does not include certain game scenarios that have the potential to be adapted into visual media later on.
-
-We hope this overview proves helpful to you.
+</details>
 
 ### So, where should you begin your viewing, and how should you proceed?
+<details markdown="1">
+  
+  <summary>show contents</summary>
 
 When diving into the Gundam series, here is one recommended approach:
 - The most natural starting point—much like the path taken by many Japanese fans—is to watch the main television series (there are four primary ones).
@@ -113,6 +115,8 @@ When diving into the Gundam series, here is one recommended approach:
 - You may also choose to watch OVAs, films, and titles that were later adapted into television series based on their in-universe chronological order (examples include *0083*, *Char’s Counterattack*, *Unicorn*, *Hathaway*, and *F91*).
 
 Please feel free to use the charts and diagrams on this site as a guide. Once you’ve explored these, you likely won’t need any further advice—you’ll be well-equipped to enjoy works from other timelines, and even engage in discussions about their respective merits!
+
+We hope this overview proves helpful to you.
 </details>
 
 ---
