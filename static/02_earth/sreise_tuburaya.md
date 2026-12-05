@@ -102,8 +102,7 @@ If you become interested in Tsuburaya’s tokusatsu works and decide to watch th
 </details>
 
 ### The list of Toho works
-
-* This list organizes films—including those in the sci-fi, "transformed human," and spectacle genres—into thematic groupings, with each group arranged in chronological order. ---
+ This list organizes films—including those in the sci-fi, "transformed human," and spectacle genres—into thematic groupings, with each group arranged in chronological order. ---
 <details markdown="1">
   
 <summary>Show List</summary>
@@ -111,25 +110,25 @@ If you become interested in Tsuburaya’s tokusatsu works and decide to watch th
 #### The Shōwa Era (1954–1989)
 
 * **[The Shōwa Godzilla Series (15 films in total)] (1954–1975)**
-* *Godzilla* (1954)
-* *Godzilla Raids Again* (1955)
-* *King Kong vs. Godzilla* (1962)
-* *Mothra vs. Godzilla* (1964)
-* *Ghidorah, the Three-Headed Monster* (1964)
-* *Invasion of Astro-Monster* (1965)
-* *Ebirah, Horror of the Deep* (1966)
-* *Son of Godzilla* (1967)
-* *Destroy All Monsters* (1968)
-* *All Monsters Attack* (1969)
-* *Godzilla vs. Hedorah* (1971)
-* *Godzilla vs. Gigan* (1972)
-* *Godzilla vs. Megalon* (1973)
-* *Godzilla vs. Mechagodzilla* (1974)
-* *Terror of Mechagodzilla* (1975)
+ * *Godzilla* (1954)
+ * *Godzilla Raids Again* (1955)
+ * *King Kong vs. Godzilla* (1962)
+ * *Mothra vs. Godzilla* (1964)
+ * *Ghidorah, the Three-Headed Monster* (1964)
+ * *Invasion of Astro-Monster* (1965)
+ * *Ebirah, Horror of the Deep* (1966)
+ * *Son of Godzilla* (1967)
+ * *Destroy All Monsters* (1968)
+ * *All Monsters Attack* (1969)
+ * *Godzilla vs. Hedorah* (1971)
+ * *Godzilla vs. Gigan* (1972)
+ * *Godzilla vs. Megalon* (1973)
+ * *Godzilla vs. Mechagodzilla* (1974)
+ * *Terror of Mechagodzilla* (1975)
 * **[Other Kaiju Films] (1955–1970)**
-* *Half Human* (1955)
-* *Rodan* (1956)
-* *Varan the Unbelievable* (1958)
+ * *Half Human* (1955)
+ * *Rodan* (1956)
+ * *Varan the Unbelievable* (1958)
 * *Mothra* (1961)
 * *Dogora* (1964)
 * *Frankenstein Conquers the World* (1965)
