@@ -91,7 +91,6 @@ established the canonical "giant hero from outer space vs. giant monster" battle
 a structural archetype that persists to this day.
 </details>
 
-## test 
 ### Interlude and Captain Ultra
 <details markdown="1">
   
@@ -122,6 +121,7 @@ sophisticated sci-fi masterpiece in the entire Ultra series,
 engineered to engage audiences of all ages.
 </details>
 
+## test 
 ### The Current State of Japanese Tokusatsu and Tsuburaya's Legacy
 <details markdown="1">
   
