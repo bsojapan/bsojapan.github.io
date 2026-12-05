@@ -248,7 +248,6 @@ If you become interested in Tsuburaya’s tokusatsu works and decide to watch th
   * *Godzilla: King of the Monsters* (2019)
   * *Godzilla vs. Kong* (2021)
   * *Godzilla x Kong: The New Empire* (2024)
-
 ---
 </details>
 
@@ -296,7 +295,6 @@ If you become interested in Tsuburaya’s tokusatsu works and decide to watch th
   * *Ultraman Neos* (1995/2000)
   * *Ultraman Zearth* (1996–1997)
 
-
 * **Heisei TDG & Related Ultraman Series (5 Works)**
   * *Ultraman Tiga* (1996–1997)
   * *Ultraman Dyna* (1997–1998)
@@ -304,14 +302,12 @@ If you become interested in Tsuburaya’s tokusatsu works and decide to watch th
   * *Ultraman Nice* (1999)
   * *Ultraman Cosmos* (2001–2002)
 
-
 * **ULTRA N PROJECT & High-Concept Heisei Ultraman Series**
   * *ULTRAMAN* (2004)
   * *Ultraman Nexus* (2004–2005)
   * *Ultraman Max* (2005–2006)
   * *Ultraman Mebius* (2006–2007)
   * *Ultra Galaxy Mega Monster Battle* (2007–2009)
-
 
 * **Heisei Cyber & Sci-Fi Series (Tsuburaya Pro)**
   * *Gridman the Hyper Agent* (1993–1994)
