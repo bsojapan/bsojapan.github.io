@@ -1,18 +1,25 @@
 ---
 layout: contents
-title: "Eiji Tsuburaya Works"
+title: "Toho & Tsuburaya Works"
 permalink: /static/02_earth/series_tuburaya.html
 image_back: "https://64.media.tumblr.com/e1e1899606ab0c54675cf39c70ada64f/3b073cfcedebde0c-5b/s2048x3072/4a8c8c90596207b7c8dd7f0c342c821bde4858c9.jpg"
 ---
+
 
 <details markdown="1">
   
 <summary>Index</summary>
 
 - [Overview](#overview)
-- []()
-
-
+　　- [Recreation Through Special Effects](#recreation-through-special-effects)
+   - [The Revival of Entertainment Cinema](#the-revival-of-entertainment-cinema)
+   - []()
+   - []()
+   - []()
+   - []()
+   - []()
+   - []()
+- [Vehicles](#vehicles)
 
 </details>
 
