@@ -8,5 +8,6 @@ index
 -  [STAR TREK]({{ site.url }}/static/01_univers/startrek.html)
 -  [STAR WARS]({{ site.url }}/static/01_univers/starwars.html)
 -  [BATTLESTAR GARACTICA]({{ site.url }}/static/01_univers/startrek.html)
+-  [SPACE BATTLESHIP YAMATO]({{ site.url }}/static/01_univers/yamato.html)
 
 
