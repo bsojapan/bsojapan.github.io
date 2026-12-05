@@ -104,6 +104,9 @@ If you become interested in Tsuburaya’s tokusatsu works and decide to watch th
 ### The list of Toho works
 
 * This list organizes films—including those in the sci-fi, "transformed human," and spectacle genres—into thematic groupings, with each group arranged in chronological order. ---
+<details markdown = "1">
+
+<summary>Show List<sammary>
 
 #### The Shōwa Era (1954–1989)
 
@@ -214,6 +217,7 @@ If you become interested in Tsuburaya’s tokusatsu works and decide to watch th
 * *Godzilla x Kong: The New Empire* (2024)
 
 ---
+</details>
 
 ## Vehicls
 
