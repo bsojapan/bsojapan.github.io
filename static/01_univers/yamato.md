@@ -53,4 +53,12 @@ The project originally began with Yoshinobu Nishizaki as producer, but when plan
 </details>
 
 
-## Vehicles
+## Vehicles (original)
+### Space Battleship Yamato
+### Farewell to Space Battleship Yamato: Warriors of Love (1978.08)
+### Space Battleship Yamato II (1978.10-)
+### Space Battleship Yamato: The New Voyage
+### Be Forever Yamato
+### Space Battleship Yamato III
+### Final Yamato
+## Vehicles (remake)
