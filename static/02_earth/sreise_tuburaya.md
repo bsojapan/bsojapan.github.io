@@ -62,6 +62,8 @@ atmospheric shockwave destruction of urban landscapes,
 and melted-wax lava effects. 
 In these works, 
 super-weapons themselves became central protagonists.
+
+For reference, it is said that in Japan, there are over 100 types of *kaiju* from the *Godzilla* series alone, more than 2,000 from the *Ultraman* series, and—when other works are included—a total exceeding 3,000; apparently, there are even some children who can remember them all
 </details>
 
 ### Demands of the Television Era
