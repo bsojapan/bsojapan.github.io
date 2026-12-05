@@ -34,7 +34,7 @@ In the real world of that era, rapid economic growth had led to widespread toxic
 It was in this climate that this work was born, set against a backdrop of alien invasion through radioactive contamination and the impending extinction of Earth.
 </details>
 
-#### Story
+### Story
 <details markdown="1">
   
 <summary>Contents</summary>
@@ -53,3 +53,4 @@ The project originally began with Yoshinobu Nishizaki as producer, but when plan
 </details>
 
 
+## Vehicles
