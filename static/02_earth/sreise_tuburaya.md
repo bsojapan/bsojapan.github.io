@@ -357,22 +357,24 @@ Due to the nature of these characters, the market for Toho-related and Ultra-ser
 #### The Super X
 #### The Super X2
 ### The Ultra Mecha 
-#### Jet VTOL (Ultraman)
+#### Science Special Search Party, Jet VTOL (Ultraman)
  Vertical Take-Off and Landing.
-#### Mini VTOL (Ultraman)
-#### Submarine S（SSSP Submarine）(Ultraman)
-#### Ultra Hawk 1（Ultra Hawk 001）(Ultra Seven)
-#### Ultra Hawk 2（Ultra Hawk 002）(Ultra Seven)
-#### Ultra Hawk 3（Ultra Hawk 003）(Ultra Seven)
-#### Pointer（TDF PO-1）(Ultra Seven)
-#### Magma Riser	TDF MR-1 (Ultra Seven)地底戦車）
-#### Hydranger	TDF HY-1 / HY-2 (Ultra Seven)特殊潜航艇）
-#### Station Hawk 1 / 2	TDF SH-1 / SH-2 (Ultra Seven)宇宙ステーションV3所属）
-#### Spaceship Max	 (Ultra Seven) 観測用宇宙船（第11話などに登場）
+#### Science Special Search Party, Mini VTOL (Ultraman)
+#### Science Special Search Party, Space VTOL (Ultraman)
+#### Science Special Search Party, Vellucidar (Ultraman)
+#### Science Special Search Party, Submarine S（SSSP Submarine）(Ultraman)
+#### Terrestrial Defense Force, Ultra Guard, Ultra Hawk 1（Ultra Hawk 001）(Ultra Seven)
+#### Terrestrial Defense Force, Ultra Guard, Ultra Hawk 2（Ultra Hawk 002）(Ultra Seven)
+#### Terrestrial Defense Force, Ultra Guard, Ultra Hawk 3（Ultra Hawk 003）(Ultra Seven)
+#### Terrestrial Defense Force, Ultra Guard, Pointer（TDF PO-1）(Ultra Seven)
+#### Terrestrial Defense Force, Ultra Guard, Magma Riser	TDF MR-1 (Ultra Seven)地底戦車）
+#### Terrestrial Defense Force, Ultra Guard, Hydranger	TDF HY-1 / HY-2 (Ultra Seven)特殊潜航艇）
+#### Terrestrial Defense Force, Ultra Guard, Station Hawk 1 / 2	TDF SH-1 / SH-2 (Ultra Seven)宇宙ステーションV3所属）
+#### Terrestrial Defense Force, Ultra Guard, Spaceship Max	 (Ultra Seven) 観測用宇宙船（第11話などに登場）
 #### TDF Fighter (Ultra Seven)
-#### MAT Arrow 1 (The Return of Ultraman)
-#### MAT Arrow 2 (The Return of Ultraman)
-#### TAC Falcon (Ultraman A)
+#### Terrestrial Defense Agency, Monster Attack Team, MAT Arrow 1 (The Return of Ultraman)
+#### Terrestrial Defense Agency, Monster Attack Team, MAT Arrow 2 (The Return of Ultraman)
+#### TAC Falcon (Ultraman Ace)
 #### Sky Whale (Ultraman Taro)
 #### GUTS Wing 1 (Ultraman Tiga)
 ### Sci-Fi movies
