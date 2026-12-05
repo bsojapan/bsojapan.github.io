@@ -346,7 +346,7 @@ If you become interested in Tsuburaya’s tokusatsu works and decide to watch th
 </details>
 
 
-## Vehicls
+## Vehicles
 
 ### Outline
 
