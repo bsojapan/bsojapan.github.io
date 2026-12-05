@@ -26,12 +26,14 @@ image_back: "https://64.media.tumblr.com/e1e1899606ab0c54675cf39c70ada64f/3b073c
 Given the nature of Eiji Tsuburaya’s work and the difficulty in obtaining models, this discussion will comprehensively cover both Toho productions and Tsuburaya Productions works.
 
 ## Overview
+
+
+
+### Recreation Through Special Effects
 <details markdown="1">
   
 <summary>Contents</summary>
 
-
-### Recreation Through Special Effects
 Eiji Tsuburaya’s work in special effects (Tokusatsu) traces 
 back to wartime documentary and military propaganda films of the prewar 
 and wartime eras, 
@@ -45,8 +47,13 @@ To reconstruct the imagery of flying aircraft and naval engagements,
 Tsuburaya turned to special effects. 
 The famous postwar episode in which GHQ inspectors mistook 
 his miniature footage for actual combat documentary remains well known.
+</details>
 
 ### The Revival of Entertainment Cinema
+<details markdown="1">
+  
+<summary>Contents</summary>
+
 In the postwar era, serving as the head of Toho’s special effects department, 
 Tsuburaya established a signature Tokusatsu style 
 utilizing suitmation (suit actors) paired with 
@@ -60,6 +67,10 @@ In these works,
 super-weapons themselves became central protagonists.
 
 ### Demands of the Television Era
+<details markdown="1">
+  
+<summary>Contents</summary>
+
 To meet the rising demand for entertainment programming 
 on beginning to spread television sets in Japan, 
 Tsuburaya concurrently established "Tsuburaya Productions" as his another business.
@@ -78,16 +89,27 @@ Its follow-up series,
 Ultraman (TBS / Tsuburaya Productions, 1966), 
 established the canonical "giant hero from outer space vs. giant monster" battle format, 
 a structural archetype that persists to this day.
+</details>
+
 
 ### Interlude and Captain Ultra
+<details markdown="1">
+  
+<summary>Contents</summary>
+
 Prior to producing their next entry, 
 the team took a brief respite and dedicated time to thorough preparation. 
 Broadcast during this interlude was Captain Ultra (Toei Tokyo Studio, 1967). 
 Relying heavily on set-based painted backdrops to simulate outer space, 
 this production shared a distinct visual style with American sci-fi series of the era 
 such as Star Trek: The Original Series and Voyage to the Bottom of the Sea.
+</details>
 
 ### The Pinnacle: Ultra Seven
+<details markdown="1">
+  
+<summary>Contents</summary>
+
 Returning fully prepared, 
 Tsuburaya launched Ultra Seven (TBS / Tsuburaya Productions, 1967). 
 Featuring a more elaborate and diverse fleet of defense vehicles, 
@@ -98,8 +120,13 @@ more often powerful, intelligent extraterrestrials rather than rampaging monster
 It stands as perhaps the most exceptional, 
 sophisticated sci-fi masterpiece in the entire Ultra series, 
 engineered to engage audiences of all ages.
+</details>
 
 ### The Current State of Japanese Tokusatsu and Tsuburaya's Legacy
+<details markdown="1">
+  
+<summary>Contents</summary>
+
 As observed in modern Japanese CG works like Shirogumi’s Godzilla series, contemporary Japanese visual effects prioritize an artistic, cinematic sense of reality over strict physical simulation. Unlike Western CG lineages originating from physics-based simulations—such as Triple-I, MAGI, Industrial Light & Magic (ILM), and Pixar (formerly the Lucasfilm Computer Division)— Japanese VFX often relies on 3D modeling, ray tracing, and surface texturing aimed at visual plausibility rather than full physical simulation. While this approach significantly reduces production costs, it places a heavy demand on the natural-scientific intuition of the CG artist. If full-scale, physics-driven VFX represents “Class-A,” Japanese technique strives to be a masterclass in top-tier “Class-B” artisanal craftsmanship.
 
 In contrast, the newer entry Ultra Q: Dark Fantasy(2004, 26 episods) conveys an entirely different tone from the original Ultra Q. By replacing physical Tokusatsu with lightweight CGI, the production settles into a purely visual narrative construct— a clear departure from the foundational Tokusatsu pursuit of tangible, physical reality pioneered by Eiji Tsuburaya. The modern trend of converting Tokusatsu-driven works into lighter fantasy storytelling powered by budget CG ultimately highlights the unique historical standing and craftsmanship of the original "Ultra Q" and "Ultra Seven."
