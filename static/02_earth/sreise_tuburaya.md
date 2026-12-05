@@ -247,7 +247,9 @@ If you become interested in Tsuburaya’s tokusatsu works and decide to watch th
   * *Godzilla: King of the Monsters* (2019)
   * *Godzilla vs. Kong* (2021)
   * *Godzilla x Kong: The New Empire* (2024)
+
 ---
+
 </details>
 
 <details markdown="1">
