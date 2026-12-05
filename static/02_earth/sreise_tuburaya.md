@@ -27,8 +27,6 @@ Given the nature of Eiji Tsuburaya’s work and the difficulty in obtaining mode
 
 ## Overview
 
-
-
 ### Recreation Through Special Effects
 <details markdown="1">
   
@@ -65,6 +63,7 @@ atmospheric shockwave destruction of urban landscapes,
 and melted-wax lava effects. 
 In these works, 
 super-weapons themselves became central protagonists.
+</details>
 
 ### Demands of the Television Era
 <details markdown="1">
