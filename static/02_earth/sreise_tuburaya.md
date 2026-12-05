@@ -353,4 +353,19 @@ The mechanical props used by the special effects department at Toho—once led b
 
 Due to the nature of these characters, the market for Toho-related and Ultra-series mechanical designs—even within Japan—is small, and the variety of available products is limited. Furthermore, contractual obligations between manufacturers and the intellectual property rights holders entail ongoing costs, such as those for maintaining production molds and ensuring continued manufacturing and sales. Consequently, the products released are restricted to a narrow range of specific designs; releases occur only intermittently and sporadically, and opportunities for re-releases are limited. On very rare occasions, large-scale, high-priced models may be produced in small quantities.
 
-
+### Godzilla and Kaiju series
+#### The Super X
+#### The Super X2
+### The Ultra Mecha 
+#### Jet VTOL (Ultraman)
+ Vertical Take-Off and Landing.
+#### Mini VTOL (Ultraman)
+#### Submarine S（SSSP Submarine）(Ultraman)
+#### Ultra Hawk 1（Ultra Hawk 001）(Ultra Seven)
+#### Pointer（TDF PO-1）(Ultra Seven)
+#### MAT Arrow 1 (The Return of Ultraman)
+#### TAC Falcon (Ultraman A)
+#### Sky Whale (Ultraman Taro)
+#### GUTS Wing 1 (Ultraman Tiga)
+### Sci-Fi movies
+#### The Black Shark 
