@@ -16,7 +16,7 @@ image_back: "https://64.media.tumblr.com/e1e1899606ab0c54675cf39c70ada64f/3b073c
    - [Demands of the Television Era](#demands-of-the-television-era)
    - [Interlude and Captain Ultra](#interlude-and-captain-ultra)
    - [The Pinnacle: Ultra Seven](#the-pinnacle-ultra-seven)
-   - [The Current State of Japanese Tokusatsu and Tsuburaya's Legacy](#the-current-state-of-japanese-tokusatsu-and-tsuburaya-s-legacy)
+   - [The Current State of Japanese Tokusatsu and Tsuburaya's Legacy](#the-current-state-of-japanese-tokusatsu-and-tsuburayas-legacy)
    - [The lists of Toho and Tsuburaya works](#the-lists-of-toho-and-tsuburaya-works)
 - [Vehicles](#vehicles)
 
