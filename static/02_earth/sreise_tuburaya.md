@@ -11,10 +11,10 @@ image_back: "https://64.media.tumblr.com/e1e1899606ab0c54675cf39c70ada64f/3b073c
 <summary>Index</summary>
 
 - [Overview](#overview)
-　　- [Recreation Through Special Effects](#recreation-through-special-effects)
+   - [Recreation Through Special Effects](#recreation-through-special-effects)
    - [The Revival of Entertainment Cinema](#the-revival-of-entertainment-cinema)
    - []()
-   - []()
+   - []()j
    - []()
    - []()
    - []()
