@@ -23,7 +23,6 @@ image_back: "https://64.media.tumblr.com/e1e1899606ab0c54675cf39c70ada64f/3b073c
 
 </details>
 
-## test 
 ## Overview
 Given the nature of Eiji Tsuburaya’s work and the difficulty in obtaining models, this page will comprehensively cover both Toho productions and Tsuburaya Productions works.
 
@@ -92,7 +91,7 @@ established the canonical "giant hero from outer space vs. giant monster" battle
 a structural archetype that persists to this day.
 </details>
 
-
+## test 
 ### Interlude and Captain Ultra
 <details markdown="1">
   
