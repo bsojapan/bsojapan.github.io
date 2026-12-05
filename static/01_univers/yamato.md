@@ -22,7 +22,7 @@ Space Battleship Yamato often draws mixed reactions from certain audiences becau
 What makes this work truly groundbreaking is its core concept: whereas previous sci-fi works centered on rocket-based, saucer-shaped, or purely imaginative spacecraft, this series took an ocean-going battleship and converted it directly into a starship. Furthermore, it was crafted in the format of a grand naval odyssey—a perilous space voyage battling unknown extraterrestrial invaders possessing far superior civilization and technology.
 Woven into these desperate battles against overwhelming odds is the Japanese spirit of Bushido (the way of the warrior). As the story unfolds, the enemy's own motives and circumstances are gradually revealed, evolving into a sweeping space romance where former adversaries eventually forge bonds of mutual respect and friendship in the sequels.
 
-### Recreation Through Special Effects
+### AAA
 <details markdown="1">
   
 <summary>Contents</summary>
