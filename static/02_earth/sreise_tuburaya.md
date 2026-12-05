@@ -97,3 +97,15 @@ In contrast, the newer entry Ultra Q: Dark Fantasy(2004, 26 episods) conveys an 
 
 If you become interested in Tsuburaya’s tokusatsu works and decide to watch them, be sure to add *Ultra Q* to your list.
 </details>
+
+## Vehicls
+
+### Outline
+
+The mechanical props used by the special effects department at Toho—once led by Eiji Tsuburaya—and those used by Tsuburaya Productions are essentially one and the same; they were often crafted in workshops associated with these teams (including those involving Toru Narita) and subsequently repurposed across multiple productions. A prime example is the UN VTOL craft from the Toho film *Gorath* (1961), which later appeared as the "Jet Beetle" in *Ultraman* (1966). In many other instances, individual components were salvaged from existing props and reused elsewhere.
+
+
+
+Due to the nature of these characters, the market for Toho-related and Ultra-series mechanical designs—even within Japan—is small, and the variety of available products is limited. Furthermore, contractual obligations between manufacturers and the intellectual property rights holders entail ongoing costs, such as those for maintaining production molds and ensuring continued manufacturing and sales. Consequently, the products released are restricted to a narrow range of specific designs; releases occur only intermittently and sporadically, and opportunities for re-releases are limited. On very rare occasions, large-scale, high-priced models may be produced in small quantities.
+
+
