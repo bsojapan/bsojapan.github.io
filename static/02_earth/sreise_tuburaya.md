@@ -218,6 +218,99 @@ If you become interested in Tsuburaya’s tokusatsu works and decide to watch th
 ---
 </details>
 
+<details markdown="1">
+  
+<summary>Show List</summary>
+
+#### 1950s - 1980s (Showa Era)
+
+* **Showa Ultraman Series (10 Works)**
+  * *Ultra Q* (1966)
+  * *Ultraman* (1966–1967)
+  * *Ultra Seven* (1967–1968)
+  * *The Return of Ultraman* (1971–1972)
+  * *Ultraman Ace* (1972–1973)
+  * *Ultraman Taro* (1973–1974)
+  * *Ultraman Leo* (1974–1975)
+  * *The Ultraman* (1979–1980)
+  * *Ultraman 80* (1980–1981)
+  * *Ultraman: The Adventure Begins* (1989)
+
+* **Sci-Fi Mecha & Non-Ultraman Series (Tsuburaya Pro)**
+  * *Mighty Jack* (1968)
+  * *Fight! Mighty Jack* (1968)
+  * *Operation: Mystery!* (1968–1969)
+  * *Emergency Directive 10-4・10-10* (1972)
+
+* **Hero & Fantasy Sci-Fi Series (Tsuburaya Pro)**
+  * *Mirror Man* (1971–1972)
+  * *Redman* (1972)
+  * *Triple Fighter* (1972)
+  * *Fireman* (1973)
+  * *Jumborg A* (1973)
+  * *Army of the Apes* (1974–1975)
+  * *Dinosaur Exploration Team Born Free* (1976–1977)
+  * *Dinosaur War Aizenborg* (1977–1978)
+  * *Dinosaur Corps Koseidon* (1978–1979)
+---
+
+#### 1990s - 2010s (Heisei & Millennium Eras)
+
+* **Heisei Early & Overseas Ultraman Series (4 Works)**
+  * *Ultraman: Towards the Future* (1990)
+  * *Ultraman: The Ultimate Hero* (1993)
+  * *Ultraman Neos* (1995/2000)
+  * *Ultraman Zearth* (1996–1997)
+
+
+* **Heisei TDG & Related Ultraman Series (5 Works)**
+  * *Ultraman Tiga* (1996–1997)
+  * *Ultraman Dyna* (1997–1998)
+  * *Ultraman Gaia* (1998–1999)
+  * *Ultraman Nice* (1999)
+  * *Ultraman Cosmos* (2001–2002)
+
+
+* **ULTRA N PROJECT & High-Concept Heisei Ultraman Series**
+  * *ULTRAMAN* (2004)
+  * *Ultraman Nexus* (2004–2005)
+  * *Ultraman Max* (2005–2006)
+  * *Ultraman Mebius* (2006–2007)
+  * *Ultra Galaxy Mega Monster Battle* (2007–2009)
+
+
+* **Heisei Cyber & Sci-Fi Series (Tsuburaya Pro)**
+  * *Gridman the Hyper Agent* (1993–1994)
+  * *Booska! Booska!!* (1999–2000)
+  * *Comet-God-WoO* (2006)
+  * *Operation: Mystery! Second File* (2007)
+---
+
+#### 2010s - Present (Reiwa & Modern Era)
+
+* **New Generation Ultraman Series**
+* *Ultraman Ginga* (2013)
+* *Ultraman Ginga S* (2014)
+* *Ultraman X* (2015)
+* *Ultraman Orb* (2016)
+* *Ultraman Geed* (2017)
+* *Ultraman R/B* (2018)
+* *Ultraman Taiga* (2019)
+* *Ultraman Z* (2020)
+* *Ultraman Trigger: New Generation Tiga* (2021)
+* *Ultraman Decker* (2022)
+* *Ultraman Blazar* (2023)
+* *Ultraman Arc* (2024)
+
+* **Reiwa Modern Animation & Feature Projects**
+　　* *SSSS.GRIDMAN* (2018)
+　　* *SSSS.DYNAZENON* (2021)
+　　* *Shin Ultraman* (2022)
+　　* *Gridman Universe* (2023)
+　　* *Ultraman: Rising* (2024)
+</details>
+
+
 ## Vehicls
 
 ### Outline
