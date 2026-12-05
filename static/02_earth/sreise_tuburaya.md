@@ -368,9 +368,9 @@ Due to the nature of these characters, the market for Toho-related and Ultra-ser
 #### Ultra Hawk 2（Ultra Hawk 002)
 #### Ultra Hawk 3（Ultra Hawk 003)
 #### Pointer（TDF PO-1）
-#### Magma Riser	TDF MR-1 
-#### Hydranger	TDF HY-1 / HY-2 
-#### Station Hawk 1 / 2	TDF SH-1 / SH-2 
+#### Magma Riser	(TDF MR-1)
+#### Hydranger	(TDF HY-1 / HY-2)
+#### Station Hawk 1 / 2	(TDF SH-1 / SH-2 )
 宇宙ステーションV3所属
 #### Spaceship Max
 観測用宇宙船（第11話などに登場）
@@ -378,8 +378,8 @@ Due to the nature of these characters, the market for Toho-related and Ultra-ser
 ### Ultra Mecha, The Return of Ultraman, Terrestrial Defense Agency, Monster Attack Team
 #### MAT Arrow 1 
 #### MAT Arrow 2
-### Ultraman Ace
-#### TAC Falcon
+### Ultra Mecha, Other Ultraman
+#### TAC Falcon (Ultraman Ace)
 #### Sky Whale (Ultraman Taro)
 #### GUTS Wing 1 (Ultraman Tiga)
 ### Sci-Fi movies
