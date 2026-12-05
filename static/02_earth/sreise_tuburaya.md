@@ -286,6 +286,7 @@ If you become interested in Tsuburaya’s tokusatsu works and decide to watch th
   * *Dinosaur Exploration Team Born Free* (1976–1977)
   * *Dinosaur War Aizenborg* (1977–1978)
   * *Dinosaur Corps Koseidon* (1978–1979)
+ 
 ---
 
 #### 1990s - 2010s (Heisei & Millennium Eras)
@@ -315,6 +316,7 @@ If you become interested in Tsuburaya’s tokusatsu works and decide to watch th
   * *Booska! Booska!!* (1999–2000)
   * *Comet-God-WoO* (2006)
   * *Operation: Mystery! Second File* (2007)
+ 
 ---
 
 #### 2010s - Present (Reiwa & Modern Era)
