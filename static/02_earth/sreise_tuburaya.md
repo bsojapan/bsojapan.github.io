@@ -104,9 +104,9 @@ If you become interested in Tsuburaya’s tokusatsu works and decide to watch th
 ### The list of Toho works
 
 * This list organizes films—including those in the sci-fi, "transformed human," and spectacle genres—into thematic groupings, with each group arranged in chronological order. ---
-<details markdown = "1">
-
-<summary>Show List<sammary>
+<details markdown="1">
+  
+<summary>Show List</summary>
 
 #### The Shōwa Era (1954–1989)
 
