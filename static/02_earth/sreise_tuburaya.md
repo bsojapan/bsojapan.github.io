@@ -362,8 +362,16 @@ Due to the nature of these characters, the market for Toho-related and Ultra-ser
 #### Mini VTOL (Ultraman)
 #### Submarine S（SSSP Submarine）(Ultraman)
 #### Ultra Hawk 1（Ultra Hawk 001）(Ultra Seven)
+#### Ultra Hawk 2（Ultra Hawk 002）(Ultra Seven)
+#### Ultra Hawk 3（Ultra Hawk 003）(Ultra Seven)
 #### Pointer（TDF PO-1）(Ultra Seven)
+#### Magma Riser	TDF MR-1 (Ultra Seven)地底戦車）
+#### Hydranger	TDF HY-1 / HY-2 (Ultra Seven)特殊潜航艇）
+#### Station Hawk 1 / 2	TDF SH-1 / SH-2 (Ultra Seven)宇宙ステーションV3所属）
+#### Spaceship Max	 (Ultra Seven) 観測用宇宙船（第11話などに登場）
+#### TDF Fighter (Ultra Seven)
 #### MAT Arrow 1 (The Return of Ultraman)
+#### MAT Arrow 2 (The Return of Ultraman)
 #### TAC Falcon (Ultraman A)
 #### Sky Whale (Ultraman Taro)
 #### GUTS Wing 1 (Ultraman Tiga)
