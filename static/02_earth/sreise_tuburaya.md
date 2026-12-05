@@ -359,10 +359,10 @@ Due to the nature of these characters, the market for Toho-related and Ultra-ser
 ### The Ultra Mecha, Ultraman, Science Special Search Party
 ####  Jet VTOL
  Vertical Take-Off and Landing.
-#### Science Special Search Party, Mini VTOL (Ultraman)
-#### Space VTOL (Ultraman)
-#### Science Special Search Party, Vellucidar (Ultraman)
-#### Science Special Search Party, Submarine S（SSSP Submarine）(Ultraman)
+#### Mini VTOL
+#### Space VTOL
+#### Vellucidar
+#### Submarine S（SSSP Submarine）
 ### Ultra Mecha, Ultra Seven, Terrestrial Defense Force, Ultra Guard, 
 #### Ultra Hawk 1（Ultra Hawk 001)
 #### Ultra Hawk 2（Ultra Hawk 002)
