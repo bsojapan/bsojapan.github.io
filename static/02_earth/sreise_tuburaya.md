@@ -21,6 +21,8 @@ image_back: "https://64.media.tumblr.com/e1e1899606ab0c54675cf39c70ada64f/3b073c
   
 <summary>Contents</summary>
 
+Given the nature of Eiji Tsuburaya’s work and the difficulty in obtaining models, this discussion will comprehensively cover both Toho productions and Tsuburaya Productions works.
+
 ### Recreation Through Special Effects
 Eiji Tsuburaya’s work in special effects (Tokusatsu) traces 
 back to wartime documentary and military propaganda films of the prewar 
