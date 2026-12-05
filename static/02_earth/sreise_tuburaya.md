@@ -101,7 +101,7 @@ In contrast, the newer entry Ultra Q: Dark Fantasy(2004, 26 episods) conveys an 
 If you become interested in Tsuburaya’s tokusatsu works and decide to watch them, be sure to add *Ultra Q* to your list.
 </details>
 
-### The list of Toho and Tsuburaya works
+### The lists of Toho and Tsuburaya works
  This list organizes films—including those in the sci-fi, "transformed human," and spectacle genres—into thematic groupings, with each group arranged in chronological order. ---
 <details markdown="1">
   
