@@ -110,10 +110,10 @@ If you become interested in Tsuburaya’s tokusatsu works and decide to watch th
 #### The Shōwa Era (1954–1989)
 
 * **[The Shōwa Godzilla Series (15 films in total)] (1954–1975)**
- * *Godzilla* (1954)
- * *Godzilla Raids Again* (1955)
- * *King Kong vs. Godzilla* (1962)
- * *Mothra vs. Godzilla* (1964)
+  * *Godzilla* (1954)
+  * *Godzilla Raids Again* (1955)
+  * *King Kong vs. Godzilla* (1962)
+  * *Mothra vs. Godzilla* (1964)
  * *Ghidorah, the Three-Headed Monster* (1964)
  * *Invasion of Astro-Monster* (1965)
  * *Ebirah, Horror of the Deep* (1966)
