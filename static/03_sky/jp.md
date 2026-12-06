@@ -7,7 +7,15 @@ image_back: "/assets/images/p_wall_univers.jpg"
 
 ## index
 
-## WWII or After WWII
+## Down 
+<details markdown="1">
+  
+  <summary>contents</summary>
+  
+  
+</details>
+
+## WWII 
 ### Force 
 #### Type and Class name 1
 ##### Vehicle name 1
@@ -30,7 +38,7 @@ https://images.unsplash.com/photo-1502082553048-f009c37129b9?w=400|https://examp
 {% include multitile.html data=my_tiles size="150" %}
 
 
-## WWII or After WWII
+## After WWII
 ### Force 
 #### Type and Class name 1
 ##### Vehicle name 1
