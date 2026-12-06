@@ -220,10 +220,17 @@ This is a variant of Navy Test Careier Fighter (A5M). The Army, which formalized
 </details>
 
 ### Army Nakajima Ki-27 Type 97 Fighter Nate (Tei Koyama)
+<details markdown="1">
+  
+  <summary>contents</summary>
 
 Before the outbreak of the Pacific War, he was active in the early stages of the Sino-Japanese War. The Army, based on the navy’s 9-Shi single-seat fighter in 1935, two years before the start of the Sina-Japan War, reviewed a prototype of Mitsubishi Heavy Industries’ Ki-18, but rejected it because it was a naval aircraft, and decided to use an old-fashioned biplane. The Ki-10 of Kawasaki Aircraft was used as a ninety-five type fighter. In April 1936, three companies, Nakajima, Mitsubishi, and Kawasaki, were instructed to make competitive prototypes of low-wing monoplane fighters. Participated in the Ki-33, which reflects the engine replacement of the Ki-18 and twisted down the wing tip stall countermeasures, but the Kawasaki Ki-28, which has a liquid-cooled engine, was not adopted on the grounds of reliability. After the Marco Polo Bridge Incident occurred, in September 1937 Nakajima no Ki-27 was adopted as the Type 97 fighter in a hurry. The decision to dislike water-cooled engines may have been an indirect cause of delaying the spread of design, manufacturing, and maintenance technologies related to water-cooled aircraft for Japanese aircraft, as was the case with the Navy Nakajima Type 3 carrier-based fighter.
+</details>
 
 ### Mitsubishi A5M Type 96 carrier-based fighter Clode (Jiro Horikoshi)
+<details markdown="1">
+  
+  <summary>contents</summary>
 
 It is the world’s first monoplane all-metal aircraft on board. A mass-produced version of the 9th trial single-seat fighter. Participated in the attack on Pearl Harbor. All derived types are:
 
@@ -244,6 +251,7 @@ Type 96 Type 3 Carrier-Based Fighter
 The first of the six prototypes is a model of the airplane that appears in Ghibli The wind Rises, but the reverse gull wing is gone from the second one onwards. Instead of adopting a leg retraction, spats were adopted and high performance at that time was obtained. The windshield is only on the front and is an open type.
 
 https://en.wikipedia.org/wiki/Mitsubishi_A5M
+</details>
 
 ## WWII 
 ### Force 
