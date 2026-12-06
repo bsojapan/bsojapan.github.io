@@ -20,6 +20,7 @@ In 1785, he attempted flight on a riverbank, but his flight surprised the people
 and was arrested and exiled by the Okayama domain. 
 After moving to Shizuoka, he became a dental instrument technician, 
 but the details of what happened after that are unclear.
+
 [Chuhachi NINOMIYA](https://en.wikipedia.org/wiki/Ch%C5%ABhachi_Ninomiya), 
 a conscripted soldier from Marugame, Kagawa, noticed the gliding of crows and in 1891,
 took off a rubber-powered model with a total length of 350 mm and a total width of about 450 mm. 
@@ -27,6 +28,7 @@ His proposal for a manned aircraft,
 the “[Tamamushi-type flying machine](https://ja.m.wikipedia.org/wiki/%E4%BA%8C%E5%AE%AE%E5%BF%A0%E5%85%AB#%E7%8E%89%E8%99%AB%E5%9E%8B%E9%A3%9B%E8%A1%8C%E5%99%A8),” 
 was rejected by his military superiors. After retiring from the military, 
 he was successful in a private company and aimed to manufacture a prototype aircraft, but gave up when he heard about the Wright brothers’ flight.
+
 
 For Japan, as with other technologies, aircraft technology was also effective in acquiring technology through the support of European countries and the United States by dispatching manufacturer engineers. In the process of transitioning from a wooden aircraft to a metal one, it seems that they have mastered problem-solving skills, especially regarding strength structures and operating mechanisms. Under these circumstances, manufacturers seem to have secured human resources with aerodynamic knowledge and trained excellent design engineers. However, it seems that machine tools depended on Europe and the United States.
 
