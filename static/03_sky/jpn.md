@@ -29,8 +29,9 @@ period of development
 - Army Mitsubishi Ki-15 Type 97 Headquarters Reconnaissance Plane (Fumihiko Kono)
 - Army Mitsubishi Ki-18 (rejected) (Jiro Horikoshi)
 - Army Nakajima Ki-27 Type 97 Fighter Nate (Tei Koyama)
-- Mitsubishi A5M Type 96 carrier-based fighter Clode (Jiro Horikoshi) 
-  </details>
+- Mitsubishi A5M Type 96 carrier-based fighter Clode (Jiro Horikoshi)
+  
+</details>
   
 ## Down 
 <details markdown="1">
