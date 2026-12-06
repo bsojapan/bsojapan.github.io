@@ -18,16 +18,6 @@ INDEX
 
   [link](https://sites.google.com/view/blueskyandoceans/categories/under-the-water-surface?authuser=0)
 
-  
-Fiction vehicles (Japanese MANGA)                                            
-
-707 1世（PKNバージョン）（サブマリン 707R） 1/1000
-
-青の１号 コーバック（青） 1/1000
-
-青の6号（青） 1/1000
-
-ムスカ1号 ベルグ艦（青の6号） 1/700
 
 
 
@@ -35,32 +25,21 @@ under the water surface
 
 Submarine and Submaersible  museum
 Fiction vehicles (Japanese MANGA)                                            
+## Fiction vehicles (Japanese MANGA)                                            
 
-707 1世（PKNバージョン）（サブマリン 707R） 1/1000
+### 707 1世（PKNバージョン）（サブマリン 707R） 1/1000
+### 青の１号 コーバック（青） 1/1000
+### 青の6号（青） 1/1000
+### ムスカ1号 ベルグ艦（青の6号） 1/700
 
-青の１号 コーバック（青） 1/1000
-
-青の6号（青） 1/1000
-
-ムスカ1号 ベルグ艦（青の6号） 1/700
-
-Non-fiction vehicles                                                                       
-
-Research deep submergence vehicles　
-
-DSV-2 Alvin (US. 1964 -- ) Woods Hole Oceanographic Institution、WHOI 
-
-Shinkai (Japan:1970 -- 1977) Shinkai (first generation)
-
-Nautile (France :1984 -- ) 
-
-Mir 1 and Mir 2 (1987/Soviet） 1/144 
+## Non-fiction vehicles -- Research deep submergence vehicles　
+### DSV-2 Alvin (US. 1964 -- ) Woods Hole Oceanographic Institution、WHOI 
+### Shinkai (Japan:1970 -- 1977) Shinkai (first generation)
+### Nautile (France :1984 -- ) 
+### Mir 1 and Mir 2 (1987/Soviet） 1/144 
 
 
-Military submarines
-
-
-## Until end of WWII Era
+## Military submarines -- Until end of WWII Era
 
 ### The Resurgam II (UK:1879) 
 
@@ -87,8 +66,7 @@ Military submarines
 
 ### X-craft (X class submarine) X-6 / X-25 Xクラフト （1943年 イギリス） 1/144　
 
-## Post WWII
-
+## Military submarine -- Post WWII
 
 ### ゆうしお型・さちしお ゆうしお型 （1989年 日本）
 ### はましお ゆうしお型練習潜水艦 （1985年 日本）  
