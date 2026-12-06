@@ -15,6 +15,8 @@ INDEX
   
   
   </Details>  
+
+  [link](https://sites.google.com/view/blueskyandoceans/categories/under-the-water-surface?authuser=0)
 Fiction vehicles (Japanese MANGA)                                            
 
 707 1世（PKNバージョン）（サブマリン 707R） 1/1000
