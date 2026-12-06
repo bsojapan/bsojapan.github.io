@@ -1,4 +1,4 @@
----
+y---
 layout: index
 title: "top index"
 permalink: /static/
@@ -33,13 +33,13 @@ image_back: "/assets/images/p_wall_sky.jpg"
     - [Germany]( {{ site_url }}/static/04_land/)
     - [UK]( {{ site_url }}/static/04_land/)
     - [Others]( {{ site_url }}/static/04_land/)
-  - [On the water]( {{ site_url }}/static/05_water/index.html)
+  - [On the water]( {{ site_url }}/static/05_ship/index.html)
 
     Miritary
-    - [USA]( {{ site_url }}/static/05_water/)
-    - [Japan]( {{ site_url }}/static/05_water/)
-    - [Others]( {{ site_url }}/static/04_water/)
-    - []( {{ site_url }}/static/05_water/)
+    - [USA]( {{ site_url }}/static/05_ship/)
+    - [Japan]( {{ site_url }}/static/05_ship/)
+    - [Others]( {{ site_url }}/static/04_ship/)
+    - []( {{ site_url }}/static/05_ship/)
   - [Under the waer surface]( {{ site_url }}/static/06_under/index.html)
 
     Research & Commertial
