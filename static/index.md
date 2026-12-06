@@ -29,7 +29,7 @@ image_back: "/assets/images/p_wall_sky.jpg"
     - []( {{ site_url }}/static/03_sky/)
   - [On the ground]( {{ site_url }}/static/04_land/index.html)
     - [USA]( {{ site_url }}/static/04_land/)
-    - [Jaoan]( {{ site_url }}/static/04_land/)
+    - [Japan]( {{ site_url }}/static/04_land/)
     - [Germany]( {{ site_url }}/static/04_land/)
     - [UK]( {{ site_url }}/static/04_land/)
     - [Others]( {{ site_url }}/static/04_land/)
