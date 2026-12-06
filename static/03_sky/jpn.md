@@ -60,6 +60,20 @@ First flight in 1921, formalized in 1923. A domestically-produced biplane single
 
 wikipedia: Mitsubishi 1MF [EN](https://en.wikipedia.org/wiki/Mitsubishi_1MF) [JP](https://ja.wikipedia.org/wiki/%E4%B8%80%E3%80%87%E5%BC%8F%E8%89%A6%E4%B8%8A%E6%88%A6%E9%97%98%E6%A9%9F)
 
+Dawn
+
+- Mitsubishi 1MF Type 10 carrier-based fighter (designed by invited engineers)
+- Nakajima A1N Type 3 carrier-based fighter (licensed modification)
+- Nakajima A2N Type 90 carrier-based fighter (Takao Yoshida)
+- (A3N/M 7-Shi Carrier Fighter)
+- Nakajima Navy 7-Shi Experimental Carrier Fighter (Tei Koyama)
+- Mitsubishi Navy 7-Shi Experimental Carrier Fighter (1MF10) (Jiro Horikoshi)
+- Nakajima A4N Type 95 carrier-based fighter Nakajima YM (Shigenobu Mori)
+- Army Type 91 Nakajima fighter (invited engineer)
+- Army Kawasaki Ki 5 (rejected) (instructed by Richard Vogt)
+- Army Kawasaki Ki-10 Type 95 Fighter Perry (Takeo Doi)
+- Army Nakajima Ki-11 (Type 95 fighter not adopted) (Shinroku Inoue)
+
 
 ## WWII 
 ### Force 
