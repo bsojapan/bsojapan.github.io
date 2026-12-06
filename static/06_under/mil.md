@@ -91,10 +91,15 @@ The I-15 type submarine is also called the Type B cruiser submarine, and is an a
 伊19準潜乙型(日本:1943)
 </details>
 
-X-craft (X class submarine) X-6 / X-25 Xクラフト （1943年 イギリス） 1/144　・Xクラフト X-25 （1943年 イギリス） 1/144   The X craft or X class submarine is a British mini-submarine with a length of 15 meters. It was developed and improved from the Chariot manned torpedo, a two-seater timer-operated warhead-carrying underwater motorcycle. It ha
+#### X-craft (X class submarine) X-6 / X-25 Xクラフト （1943年 イギリス） 1/144　・Xクラフト X-25 （1943年 イギリス） 1/144  
+<details markdown="1">
+  
+<summary>Index</summary>
+
+The X craft or X class submarine is a British mini-submarine with a length of 15 meters. It was developed and improved from the Chariot manned torpedo, a two-seater timer-operated warhead-carrying underwater motorcycle. It ha
+</details>
 
 ### Post WWII
-
 
 #### ゆうしお型・さちしお ゆうしお型 （1989年 日本）・はましお ゆうしお型練習潜水艦 （1985年 日本） 
 <details markdown="1">
