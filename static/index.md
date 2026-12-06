@@ -13,10 +13,34 @@ image_back: "/assets/images/p_wall_sky.jpg"
     - [STAR TREK]( {{ site_url }}/static/01_univers/startrek.html)
     - [SPACE BATTLESHIP YAMATO]( {{ site_url }}/static/01_univers/yamato.html)
   - [Around the Earth]( {{ site_url }}/static/02_earth/index.html)
+    Sci-Fi and Fantasy
     - [JERRY ANDERSON'S WORKS]( {{ site_url }}/static/02_earth/ga_index.html)
     - [MOBILE SUITS GUNDAM series]( {{ site_url }}/static/02_earth/series_gundam)
+    - [TOHO & TSUBURAYA Production]( {{ site_url }}/static/02_earth/series_ tuburaya.html)
     - []( {{ site_url }}/static/02_earth/)
     - []( {{ site_url }}/static/02_earth/)
-- []( {{ site_url }}/static/03_sky/)
-- []( {{ site_url }}/static/03_sky/) 
+    Real & Theoritical
+    - []( {{ site_url }}/static/02_earth/index.html)
+  - [In the sky]( {{ site_url }}/static/03_sky/)
+    - []( {{ site_url }}/static/03_sky/) 
+    - []( {{ site_url }}/static/03_sky/) 
+    - []( {{ site_url }}/static/03_sky/)
+  - [On the ground]( {{ site_url }}/static/04_land/index.html)
+    - []( {{ site_url }}/static/04_land/)
+    - []( {{ site_url }}/static/04_land/)
+    - []( {{ site_url }}/static/04_land/)
+    - []( {{ site_url }}/static/04_land/)
+  - []( {{ site_url }}/static/05_water/)
+    - []( {{ site_url }}/static/05_water/)
+    - []( {{ site_url }}/static/05_water/)
+    - []( {{ site_url }}/static/04_water/)
+    - []( {{ site_url }}/static/05_water/)
+  - []( {{ site_url }}/static/06_under/)
+    - []( {{ site_url }}/static/06_under/)
+    - []( {{ site_url }}/static/06_under/)
+    - []( {{ site_url }}/static/06_under/)
+    - []( {{ site_url }}/static/06_under/)
+
+
+
 
