@@ -5,7 +5,7 @@ permalink: /static/03_sky/jpn.html
 image_back: "/assets/images/p_wall_univers.jpg"
 ---
 
-## index
+index
 <details markdown="1">
   
   <summary>index</summary>
