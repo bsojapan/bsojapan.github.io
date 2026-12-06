@@ -24,7 +24,7 @@ INDEX
 under the water surface
 
 Submarine and Submaersible  museum
-Fiction vehicles (Japanese MANGA)                                            
+                                           
 ## Fiction vehicles (Japanese MANGA)                                            
 
 ### 707 1世（PKNバージョン）（サブマリン 707R） 1/1000
