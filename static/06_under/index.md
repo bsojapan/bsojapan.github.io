@@ -4,26 +4,19 @@ title: "under the Watersurface"
 permalink: /static/06_under/
 image_back: "/assets/images/p_wall_under.jpg"
 ---
-
+under the water surface
 
 Submarine and Submaersible  museum
 
-INDEX
+## INDEX
 <Details markdown="1">
   
   <summary>index</summary>
   
   
-  </Details>  
+</Details>  
 
   [link](https://sites.google.com/view/blueskyandoceans/categories/under-the-water-surface?authuser=0)
-
-
-
-
-under the water surface
-
-Submarine and Submaersible  museum
                                            
 ## Fiction vehicles (Japanese MANGA)                                            
 ### 707 1世（PKNバージョン）（サブマリン 707R） 1/1000
