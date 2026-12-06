@@ -14,8 +14,14 @@ image_back: "/assets/images/p_wall_univers.jpg"
   
 The history of the first flight in Japan is unclear.
 
-Kokichi UKITA was a paper craftsman, but he became interested in bird flight and created a glider by analyzing the weight balance of a bird’s body and wings. In 1785, he attempted flight on a riverbank, but his flight surprised the people and caused a commotion, and was arrested and exiled by the Okayama domain. After moving to Shizuoka, he became a dental instrument technician, but the details of what happened after that are unclear.
-Chuhachi NINOMIYA, a conscripted soldier from Marugame, Kagawa, noticed the gliding of crows and in 1891, took off a rubber-powered model with a total length of 350 mm and a total width of about 450 mm. His proposal for a manned aircraft, the “Tamamushi-type flying machine,” was rejected by his military superiors. After retiring from the military, he was successful in a private company and aimed to manufacture a prototype aircraft, but gave up when he heard about the Wright brothers’ flight.
+Kokichi UKITA
+was a paper craftsman, but he became interested in bird flight and created a glider by analyzing the weight balance of a bird’s body and wings. 
+In 1785, he attempted flight on a riverbank, but his flight surprised the people and caused a commotion, and was arrested and exiled by the Okayama domain. After moving to Shizuoka, he became a dental instrument technician, but the details of what happened after that are unclear.
+
+Chuhachi NINOMIYA, 
+a conscripted soldier from Marugame, Kagawa, noticed the gliding of crows and in 1891, took off a rubber-powered model with a total length of 350 mm and a total width of about 450 mm. His proposal for a manned aircraft, 
+the “Tamamushi-type flying machine,” 
+was rejected by his military superiors. After retiring from the military, he was successful in a private company and aimed to manufacture a prototype aircraft, but gave up when he heard about the Wright brothers’ flight.
 
 For Japan, as with other technologies, aircraft technology was also effective in acquiring technology through the support of European countries and the United States by dispatching manufacturer engineers. In the process of transitioning from a wooden aircraft to a metal one, it seems that they have mastered problem-solving skills, especially regarding strength structures and operating mechanisms. Under these circumstances, manufacturers seem to have secured human resources with aerodynamic knowledge and trained excellent design engineers. However, it seems that machine tools depended on Europe and the United States.
 
