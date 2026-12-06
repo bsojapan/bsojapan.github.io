@@ -54,6 +54,12 @@ In October 1911,
 The Navy developed the Type 10 carrier-based fighter aircraft domestically in 1921.
 </details>
 
+### Mitsubishi 1MF Type 10 carrier-based fighter (designed by invited engineers)
+
+First flight in 1921, formalized in 1923. A domestically-produced biplane single-seat aircraft with a wooden frame and feather cloth upholstery structure that was developed for use on the world’s first pure aircraft carrier Hosho. In fact, it was designed by engineers from Sopwith in the UK and flew for the first time in about eight months.The on-board engine was developed by Hispano-Suiza of Spain, and Mitsubishi built it in-house. There is a derivative type with a carburetor and radiator moved between the legs to secure the visibility of the takeoff and landing ships. Since around 1930, it has been operated as a training aircraft and sold to the private sector.
+
+wikipedia: Mitsubishi 1MF [EN](https://en.wikipedia.org/wiki/Mitsubishi_1MF) [JP](https://ja.wikipedia.org/wiki/%E4%B8%80%E3%80%87%E5%BC%8F%E8%89%A6%E4%B8%8A%E6%88%A6%E9%97%98%E6%A9%9F)
+
 
 ## WWII 
 ### Force 
