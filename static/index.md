@@ -17,7 +17,7 @@ image_back: "/assets/images/p_wall_sky.jpg"
     Sci-Fi and Fantasy
     - [JERRY ANDERSON'S WORKS]( {{ site_url }}/static/02_earth/ga_index.html)
     - [MOBILE SUITS GUNDAM series]( {{ site_url }}/static/02_earth/series_gundam)
-    - [TOHO & TSUBURAYA Production]( {{ site_url }}/static/02_earth/series_ tuburaya.html)
+    - [TOHO & TSUBURAYA Production]( {{ site_url }}/static/02_earth/series_tuburaya.html)
     - []( {{ site_url }}/static/02_earth/)
     - []( {{ site_url }}/static/02_earth/)
   
