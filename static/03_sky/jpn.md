@@ -89,14 +89,21 @@ wikipedia: Mitsubishi 1MF [EN](https://en.wikipedia.org/wiki/Mitsubishi_1MF)�
 
 
 ### Nakajima A1N Type 3 carrier-based fighter (licensed modification)
+<details markdown="1">
+  
+  <summary>contents</summary>
 
 In 1926, the Gumbet fighter, a carrier-based variant of the British Gloster Gamecock (first flown in 1925), was produced under license. However, it has its own modifications. It seems that the Jupiter 7 engine with a supercharger, the extension of the span, and the dihedral angle of the biplane upper wing were slightly increased to improve the stability, but the difference between the upper and lower wings is difficult to understand. An arrester hook for landing is added, and an expandable air bladder is included in the emergency wear equipment. The aircraft was built for eight years from 1928 to 1935. Of these, from 1930 there is an updated variant, the A1N2, with metal propellers and a newly developed Nakajima Kotobuki 2 engine. The number of manufactured aircraft is 50 and 100 respectively. In the Shanghai Incident in 1932, he recorded Japan’s first shot down against the Boeing F2b, the model of the successor aircraft A2N. After 1932, it was successively replaced by successors. The license of the Jupiter engine and observation of the P&W Wasp engine resulted in the original Nakajima Kotobuki engine and its engine development technology. It became the basis of Japanese aircraft. On the other hand, the fact that the Navy did not use a water-cooled engine because it emphasized stability in the early stages may have been an underlying factor in hindering the spread of water-cooled engine maintenance technology until the end of WWII. Acquisition of excellent turning performance may have hindered the conversion of the idea of adopting a hit-and-away attack in the subsequent development of the aircraft.
 
 https://en.wikipedia.org/wiki/Nakajima_A1N
 
 https://en.wikipedia.org/wiki/Gloster_Gamecock
+</details>
 
 ### Nakajima A2N Type 90 carrier-based fighter (Takao Yoshida)
+<details markdown="1">
+  
+  <summary>contents</summary>
 
 Based on the Boeing F2B-1, which operated on the USS Saratoga, and the 100E (AXB), an export variant of Boeing’s aircraft formalized as the US Navy F4B and US Army P-12. However, in 1930, the test aircraft NY fighter failed to pass the test without much difference with the Type 3 carrier-based fighter. In 1932, the NY modified fighter, which was modified based on two Bristol Bulldog mk.2 aircraft, was adopted. Both aircraft were converted into convertible aircraft and engines that were designed in Japan. Deployed from 1932, it was widely used on aircraft carriers and on land. However, due to the rapidly developing aircraft situation, the operational period was short. 140 were in service. In 1937, he recorded multiple shot downs during the China Incident.
 
@@ -105,26 +112,43 @@ https://en.wikipedia.org/wiki/Boeing_F2B
 https://en.wikipedia.org/wiki/Boeing_P-12
 
 https://en.wikipedia.org/wiki/Bristol_Bulldog
+</details>
 
 ### (A3N/M 7-Shi Carrier Fighter)
+<details markdown="1">
+  
+  <summary>contents</summary>
 
 Ordered in 1931, prototyped by Nakajima and Mitsubishi in 1983, but both failed.
+</details>
 
 ### Nakajima Navy 7-Shi Experimental Carrier Fighter (Tei Koyama)
+<details markdown="1">
+  
+  <summary>contents</summary>
 
 The Nakajima A3N is based on an Army Type 91 fighter aircraft with a modified engine, 3 blades propeller, an arresting hook, and a shortened overall length. The reason was that the required performance was not achieved.
+</details>
 
 ### Mitsubishi Navy 7-Shi Experimental Carrier Fighter (1MF10) (Jiro Horikoshi)
+<details markdown="1">
+  
+  <summary>contents</summary>
 
 The Mitsubishi A3M was a thick-wing monoplane low-wing aircraft inspired by Curtiss et al. It used an advanced structure with an all-metal fuselage and fabric-covered spar structure wings with sheet metal stiffeners similar to modern wings, but both prototypes crashed due to flutter and horizontal spin caused by the wake, probably due to lack of rigidity. Both pilots ejected.
 
 https://en.wikipedia.org/wiki/Mitsubishi_1MF10
+</details>
 
 ### Nakajima A4N Type 95 carrier-based fighter Nakajima YM (Shigenobu Mori)
+<details markdown="1">
+  
+  <summary>contents</summary>
 
 Nakajima continued independent development after the A3N was rejected. Due to the conversion to the “Hikari” engine, the design of the aircraft has been changed significantly. It first flew in 1934, but service was started in 1936 due to problems with the engine, poor visibility at landing and improvement of cruising range. At the end of the same year, Type 96 carrier-based fighters began to be deployed, but due to the outbreak of the Sino-Japanese War, 220 aircraft were manufactured until 1940. After being replaced with the Type 96 carrier-based fighter, it was used as a training aircraft.
 
 https://en.wikipedia.org/wiki/Nakajima_A4N
+</details>
 
 ### Army Type 91 Nakajima fighter (invited engineer)
 
