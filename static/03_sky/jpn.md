@@ -153,6 +153,9 @@ https://en.wikipedia.org/wiki/Nakajima_A4N
 </details>
 
 ### Army Type 91 Nakajima fighter (invited engineer)
+<details markdown="1">
+  
+  <summary>contents</summary>
 
 Orders were placed in 1927, and engineers were summoned from overseas by each company, but in 1929 Kawasaki KDA-3 (Richard Vogt), Mitsubishi 1MF2 (Alexander Baumann), and Nakajima NC (Andre Mary) were not hired. However, the Army was forced to take safety measures, such as reinforcing the strength of the prototype NC that caused Nakajima to disassemble in the air, and adopted it.
 
@@ -161,38 +164,60 @@ The NC was designed by engineers invited from Nieuport and Breguet, and had an a
 https://en.wikipedia.org/wiki/Hayabusa prototype fighter
 
 https://en.wikipedia.org/wiki/KDA-3_(aircraft)
+</details>
 
 ### Army Kawasaki Ki 5 (rejected) (instructed by Richard Vogt)
+<details markdown="1">
+  
+  <summary>contents</summary>
 
 In response to an order from the Army in 1933, the Army’s first monoplane cantilevered low-wing inverted gull wing aircraft was completed in early 1934. The BMW VI engine is equipped with a water-cooled engine that is an original improvement. It was a trousers and spats specification that covered the main landing gear with a fairing. It was rejected due to low maximum engine output due to aerodynamic instability at low speeds and vibration. It was designed by a Japanese under the guidance of the last foreigner in Japan by the original thinker Richard Vogt.
 
 https://en.wikipedia.org/wiki/Kawasaki_Ki-5
+</details>
 
 ### Army Kawasaki Ki-10 Type 95 Fighter Perry (Takeo Doi)
+<details markdown="1">
+  
+  <summary>contents</summary>
 
 The last Army biplane fighter. Designed using the techniques learned from the Ki-5, it beat the Nakajima Ki-11, a single-plane low-wing plane with maneuverability and climbing power. Based on the biplane Type 92 fighter, improvements were made to problems such as the engine, and development was focused on maneuverability and stability. Formed in 1935. 588 aircraft were produced until 1938, including the II type with extended length and width. At the beginning of the Sino-Japanese War, it overwhelmed the Chinese Nationalist Army I15, but with the advent of the low-wing monoplane I16, it retreated from the front. A superior model 3 was proposed that applied the aerodynamic knowledge of the low-wing all-metal prototype Ki-28, but it was not adopted as the biplane era was over.
 
 https://en.wikipedia.org/wiki/Kawasaki_Ki-10
+</details>
 
 ### Army Nakajima Ki-11 (Type 95 fighter not adopted) (Shinroku Inoue)
+<details markdown="1">
+  
+  <summary>contents</summary>
 
 A single-wing, low-wing aircraft similar to the Boeing p-26. Although it beat the Kawasaki Ki 10 in speed performance, it was rejected.
 
 https://en.wikipedia.org/wiki/Nakajima_Ki-11
 
 https://ja.wikipedia.org/wiki/P-26_(aircraft)
+</details>
 
 ## period of development
 
 The design of the airframe was able to be implemented independently and began to evolve through various experimental phases. On the other hand, the development of the power plant began to become a development bottleneck. This was partly due to the depletion of resources and human resources responsible for production. Ultimately, the influence of the difference in engine output becomes apparent.
 
 ### Army Mitsubishi Ki-15 Type 97 Headquarters Reconnaissance Plane (Fumihiko Kono)
+<details markdown="1">
+  
+  <summary>contents</summary>
 
 Karigane (meaning a wild goose that includes the cry of a goose) In 1935, the Army placed an order with Mitsubishi. In 1936 developed a low-wing cantilever monoplane with a fixed, spatted undercarriage, as well as all-metal stress-skin monoplanes similar to other nations of the time. The following year, an aircraft named “Kamikaze” operated by the Asahi Shimbun Company carried out a courtesy visit flight on the occasion of the coronation of George VI and Elizabeth, and achieved the fastest flight record between Japan and Europe. At this time, ‘Kamikaze’ did not yet have the image of suicide bombing known in modern Western Europe and Japan, but the image of the original ‘precious wind of grace and wrath from the gods.’ The rising sun flag used by the Asahi Shimbun and other newspapers also has the meaning of “the auspicious rising sun,” which is different from the image South Korea tries to establish in the world. The ‘rising sun flag’ represents the nation, and the ‘rising sun flag’ represents celebration and good luck, and is used as a set for celebrations. Unfortunately, this aircraft was used as a “Kamikaze” at the end of the war.
+</details>
 
 ### Army Mitsubishi Ki-18 (rejected) (Jiro Horikoshi)
+<details markdown="1">
+  
+  <summary>contents</summary>
+
 
 This is a variant of Navy Test Careier Fighter (A5M). The Army, which formalized the Type 95 fighter in 1934, ordered the prototype of the Army version to Mitsubishi with the Navy’s permission due to the popularity of the Navy’s A5M, which was formalized in the same year. The armament, control instruments, larger control surface, and landing gear have been changed. After its maiden flight in 1935, it was tested by the Army. In 1936, the engine was changed from Kotobuki to Kotobuki 3. Top speed and rate of climb were epoch-making records. The site insisted on adopting it because of its high performance, but the Army Aviation Research Institute disliked the diversion of naval aircraft, concealed test data, and rejected it on the grounds of unreliability of the engine. And they proposed to order prototype of Type 97 again.
+</details>
 
 ### Army Nakajima Ki-27 Type 97 Fighter Nate (Tei Koyama)
 
