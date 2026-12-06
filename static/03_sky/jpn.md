@@ -48,9 +48,9 @@ The first mail flight took place in 1919, and passenger cargo operations began i
 In 1938, the Tokyo Medical University Aeronautical Research Institute aircraft (Kokenki) achieved Japan’s only master, 
 the long-distance circumnavigation world record.
 In October 1911, 
-the [Japanese Army the Rinji Gunyo Kikyu Kenkyu-kai](https://en.wikipedia.org/wiki/Kaishiki_No.1)
-(Temporary Military Balloon Research Association)
--Shiki type 1 aircraft, an improved version of the Henri Farman type, was flown by the Army. 
+[the Japanese Army the Rinji Gunyo Kikyu Kenkyu-kai (Temporary Military Balloon Research Association)
+-Shiki type 1 aircraft](https://en.wikipedia.org/wiki/Kaishiki_No.1)
+, an improved version of the Henri Farman type, was flown by the Army. 
 The Navy developed the Type 10 carrier-based fighter aircraft domestically in 1921.
 </details>
 
