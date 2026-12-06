@@ -4,17 +4,16 @@ title: "under the Watersurface"
 permalink: /static/06_under/
 image_back: "/assets/images/p_wall_under.jpg"
 ---
-under the water surface
 
 Submarine and Submaersible  museum
 
 ## INDEX
-<Details markdown="1">
+<details markdown="1">
   
   <summary>index</summary>
   
-  
-</Details>  
+  aaaa
+</details>  
 
   [link](https://sites.google.com/view/blueskyandoceans/categories/under-the-water-surface?authuser=0)
                                            
@@ -30,12 +29,10 @@ Submarine and Submaersible  museum
 ### Nautile (France :1984 -- ) 
 ### Mir 1 and Mir 2 (1987/Soviet） 1/144 
 
-
 ## Military submarines -- Until end of WWII Era
 ### The Resurgam II (UK:1879) 
 #### リサーガム2世号 完成時 （1879年 イギリス　/　デモンストレーション塗装 （1879年 イギリス） 1/144 
 ### French submarine Surcouf （1931年/フランス） 1931年/自由フランス） 1/700  
-
 #### シュルクーフ（1931年/フランス） 1/700
 #### シュルクーフ（1931年/自由フランス） 1/700
 
