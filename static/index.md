@@ -1,4 +1,4 @@
-y---
+---
 layout: index
 title: "top index"
 permalink: /static/
