@@ -26,7 +26,6 @@ under the water surface
 Submarine and Submaersible  museum
                                            
 ## Fiction vehicles (Japanese MANGA)                                            
-
 ### 707 1世（PKNバージョン）（サブマリン 707R） 1/1000
 ### 青の１号 コーバック（青） 1/1000
 ### 青の6号（青） 1/1000
@@ -40,11 +39,8 @@ Submarine and Submaersible  museum
 
 
 ## Military submarines -- Until end of WWII Era
-
 ### The Resurgam II (UK:1879) 
-
 #### リサーガム2世号 完成時 （1879年 イギリス　/　デモンストレーション塗装 （1879年 イギリス） 1/144 
-
 ### French submarine Surcouf （1931年/フランス） 1931年/自由フランス） 1/700  
 
 #### シュルクーフ（1931年/フランス） 1/700
