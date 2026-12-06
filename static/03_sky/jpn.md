@@ -8,7 +8,7 @@ image_back: "/assets/images/p_wall_univers.jpg"
 ## index
 <details markdown="1">
   
-  <summary>contents</summary>
+  <summary>index</summary>
   
  Dawn
 
@@ -36,7 +36,7 @@ period of development
 ## Down 
 <details markdown="1">
   
-  <summary></summary>
+  <summary>contents</summary>
 
 The history of the first flight in Japan is unclear.
 
