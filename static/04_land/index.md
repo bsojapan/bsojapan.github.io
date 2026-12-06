@@ -59,6 +59,6 @@ Takara planning, Kaiyodo production “World Tank Museum Series 01” (2002.7.),
     - Type 61 tank (61TK)
 </details>
 
-[link](https://aa146205371.wordpress.com/blog/list-of-contens/on-the-ground-blue-sky-and-ocean/#type-61-tank-61tk)
+[link](https://aa146205371.wordpress.com/blog/list-of-contens/on-the-ground-blue-sky-and-ocean/))
 [link](https://sites.google.com/view/blueskyandoceans/categories/on-the-ground?authuser=0)
 
