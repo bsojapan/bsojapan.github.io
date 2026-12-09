@@ -9,7 +9,7 @@ animentary-ketsudan (9.Dec.2026)
 <details markdown="1">
   
   <summary>contents</summary>
-  
+import "alimentary-ketsudAn.html"
 import "animentary-ketsudan.md"
 </details>
 
