@@ -170,7 +170,7 @@ Still, if traits that have come to define Japanese anime—using animation for a
 
 References 
 
-- [Tatsunoko Production Official Work Page:]([https://tatsunoko.co.jp/works/ketsudan](https://tatsunoko.co.jp/works/decision/))
+- [Tatsunoko Production Official Work Page:](https://tatsunoko.co.jp/works/decision/)
 - [Wikipedia JP](https://ja.wikipedia.org/wiki/アニメンタリー_決断)
 - [Weblio dictionary](https://www.weblio.jp/content/アニメンタリー_決断)
 - [WBC TV blog broadcasting](https://ameblo.jp/ameblojpvbctv3do/entry-12629809399.html)
