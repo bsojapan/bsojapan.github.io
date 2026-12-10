@@ -35,7 +35,10 @@ The Resurgam II Completed (1879) / Demonstration paint job （1879） 1/144
 </details>
 
 #### French submarine Surcouf （1931年/フランス） 1931年/自由フランス） 1/700 
-<details markdown="1">
+{% capture my_tiles %}
+https://github.com/user-attachments/assets/faa958eb-50a9-4cf6-8fd6-48a3b550a7d0?w400|https://www.tumblr.com/webcateyes/797186557469720576/france-submarine-surcouf?source=share
+{% endcapture %}
+{% include multitile.html data=my_tiles size="150" %}<details markdown="1">
   
 <summary>contents</summary>
 
