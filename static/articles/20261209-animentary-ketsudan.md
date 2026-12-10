@@ -1,6 +1,6 @@
 ---
 title: **Anim documentary Ketsudan** and Its Impact on the Birth of Japanese Anime Culture
-parmanent url: 
+permalink: /static/articles/20261209-animentary-ketsudan.html
 ---
 
 
