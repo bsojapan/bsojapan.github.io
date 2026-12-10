@@ -173,6 +173,11 @@ The Whisky class (Project 613) was developed to replace the Soviet S-class subma
 </details>
 
 ### The Akula class fourth generation nuclear-powered attack submarines (SSNs)
+{% capture my_tiles %}
+https://github.com/user-attachments/assets/2e0c2146-eb85-4d73-9442-86829ca0b33f？w400|https://www.tumblr.com/webcateyes/796665905283235840?source=share
+{% endcapture %}
+{% include multitile.html data=my_tiles size="150" %}
+
 <details markdown="1">
   
 <summary>contents</summary>
