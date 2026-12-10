@@ -31,7 +31,7 @@ The Resurgam I, a prototype one-man submarine, was built in 1878, a third the si
 The Resurgam II had an iron and timber hull and was powered by a special steam engine and propeller for four hours. The experiment was successful, and while on its way to Portsmouth for a demonstration to the Royal Navy, it was flooded through an open hatch, sunk, and lost when it was transferred to a towing ship for engine repairs.
 She was discovered in 1995, 15 meters below the surface of Liverpool Bay.
 
-リサーガム2世号 完成時 （1879年 イギリス　/　デモンストレーション塗装 （1879年 イギリス） 1/144 
+The Resurgam II Completed (1879) / Demonstration paint job （1879） 1/144 
 </details>
 
 #### French submarine Surcouf （1931年/フランス） 1931年/自由フランス） 1/700 
