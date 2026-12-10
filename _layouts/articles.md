@@ -16,8 +16,8 @@
 <main>
   <section>
     <div class="title">
-[article]
-      
+[article]</div>
+     <div class="title">     
 {{ page.title }}
     </div>
 
