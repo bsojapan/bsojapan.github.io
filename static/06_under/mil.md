@@ -48,6 +48,10 @@ Surcouf(1931年/France） /  （1931年/Free France） 1/700
 </details>
 
 #### U boat VII C  
+{% capture my_tiles %}
+
+{% endcapture %}
+{% include multitile.html data=my_tiles size="150" %}
 <details markdown="1">
   
 <summary>contents</summary>
@@ -58,6 +62,10 @@ The only surviving U-VII C/41 type U-995 in the world is on display near the Lab
 </details>
 
 #### Uボート VII C型 （1941年/ドイツ（1943年/ドイツ）（1944年/ドイツ） 1/700
+{% capture my_tiles %}
+
+{% endcapture %}
+{% include multitile.html data=my_tiles size="150" %}
 <details markdown="1">
   
 <summary>contents</summary>
@@ -71,6 +79,10 @@ It is now the only surviving U-XXI, having been sold by the Navy and become a mu
 </details>
 
 #### ガトー級（1942年/アメリカ）（1943年/アメリカ） 1/700  
+{% capture my_tiles %}
+
+{% endcapture %}
+{% include multitile.html data=my_tiles size="150" %}
 <details markdown="1">
   
 <summary>contents</summary>
@@ -84,6 +96,10 @@ The Gato-class was the main submarine for fleet operations, along with the impro
 </details>
 
 #### The I-15 type submarine（the Type B cruiser submarine） 
+{% capture my_tiles %}
+
+{% endcapture %}
+{% include multitile.html data=my_tiles size="150" %}
 <details markdown="1">
   
 <summary>contents</summary>
@@ -119,6 +135,10 @@ The X craft or X class submarine is a British mini-submarine with a length of 15
 ### Post WWII
 
 #### ゆうしお型・さちしお ゆうしお型 （1989年 日本）・はましお ゆうしお型練習潜水艦 （1985年 日本） 
+{% capture my_tiles %}
+
+{% endcapture %}
+{% include multitile.html data=my_tiles size="150" %}
 <details markdown="1">
   
 <summary>contents</summary>
@@ -126,7 +146,6 @@ The X craft or X class submarine is a British mini-submarine with a length of 15
 The Yuushio-class submarines are the second generation, an improved version of the first teardrop-class submarine, the Uzushio-class (42SS). They are a class of conventionally powered submarines operated by the Japan Maritime Self-Defense Force. Ten were built between 1975 and 1985, and after being used as training ships, they were decommissioned in 2008 and replaced by the next class, the Harushio-class. The sixth ship, the Hamasio, had a history of a small-scale electrical panel fire. The tenth ship, the Sachishio, was the final ship. Both ships participated in the Hawaii exercises.
 
 SS-582さちしお/ゆうしお型(日本:1989)
-
 TSS-3604はましお/ゆうしお型練習潜水艦(日本:1985)
 </details>
 
