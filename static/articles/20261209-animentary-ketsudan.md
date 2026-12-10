@@ -1,6 +1,6 @@
 ---
 layout: articles
-title: " Anim documentary Ketsudan and Its Impact on the Birth of Japanese Anime Culture"
+title: " Animentary Ketsudan and Its Impact on the Birth of Japanese Anime Culture"
 permalink: /static/articles/20261209-animentary-ketsudan.html
 image_back: "/assets/images/p_wall_sky.jpg"
 ---
@@ -17,7 +17,7 @@ Although this piece runs a little long, I hope you enjoy it as an episode touchi
 
 AI was used in drafting the text, with some consideration for readers who may wish to verify the facts.
 
-## Broad Historical Background of ***Anim documentary Ketsudan***
+## Broad Historical Background of ***Animentary Ketsudan***
 
 To understand the significance of this epoch-making work, it helps to briefly consider the historical backdrop of Japan half a century ago. Keep in mind that the atmosphere of the era was sensitively projected onto television programming.
 
