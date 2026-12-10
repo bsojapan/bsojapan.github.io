@@ -39,6 +39,6 @@ Because it's small, you can line up many types and appreciate them. Although the
 This site is not for those looking for detailed models, but please take a look at the atmosphere described above.
 
 
-[articles](https://bsojapan.github.io/static/articles/)
+## [articles](https://bsojapan.github.io/static/articles/)
   
 {% include link.html %}
