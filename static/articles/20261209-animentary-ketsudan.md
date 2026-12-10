@@ -1,6 +1,6 @@
 ---
 layout: articles
-title: " *Anim documentary Ketsudan* and Its Impact on the Birth of Japanese Anime Culture"
+title: " Anim documentary Ketsudan and Its Impact on the Birth of Japanese Anime Culture"
 permalink: /static/articles/20261209-animentary-ketsudan.html
 image_back: "/assets/images/p_wall_sky.jpg"
 ---
