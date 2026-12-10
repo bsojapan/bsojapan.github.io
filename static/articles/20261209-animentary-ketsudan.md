@@ -68,7 +68,7 @@ As a result, across society, schools, and television, carefully examining and ev
 
 Around "1970," public historical documentation on the war was just beginning to be published. The War History Office of the National Institute for Defense Studies (then under the Defense Agency) published the official 102-volume War History Series (Senshi Sōsho) between 1966 and 1980. In other words, "1970" was a period when objective war-history verification grounded in primary sources was just starting among specialists, while for the general public—including younger postwar people and former rank-and-file soldiers—local suffering was familiar, yet the overall mechanisms of the war and the decisions of commanders remained largely a black box.
 
-## Anim documentary Ketsudan — The Birth of Adult-Oriented Anime
+## ***Anim documentary Ketsudan*** — The Birth of Adult-Oriented Anime
 
 This work can be described as having been produced with an unusual background, purpose, and philosophy compared to earlier Japanese anime. Specifically, it was initiated by a private corporation, Sapporo Breweries, with the aim of cultivating leadership talent.
 
