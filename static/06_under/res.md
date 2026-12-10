@@ -104,7 +104,7 @@ Its name meening "Deep Sea"  was the first japanese deep sea research submarine 
 <summary>contents</summary>
 
 Nautile is a crewed submersible owned by Ifremer, the French Research Institute for Exploitation of the Sea. Commissioned in 1984, the submersible can be operated at depths of up to 6000 m.
-</detales>
+</details>
 
 ### Mir 1 and Mir 2 (1987/Soviet） 1/144n 
 {% capture my_tiles %}
