@@ -145,21 +145,18 @@ In robot and sci-fi anime of the time, mecha and spacecraft were typically drawn
 
 Drawing Rivets and Panel Lines: To convey the immense scale of warships and the weight of metal, techniques were honed for drawing fine lines down to armor seams, countless anti-aircraft guns, and radar arrays.
 Dynamic Angles and Perspective: Low-angle shots looking up at massive battleships and extreme foreshortening as dive bombers hurtled toward the foreground were used extensively. These techniques became direct roots for the fleet battles of Space Battleship Yamato and for conveying the physical mass of giant robots (Mobile Suits) in Mobile Suit Gundam.
-
 2. Inventing Live-Action-Style Effects (Explosions, Smoke, and Water Spray)
 
 Conventional anime explosions typically relied on comic-book shorthand—jagged star shapes colored yellow and red. In Ketsudan, however, realistic physical phenomena were pursued so that animated footage could blend seamlessly with archival live-action newsreels.
 
 Depicting Gravity and Air Resistance: Effect animation incorporating mass and time was established—towering water plumes erupting the instant shells struck the sea, ships listing slowly as they sank trailing black smoke, and flickering flames.
 Direct Link to Yamato: Takeshi Shirato, who served as animation director and key animator on Ketsudan, along with many staff involved in directing and mechanical animation, later joined the production of Space Battleship Yamato. Yamato's Wave Motion Gun firing sequences and scenes of enemy ships sinking amid secondary explosions are direct applications of the naval-battle animation cultivated in Ketsudan.
-
 3. Realistic, Gekiga-Style Character Art and Subtle Acting
 
 Earlier anime characters largely followed the large-eyed, simplified-contour style associated with Osamu Tezuka and early Toei Animation.
 
 Skeletal Structure and Shaded Faces: Because Ketsudan portrayed real-life military leaders and politicians (such as Isoroku Yamamoto, Chester Nimitz, and Hideki Tōjō), realistic gekiga-style character design was adopted, using distinct shading along the bridge of the nose and cheekbones to convey age and exhaustion.
 Directing "Silent Acting": Rather than shouting, characters frowned in silence during strategy meetings or sweated as they agonized over a decision—bringing live-action-style nuanced facial acting (pauses and subtle expressions) into TV anime. This foreshadowed the character-driven anime acting later perfected by Yoshikazu Yasuhiko and others in Gundam.
-
 4. Establishing a Production Style Grounded in Military Research and Historical Verification
 
 Beyond technique itself, the industry adopted a production mindset of conducting thorough archival research and verification before animating.
