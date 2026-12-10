@@ -44,9 +44,7 @@ https://github.com/user-attachments/assets/faa958eb-50a9-4cf6-8fd6-48a3b550a7d0?
 
 Surcouf was in service from 1934 and was lost on 1 February 1942 after colliding with the US freighter Thompson Lykes in the Caribbean and is believed to have been bombed by the 6th Combined Anti-Submarine Force. The submarine was named after French privateer and shipowner Robert Surcouf. She was 110 meters long, 9.0 meters wide, had a standard displacement of 2,880 tons (surfaced) and a maximum displacement of 3,250 tons (surfaced), 4,304 tons (submerged), and was equipped with two 8-inch (20.3 cm) guns.She was the largest submarine built until 1944, when she was surpassed by Japan’s first I-400 class aircraft carrier. She was refitted around 1940.
 
-シュルクーフ（1931年/フランス） 1/700
-
-シュルクーフ（1931年/自由フランス） 1/700
+Surcouf(1931年/France） /  （1931年/Free France） 1/700
 </details>
 
 #### U boat VII C  
