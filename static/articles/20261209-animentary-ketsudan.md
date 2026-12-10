@@ -21,32 +21,33 @@ To understand the significance of this epoch-making work, it helps to briefly co
 
 Key points of the Japanese backdrop:
 
-In this article, I symbolically call that era "1970" (as a shorthand label for the broader period around 1970).
-"1970" was the height of the Cold War.
-"1970" was a time when Okinawa was moving toward reversion to Japan.
-"1970" was a time when the image of the Emperor as a living deity (arahitogami) still lingered.
-"1970" was a time when the image of yakenohara ("scorched fields" left by incendiary carpet bombing) still felt real.
-"1970" was a time when military-style corporal punishment remained in society, including in education.
-"1970" was a time when memories of the war remained, yet the proportion of people who had not experienced it was growing.
-"1970" was a time of controversy over the renewal of the U.S.–Japan Security Treaty (Anpo).
-"1970" was a time when radical militant groups carried out hijackings and related actions.
-"1970" was a time when Japan was in the final stage of high economic growth.
-"1970" was a time of the fixed 360-yen exchange rate.
-"1970" was a time of the six-day workweek.
-"1970" was a time when the oil shock triggered toilet-paper/supply anxieties.
-"1970" was a time when pit-style Japanese squat toilets were still mainstream.
-"1970" was a time when only a dozen or so years earlier, women commonly wore traditional kimono.
-"1970" was a time when the warm-water bidet toilet seat emerged.
-"1970" was a time when disputes over responsibility for pollution—such as the four major pollution diseases—reached a climax.
-"1970" was a time when Nostradamus's end-of-the-world prophecies loomed large.
-"1970" was a time when Japan hosted its first world exposition, Expo '70 in Osaka.
-"1970" was a time when color TVs, cooling-only air conditioners, and private cars (the "3Cs") were spreading.
-"1970" was a time when compact cassette tapes and boomboxes (rajikase) spread rapidly.
-"1970" was a time when concrete paving still remained on major trunk roads while residential streets were often unpaved.
-"1970" was a time when children played informal baseball in vacant lots even in cities.
-"1970" was a time when children played "dam-building" in puddles on unpaved roads after rain.
-"1970" was a time when some children's bicycles came equipped with flashing turn signals and brake lights.
-"1970" was a time when people believed humanity could live without major trouble outside Earth.
+- In this article, I symbolically call that era "1970" (as a shorthand label for the broader period around 1970).
+- "1970" was the height of the Cold War.
+- "1970" was a time when Okinawa was moving toward reversion to Japan.
+- "1970" was a time when the image of the Emperor as a living deity (arahitogami) still lingered.
+- "1970" was a time when the image of yakenohara ("scorched fields" left by incendiary carpet bombing) still felt real.
+- "1970" was a time when military-style corporal punishment remained in society, including in education.
+- "1970" was a time when memories of the war remained, yet the proportion of people who had not experienced it was growing.
+- "1970" was a time of controversy over the renewal of the U.S.–Japan Security Treaty (Anpo).
+- "1970" was a time when radical militant groups carried out hijackings and related actions.
+- "1970" was a time when Japan was in the final stage of high economic growth.
+- "1970" was a time of the fixed 360-yen exchange rate.
+- "1970" was a time of the six-day workweek.
+- "1970" was a time when the oil shock triggered toilet-paper/supply anxieties.
+- "1970" was a time when pit-style Japanese squat toilets were still mainstream.
+- "1970" was a time when only a dozen or so years earlier, women commonly wore traditional kimono.
+- "1970" was a time when the warm-water bidet toilet seat emerged.
+- "1970" was a time when disputes over responsibility for pollution—such as the four major pollution diseases—reached a climax.
+- "1970" was a time when Nostradamus's end-of-the-world prophecies loomed large.
+- "1970" was a time when Japan hosted its first world exposition, Expo '70 in Osaka.
+- "1970" was a time when color TVs, cooling-only air conditioners, and private cars (the "3Cs") were spreading.
+- "1970" was a time when compact cassette tapes and boomboxes (rajikase) spread rapidly.
+- "1970" was a time when concrete paving still remained on major trunk roads while residential streets were often unpaved.
+- "1970" was a time when children played informal baseball in vacant lots even in cities.
+- "1970" was a time when children played "dam-building" in puddles on unpaved roads after rain.
+- "1970" was a time when some children's bicycles came equipped with flashing turn signals and brake lights.
+- "1970" was a time when people believed humanity could live without major trouble outside Earth.
+
 Japan was in the late phase of postwar reconstruction, and makeshift wartime/postwar barracks (barakku—self-built temporary housing) still stood and were used in many urban areas. The war was growing more distant, yet still felt close to reality. You can sense a similar atmosphere in the original 1953 film Godzilla.
 
 ## Direct Historical Background
