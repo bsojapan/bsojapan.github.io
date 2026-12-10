@@ -1,8 +1,9 @@
 ---
-title: **Anim documentary Ketsudan** and Its Impact on the Birth of Japanese Anime Culture
+layout: index
+title: "**Anim documentary Ketsudan** and Its Impact on the Birth of Japanese Anime Culture"
 permalink: /static/articles/20261209-animentary-ketsudan.html
+image_back: "/assets/images/p_wall_sky.jpg"
 ---
-
 
 While Japanese anime has evolved and flourished in ways distinctive by global standards, up until around 1970 in Japan—much like elsewhere in the world—animation was still primarily regarded as entertainment for children.
 
