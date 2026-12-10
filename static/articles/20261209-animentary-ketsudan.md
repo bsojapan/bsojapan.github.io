@@ -140,13 +140,11 @@ Despite attracting intense attention, Ketsudan ended its broadcast after half a 
 The creators and animators who participated in Anim documentary Ketsudan established drawing and directing techniques for realistically animating real-world weaponry, machinery, fiery explosions, and human figures. Recognizing unresolved challenges along the way, they appear to have passed on not only visual techniques, but also multi-perspective storytelling and foundational knowledge of hardware, tactics, and strategy to subsequent works alongside the personnel involved. This helped trigger a shift from the symbolic, stylized, and simplified visuals of earlier children's anime toward the weighty, realistic visual expression characteristic of modern anime, laying the groundwork for real-robot and sci-fi anime. Naturally, this transformation affected not only creators, but viewers as well. The specific technical influences can be summarized in four points:
 
 1. Precision Mechanical Rendering and a Revolution in Perspective
-
 In robot and sci-fi anime of the time, mecha and spacecraft were typically drawn as simplified, smooth boxes or cylinders. In Ketsudan, however, real vessels and aircraft—such as the battleship Yamato, the Zero fighter, and the aircraft carrier Enterprise—had to be drawn accurately from reference materials.
 
 Drawing Rivets and Panel Lines: To convey the immense scale of warships and the weight of metal, techniques were honed for drawing fine lines down to armor seams, countless anti-aircraft guns, and radar arrays.
 Dynamic Angles and Perspective: Low-angle shots looking up at massive battleships and extreme foreshortening as dive bombers hurtled toward the foreground were used extensively. These techniques became direct roots for the fleet battles of Space Battleship Yamato and for conveying the physical mass of giant robots (Mobile Suits) in Mobile Suit Gundam.
 2. Inventing Live-Action-Style Effects (Explosions, Smoke, and Water Spray)
-
 Conventional anime explosions typically relied on comic-book shorthand—jagged star shapes colored yellow and red. In Ketsudan, however, realistic physical phenomena were pursued so that animated footage could blend seamlessly with archival live-action newsreels.
 
 Depicting Gravity and Air Resistance: Effect animation incorporating mass and time was established—towering water plumes erupting the instant shells struck the sea, ships listing slowly as they sank trailing black smoke, and flickering flames.
