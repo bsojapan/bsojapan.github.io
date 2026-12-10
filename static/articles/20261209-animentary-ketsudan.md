@@ -141,7 +141,6 @@ The creators and animators who participated in Anim documentary Ketsudan establi
 
 1. Precision Mechanical Rendering and a Revolution in Perspective
 In robot and sci-fi anime of the time, mecha and spacecraft were typically drawn as simplified, smooth boxes or cylinders. In Ketsudan, however, real vessels and aircraft—such as the battleship Yamato, the Zero fighter, and the aircraft carrier Enterprise—had to be drawn accurately from reference materials.
-
 Drawing Rivets and Panel Lines: To convey the immense scale of warships and the weight of metal, techniques were honed for drawing fine lines down to armor seams, countless anti-aircraft guns, and radar arrays.
 Dynamic Angles and Perspective: Low-angle shots looking up at massive battleships and extreme foreshortening as dive bombers hurtled toward the foreground were used extensively. These techniques became direct roots for the fleet battles of Space Battleship Yamato and for conveying the physical mass of giant robots (Mobile Suits) in Mobile Suit Gundam.
 2. Inventing Live-Action-Style Effects (Explosions, Smoke, and Water Spray)
