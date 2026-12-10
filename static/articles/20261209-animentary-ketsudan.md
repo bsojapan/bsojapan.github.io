@@ -175,7 +175,6 @@ x [Tatsunoko Production Official Work Page:](https://tatsunoko.co.jp/works/ketsu
 - [WBC TV blog broadcasting](https://ameblo.jp/ameblojpvbctv3do/entry-12629809399.html)
 - [National Institute for Defense Studies (*Senshi Sōsho* Archive)](https://www.nids.mod.go.jp/military_history_search/)
 - [Japan Center for Asian Historical Records](https://www.jacar.go.jp/)
-- [The Association of Japanese Animations (Anime Database)](https://animation.jp/)
-- [Anime News Network — *Anim documentary Ketsudan***](https://www.animenewsnetwork.com/encyclopedia/anime.php?id=1177)
+- [Anime News Network — *Anim documentary Ketsudan***](https://www.animenewsnetwork.com/encyclopedia/anime.php?id=1110)
 
   
