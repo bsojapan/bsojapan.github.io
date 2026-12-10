@@ -25,16 +25,56 @@ INDEX
 ## Fiction vehicles (Japanese MANGA)                                            
 
 ### 707 1世（PKNバージョン）（サブマリン 707R） 1/1000
-### 青の１号 コーバック（青） 1/1000
-### 青の6号（青） 1/1000
-### ムスカ1号 ベルグ艦（青の6号） 1/700
+{% capture my_tiles %}
 
+{% endcapture %}
+{% include multitile.html data=my_tiles size="150" %}
+<details markdown="1">
+  
+<summary>contents</summary>
+</details>
+
+### 青の１号 コーバック（青） 1/1000
+{% capture my_tiles %}
+
+{% endcapture %}
+{% include multitile.html data=my_tiles size="150" %}
+<details markdown="1">
+  
+<summary>contents</summary>
+
+</details>
+### 青の6号（青） 1/1000
+{% capture my_tiles %}
+
+{% endcapture %}
+{% include multitile.html data=my_tiles size="150" %}
+<details markdown="1">
+  
+<summary>contents</summary>
+
+</details>
+
+### ムスカ1号 ベルグ艦（青の6号） 1/700
+{% capture my_tiles %}
+
+{% endcapture %}
+{% include multitile.html data=my_tiles size="150" %}
+<details markdown="1">
+  
+<summary>contents</summary>
+
+</details>
 
 ## Non-fiction vehicles -- Research deep submergence vehicles　
 
 Manned submersibles capable of diving to depths of 3,000 meters or more include Russia’s Mir, America’s Alvin, Seacliff, and Deepstar 20,000, Japan’s Shinkai 6500, France’s Nottile, and China’s Jiaolong. All of these submersibles capable of diving to deep ocean layers have a crew of three.
 
 ### DSV-2 Alvin (US. 1964 -- ) Woods Hole Oceanographic Institution、WHOI
+{% capture my_tiles %}
+
+{% endcapture %}
+{% include multitile.html data=my_tiles size="150" %}
 <details markdown="1">
   
 <summary>contents</summary>
@@ -43,6 +83,10 @@ The Alvin DSV-2 is a manned deep-sea research submersible that as commissioned i
 </details>
 
 ### Shinkai (Japan:1970 -- 1977) Shinkai (first generation)
+{% capture my_tiles %}
+
+{% endcapture %}
+{% include multitile.html data=my_tiles size="150" %}
 <details markdown="1">
   
 <summary>contents</summary>
@@ -51,6 +95,10 @@ Its name meening "Deep Sea"  was the first japanese deep sea research submarine 
 </details>
 
 ### Nautile (France :1984 -- ) 
+{% capture my_tiles %}
+
+{% endcapture %}
+{% include multitile.html data=my_tiles size="150" %}
 <details markdown="1">
   
 <summary>contents</summary>
@@ -59,6 +107,10 @@ Nautile is a crewed submersible owned by Ifremer, the French Research Institute 
 </detales>
 
 ### Mir 1 and Mir 2 (1987/Soviet） 1/144n 
+{% capture my_tiles %}
+
+{% endcapture %}
+{% include multitile.html data=my_tiles size="150" %}
 <details markdown="1">
   
 <summary>contents</summary>
@@ -66,3 +118,13 @@ Nautile is a crewed submersible owned by Ifremer, the French Research Institute 
 Mir is an autonomous deep-sea submersible capable of diving、 to depths of up to 6000 meters. Two were built and entered service in 1967. The basic design was done by the Academy of Sciences of the Soviet Union (now the Russian Academy of Sciences) and the Lazulit Design Bureau , and the detailed design and construction were done by the Marine Department at Rauma-Lepora in Finland. Mir’s pressure hull is made of maraging steel, which has a tensile strength-to-weight ratio 10% better than titanium.   
 </details>
 
+### Shinkai 6500 (Japan, )
+{% capture my_tiles %}
+
+{% endcapture %}
+{% include multitile.html data=my_tiles size="150" %}
+<details markdown="1">
+  
+<summary>contents</summary>
+
+</details>
