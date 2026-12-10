@@ -13,7 +13,7 @@ Although this piece runs a little long, I hope you enjoy it as an episode touchi
 
 AI was used in drafting the text, with some consideration for readers who may wish to verify the facts.
 
-## Broad Historical Background of Anim documentary Ketsudan
+## Broad Historical Background of ***Anim documentary Ketsudan***
 
 To understand the significance of this epoch-making work, it helps to briefly consider the historical backdrop of Japan half a century ago. Keep in mind that the atmosphere of the era was sensitively projected onto television programming.
 
@@ -80,10 +80,10 @@ Executives at Sapporo Breweries at the time felt the need to strengthen middle-a
 
 ### The Planner's (Sapporo Breweries') Four Concrete Plans
 
-- Target Audience and Intent: Rather than children, the target was set on Japan's "wartime-generation salarymen"—middle-aged managers and professionals supporting the era of rapid economic growth. The aim was to present an audiovisual textbook on management and leadership that would encourage viewers to learn and think deeply from wartime decision-making processes for the betterment of society.
-- Source Material — Selecting a War Historian for Original Work and Supervision: As the core of the project, Ketsudan (Decisions), a book by war historian Noboru Kojima—known for his objective historical research—was selected as the original work. Kojima himself also joined as supervisor, establishing a policy of portraying the anguish of commanders on both the Japanese and American sides and the historical facts matter-of-factly, setting the show apart from standard television hero stories that appealed purely to emotion.
-- Medium — Turning to Animation Because Live Action Was Impossible: Recreating large-scale naval and air battles such as the attack on Pearl Harbor or the Battle of Midway in live action was impossible on a Japanese television budget at the time. Therefore, animation was chosen from the outset, and the coined term "Anim documentary" (combining "animation" and "documentary") was adopted in the title.
-- Production — Leveraging Ties with Tatsunoko Production: For Tatsunoko Production (chief director: Ippei Kuri), a realistic war-chronicle anime was unprecedented and technically daunting. However, the studio decided to take it on out of gratitude to Sapporo Breweries for sponsoring their preceding series, The Adventures of Hutch the Honeybee (Konchū Monogatari: Minashigo Hutch), as well as the substantial production budget offered through dual sponsorship by Sapporo Breweries and Yazaki Corporation.
+- **Target Audience and Intent:** Rather than children, the target was set on Japan's "wartime-generation salarymen"—middle-aged managers and professionals supporting the era of rapid economic growth. The aim was to present an audiovisual textbook on management and leadership that would encourage viewers to learn and think deeply from wartime decision-making processes for the betterment of society.
+- **Source Material — Selecting a War Historian for Original Work and Supervision:** As the core of the project, Ketsudan (Decisions), a book by war historian Noboru Kojima—known for his objective historical research—was selected as the original work. Kojima himself also joined as supervisor, establishing a policy of portraying the anguish of commanders on both the Japanese and American sides and the historical facts matter-of-factly, setting the show apart from standard television hero stories that appealed purely to emotion.
+- **Medium — Turning to Animation Because Live Action Was Impossible:** Recreating large-scale naval and air battles such as the attack on Pearl Harbor or the Battle of Midway in live action was impossible on a Japanese television budget at the time. Therefore, animation was chosen from the outset, and the coined term "Anim documentary" (combining "animation" and "documentary") was adopted in the title.
+- **Production — Leveraging Ties with Tatsunoko Production:** For Tatsunoko Production (chief director: Ippei Kuri), a realistic war-chronicle anime was unprecedented and technically daunting. However, the studio decided to take it on out of gratitude to Sapporo Breweries for sponsoring their preceding series, The Adventures of Hutch the Honeybee (Konchū Monogatari: Minashigo Hutch), as well as the substantial production budget offered through dual sponsorship by Sapporo Breweries and Yazaki Corporation.
 
 ### "Clash of Directions" at the Planning Stage
 
