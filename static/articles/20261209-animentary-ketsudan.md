@@ -89,7 +89,7 @@ Executives at Sapporo Breweries at the time felt the need to strengthen middle-a
 
 From the very launch of the project, heated debate—and conflict—arose among the production team over whom to address and how to depict the story.
 
-- ** Original Author/Supervisor (Noboru Kojima) and the Sponsor Side: ** Insisted on narrowing the target to adult managers, arguing that as a practical lesson, "dramatic embellishment is unnecessary; historical facts and the reality of weaponry should be depicted matter-of-factly." They viewed conventional war-movie human drama and sentimentality as obstacles.
+- **Original Author/Supervisor (Noboru Kojima) and the Sponsor Side:** Insisted on narrowing the target to adult managers, arguing that as a practical lesson, "dramatic embellishment is unnecessary; historical facts and the reality of weaponry should be depicted matter-of-factly." They viewed conventional war-movie human drama and sentimentality as obstacles.
 - **Anime Screenwriting Side (Jinzō Toriumi and others):** Argued that "precisely because it is a television anime, dramatic appeal is essential, and themes that resonate with younger generations who do not know the war must be included." The collision of these two vectors—an objective war history for adults and compelling drama accessible to youth and children—ultimately produced a weighty work set clearly apart from earlier children's anime.
 
 ## Completion and Groundbreaking Qualities of the Anime
