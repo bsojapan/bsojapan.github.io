@@ -166,3 +166,14 @@ Beyond technique itself, the industry adopted a production mindset of conducting
 *Animentary Ketsudan* was truly a legendary project—born from the genuine passion of a single company, yet charging ahead while colliding with every barrier confronting "1970" Japan. For the animators involved, it was also rich in lessons and experimentation; the techniques and directorial approaches cultivated there helped propel robot and sci-fi anime in the late 1970s and 1980s toward world-leading visual realism, leading to increasingly detailed engineering, sci-fi, and military worldbuilding—such as Mobile Suit power sources (Minovsky particles), the struggles of maintenance crews, and the dread of running out of ammunition. Yet very few creators explicitly state that they were inspired or strongly influenced by watching this anime. 
 
 Still, if traits that have come to define Japanese anime—using animation for adult-oriented works, structuring narratives explicitly from multiple viewpoints, and prioritizing realistic art direction over simplified backgrounds—emerged and spread earlier in Japan than anywhere else in the world, is it fascinating to speculate that this work may have left an imprint on the subconscious not only of creators, but of viewers as well?
+
+
+References 
+- [Wikipedia JP](https://ja.wikipedia.org/wiki/アニメンタリー_決断)
+- [Weblio dictionary](https://www.weblio.jp/content/アニメンタリー_決断)
+- [WBC TV blog broadcasting](https://ameblo.jp/ameblojpvbctv3do/entry-12629809399.html)
+- 
+
+
+
+
