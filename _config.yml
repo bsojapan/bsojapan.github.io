@@ -8,5 +8,11 @@ gems:
   - jekyll-sitemap
 contents_subtitle_i: " -- Index"
 contents_subtitle_c: " -- Vehicles Overview"
+markdown: kramdown
+kramdown:
+  input: GFM
+  # false にすると、Markdown内の単なる改行は無視されて1つの段落として繋がります（行末揃えが効きやすくなります）
+  # true にすると、改行した位置でそのまま改行（<br>）されます
+  hard_wrap: false
 ---
 
