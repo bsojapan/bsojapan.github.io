@@ -7,6 +7,6 @@ image_back: "/assets/images/p_wall_sky.jpg"
 
 
 
-20261209. [Anim documentary Ketsudan and Its Impact on the Birth of Japanese Anime Culture ](20261209-animentary-ketsudan.html) (9.Dec.2026)
+20261209. [*Anim documentary Ketsudan* and Its Impact on the Birth of Japanese Anime Culture ](20261209-animentary-ketsudan.html) (9.Dec.2026)
 
 
