@@ -1,5 +1,5 @@
 ---
-layout: contents
+layout: articles
 title: "articles"
 permalink: /static/articles/
 image_back: "/assets/images/p_wall_sky.jpg"
