@@ -14,6 +14,6 @@ animentary-ketsudan (9.Dec.2026)
   
 {% import articles/a.md %}
 
-{% import articles/animentary-ketsudan.md %}
+
 </details>
 
