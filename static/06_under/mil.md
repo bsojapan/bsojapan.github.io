@@ -91,7 +91,7 @@ The I-15 type submarine is also called the Type B cruiser submarine, and is an a
 伊19準潜乙型(日本:1943)
 </details>
 #### Kairyu (Japan, IJN)
-https://64.media.tumblr.com/cb07cfd5554f31dd06650a97d7217a52/eeb82bbecebbdaf9-72/s2048x3072/cd9c2a1213f07e2cc608a9bdbdc9cae080645b24.jpg
+[https://64.media.tumblr.com/cb07cfd5554f31dd06650a97d7217a52/eeb82bbecebbdaf9-72/s2048x3072/cd9c2a1213f07e2cc608a9bdbdc9cae080645b24.jpg](https://64.media.tumblr.com/cb07cfd5554f31dd06650a97d7217a52/eeb82bbecebbdaf9-72/s2048x3072/cd9c2a1213f07e2cc608a9bdbdc9cae080645b24.jpg width=140)
   
   <sumarry>contents</sumarry>
   
