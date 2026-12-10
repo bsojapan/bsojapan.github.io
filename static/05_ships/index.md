@@ -7,7 +7,7 @@ image_back: "/assets/images/p_wall_ship.jpg"
 
 Military ships
 
-### 駆逐艦はつはる
+### Hatsuharu-class destroyers
 {% capture my_tiles %}
 
 {% endcapture %}
@@ -16,7 +16,7 @@ Military ships
   
   <summary>contents</summary>
   
- The Hatsuharu-class destroyers are the successor class to the Fubuki-class first-class destroyers, which have better sea-clearing performance, enclosed bridges, improved habitability, and heavy armament. Hatsuharu is the lead ship. Electric welding was used extensively to reduce the weight of the hull, and the equipment was heavier than that of the Fubuki, which caused problems with stability and hull strength. Although it was commissioned in 1933, it was soon remodeled. Following the capsizing accident “Tomodzuru Incident” in 1944, the superstructure was extensively remodeled, and due to the damage to the bow of a destroyer in the “Fourth Fleet Incident” in 1935, it was remodeled again, and began operation in 1940. During this time, the design was changed from the third ship onwards, but the project ended with six ships. The mechanical torpedo loading device allowed loading in just 20 seconds. Hatsuharu collided with the light cruiser Nagara one month after the start of the war and lost its bow. After repairs, it headed for Kiska. In October 1942, the ship was damaged by a B-29 bombing attack 40 km northeast of Kiska Island, and arrived at Maizuru Port in November 1942. It returned to service in October 1943 and performed escort missions to the north and south. In November 1944, while preparing for a supply operation on Leyte Island, it was sunk in an air raid on Manila Bay, and the Japanese Navy withdrew from the Philippines.
+ The Hatsuharu-class destroyers are warship compliant with the Washington Naval Treaty，and the successor class to the Fubuki-class first-class destroyers, which have better sea-clearing performance, enclosed bridges, improved habitability, and heavy armament. Hatsuharu is the lead ship. Electric welding was used extensively to reduce the weight of the hull, and the equipment was heavier than that of the Fubuki, which caused problems with stability and hull strength. Although it was commissioned in 1933, it was soon remodeled. Following the capsizing accident “Tomodzuru Incident” in 1944, the superstructure was extensively remodeled, and due to the damage to the bow of a destroyer in the “Fourth Fleet Incident” in 1935, it was remodeled again, and began operation in 1940. During this time, the design was changed from the third ship onwards, but the project ended with six ships. The mechanical torpedo loading device allowed loading in just 20 seconds. Hatsuharu collided with the light cruiser Nagara one month after the start of the war and lost its bow. After repairs, it headed for Kiska. In October 1942, the ship was damaged by a B-29 bombing attack 40 km northeast of Kiska Island, and arrived at Maizuru Port in November 1942. It returned to service in October 1943 and performed escort missions to the north and south. In November 1944, while preparing for a supply operation on Leyte Island, it was sunk in an air raid on Manila Bay, and the Japanese Navy withdrew from the Philippines.
 
 初春 開戦時 （1941年/日本） 1/700
 
