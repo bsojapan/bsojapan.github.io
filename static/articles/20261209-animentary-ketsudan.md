@@ -177,4 +177,6 @@ x [Tatsunoko Production Official Work Page:](https://tatsunoko.co.jp/works/ketsu
 - [Japan Center for Asian Historical Records](https://www.jacar.go.jp/)
 - [Anime News Network — *Anim documentary Ketsudan***](https://www.animenewsnetwork.com/encyclopedia/anime.php?id=1110)
 
+
+
   
