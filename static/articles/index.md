@@ -12,7 +12,7 @@ animentary-ketsudan (9.Dec.2026)
   
   <summary>contents</summary>
   
-{% import articles/a.md %}
+{% include articles/a.md %}
 
 
 </details>
