@@ -19,7 +19,7 @@ image_back: "/assets/images/p_wall_under.jpg"
 
 #### The Resurgam II (UK:1879) 
 {% capture my_tiles %}
-https://github.com/user-attachments/assets/49540cf3-fb47-4118-aa07-1a63f8b5be9b?w400|https://www.tumblr.com/webcateyes/797119108176035840/the-resurgam-latin-for-i-will-rise-again-was-a?source=share
+https://64.media.tumblr.com/05c250095de04a8e8e74b956acaf66b1/13c63bb067d3d6b8-61/s1280x1920/230a1065741623d5ac247228c84577854ec958d1.jpg|https://www.tumblr.com/webcateyes/797119108176035840/the-resurgam-latin-for-i-will-rise-again-was-a?source=share
 {% endcapture %}
 {% include multitile.html data=my_tiles size="150" %}
 <details markdown="1">
@@ -36,7 +36,7 @@ The Resurgam II Completed (1879) / Demonstration paint job （1879） 1/144
 
 #### French submarine Surcouf （1931年/フランス） 1931年/自由フランス） 1/700 
 {% capture my_tiles %}
-https://github.com/user-attachments/assets/faa958eb-50a9-4cf6-8fd6-48a3b550a7d0?w400|https://www.tumblr.com/webcateyes/797186557469720576/france-submarine-surcouf?source=share
+https://64.media.tumblr.com/11f2b27b747db93c15d655adf01f1c02/076c410fd8ef71f9-67/s1280x1920/0f4d73f7463b5a9ce43c6c819949e5b7a27270ed.jpg|https://www.tumblr.com/webcateyes/797186557469720576/france-submarine-surcouf?source=share
 {% endcapture %}
 {% include multitile.html data=my_tiles size="150" %}<details markdown="1">
   
