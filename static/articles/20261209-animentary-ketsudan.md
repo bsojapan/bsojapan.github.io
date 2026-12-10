@@ -72,7 +72,7 @@ As a result, across society, schools, and television, carefully examining and ev
 
 Around "1970," public historical documentation on the war was just beginning to be published. The War History Office of the National Institute for Defense Studies (then under the Defense Agency) published the official 102-volume War History Series (Senshi Sōsho) between 1966 and 1980. In other words, "1970" was a period when objective war-history verification grounded in primary sources was just starting among specialists, while for the general public—including younger postwar people and former rank-and-file soldiers—local suffering was familiar, yet the overall mechanisms of the war and the decisions of commanders remained largely a black box.
 
-## ***Anim documentary Ketsudan*** (The Decision) — The Birth of Adult-Oriented Educational Anime
+## ***Animentary Ketsudan*** (The Decision) — The Birth of Adult-Oriented Educational Anime
 
 This work can be described as having been produced with an unusual background, purpose, and philosophy compared to earlier Japanese anime. Specifically, it was initiated by a private corporation, Sapporo Breweries, with the aim of cultivating leadership talent.
 
@@ -163,6 +163,6 @@ Beyond technique itself, the industry adopted a production mindset of conducting
 
 ## Summary
 
-Anim documentary Ketsudan was truly a legendary project—born from the genuine passion of a single company, yet charging ahead while colliding with every barrier confronting "1970" Japan. For the animators involved, it was also rich in lessons and experimentation; the techniques and directorial approaches cultivated there helped propel robot and sci-fi anime in the late 1970s and 1980s toward world-leading visual realism, leading to increasingly detailed engineering, sci-fi, and military worldbuilding—such as Mobile Suit power sources (Minovsky particles), the struggles of maintenance crews, and the dread of running out of ammunition. Yet very few creators explicitly state that they were inspired or strongly influenced by watching this anime. 
+*Animentary Ketsudan* was truly a legendary project—born from the genuine passion of a single company, yet charging ahead while colliding with every barrier confronting "1970" Japan. For the animators involved, it was also rich in lessons and experimentation; the techniques and directorial approaches cultivated there helped propel robot and sci-fi anime in the late 1970s and 1980s toward world-leading visual realism, leading to increasingly detailed engineering, sci-fi, and military worldbuilding—such as Mobile Suit power sources (Minovsky particles), the struggles of maintenance crews, and the dread of running out of ammunition. Yet very few creators explicitly state that they were inspired or strongly influenced by watching this anime. 
 
 Still, if traits that have come to define Japanese anime—using animation for adult-oriented works, structuring narratives explicitly from multiple viewpoints, and prioritizing realistic art direction over simplified backgrounds—emerged and spread earlier in Japan than anywhere else in the world, is it fascinating to speculate that this work may have left an imprint on the subconscious not only of creators, but of viewers as well?
