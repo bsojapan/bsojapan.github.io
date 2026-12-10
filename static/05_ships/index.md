@@ -8,7 +8,11 @@ image_back: "/assets/images/p_wall_ship.jpg"
 Military ships
 
 ### 駆逐艦はつはる
-<details>
+{% capture my_tiles %}
+
+{% endcapture %}
+{% include multitile.html data=my_tiles size="150" %}
+<details markdown="1">
   
   <summary>contents</summary>
   
@@ -20,6 +24,13 @@ Military ships
 </details>
 
 ### 陽炎型一等駆逐艦
+{% capture my_tiles %}
+
+{% endcapture %}
+{% include multitile.html data=my_tiles size="150" %}
+<details markdown="1">
+  
+<summary>contents</summary>
 
 Following the loss of the first ship, the Kagero class became a Shiranui class first-class destroyer. The Fubuki class, which had a short cruising range but was well-received, the Hatsuharu class, which lost its balance, the Shiratsuyu class, which was its successor, and the Asashio class, which reverted to the Fubuki class, all lacked performance,
 
@@ -29,20 +40,89 @@ Urakaze was the 11th ship of the Kagero-class destroyers. It was completed in De
 
 陽炎（1941年/日本） 1/700
 浦風（1944年/日本） 1/700
+</details>
 
 ## after WWII
 ### JSDMF 
+#### Kongo class Missile Cruser (Japan, JSDMF)
+{% capture my_tiles %}
+
+{% endcapture %}
+{% include multitile.html data=my_tiles size="150" %}
+<details markdown="1">
+  
+<summary>contents</summary>
+
+</details>
+
 #### ミサイル艇1号型 （1993年/日本）
+{% capture my_tiles %}
+
+{% endcapture %}
+{% include multitile.html data=my_tiles size="150" %}
+<details markdown="1">
+  
+<summary>contents</summary>
+
+</details>
 
 #### シェル級(ノルウェー:2001)新造時 （1999年 ノルウェー） / 米国試験時 （2001 ノルウェー）
+{% capture my_tiles %}
+
+{% endcapture %}
+{% include multitile.html data=my_tiles size="150" %}
+<details markdown="1">
+  
+<summary>contents</summary>
+
+</details>
 
 #### シー・シャドー(アメリカ:1980代中頃)
+{% capture my_tiles %}
+
+{% endcapture %}
+{% include multitile.html data=my_tiles size="150" %}
+<details markdown="1">
+  
+<summary>contents</summary>
+
+</details>
 
 
 #### caspian sea monster KM
 ##### カスピモンスター KM（1966年/ソビエト） 1/700
 ##### カスピモンスター KM/エンジン艦首型（1979年/ソビエト） 1/700
+{% capture my_tiles %}
+
+{% endcapture %}
+{% include multitile.html data=my_tiles size="150" %}
+<details markdown="1">
+  
+<summary>contents</summary>
+
+</details>
 
 #### ウェーブピアサー型 ミサイル艇
-　ウェーブピアサー型 ミサイル艇 迷彩塗装 （2004年/中国） 1/700
+{% capture my_tiles %}
+
+{% endcapture %}
+{% include multitile.html data=my_tiles size="150" %}
+<details markdown="1">
+  
+<summary>contents</summary>
+
+ウェーブピアサー型 ミサイル艇 迷彩塗装 （2004年/中国） 1/700
 　・ウェーブピアサー型 ミサイル艇 灰色塗装 （2004年/中国） 1/700
+ </details>
+
+
+ ### aaa
+ {% capture my_tiles %}
+
+{% endcapture %}
+{% include multitile.html data=my_tiles size="150" %}
+<details markdown="1">
+  
+<summary>contents</summary>
+
+</details>
