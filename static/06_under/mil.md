@@ -131,6 +131,11 @@ TSS-3604はましお/ゆうしお型練習潜水艦(日本:1985)
 </details>
 
 #### Grayback-class submarine （1958年/アメリカ）/（1958年/アメリカ）  
+{% capture my_tiles %}
+https://64.media.tumblr.com/9152daddb30bf7e1401d4b4a392fbb83/9149722a33608b28-0d/s2048x3072/9c264ac3621b1da24cb730925d1de68382d5bd8d.jpg|https://www.tumblr.com/webcateyes/799823124318371840/of-the-five-submarines-that-operated-the-regulus?source=share
+{% endcapture %}
+{% include multitile.html data=my_tiles size="150" %}
+
 <details markdown="1">
   
 <summary>contents</summary>
