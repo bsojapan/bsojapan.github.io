@@ -18,6 +18,10 @@ image_back: "/assets/images/p_wall_under.jpg"
 ### Until end of WWII Era
 
 #### The Resurgam II (UK:1879) 
+{% capture my_tiles %}
+https://github.com/user-attachments/assets/49540cf3-fb47-4118-aa07-1a63f8b5be9b?w400|https://www.tumblr.com/webcateyes/797119108176035840/the-resurgam-latin-for-i-will-rise-again-was-a?source=share
+{% endcapture %}
+{% include multitile.html data=my_tiles size="150" %}
 <details markdown="1">
   
 <summary>contents</summary>
