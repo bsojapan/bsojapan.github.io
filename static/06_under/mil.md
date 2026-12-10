@@ -98,7 +98,7 @@ The I-15 type submarine is also called the Type B cruiser submarine, and is an a
 
 #### Kairyu (Japan, IJN)
 {% capture my_tiles %}
-https://github.com/user-attachments/assets/d2210961-a2e6-4dc8-a7cb-a47ca736f445?w400|https://www.tumblr.com/webcateyes/797808075358781440/the-imperial-japanese-navy-developed-the-kairyu-as?source=share
+https://64.media.tumblr.com/cb07cfd5554f31dd06650a97d7217a52/eeb82bbecebbdaf9-72/s400x600/639416b4af1a9302bd662332d2344797bd16e028.jpg?w400|https://www.tumblr.com/webcateyes/797808075358781440/the-imperial-japanese-navy-developed-the-kairyu-as?source=share
 {% endcapture %}
 {% include multitile.html data=my_tiles size="150" %}
 <details markdown="1">
@@ -174,10 +174,9 @@ The Whisky class (Project 613) was developed to replace the Soviet S-class subma
 
 ### The Akula class fourth generation nuclear-powered attack submarines (SSNs)
 {% capture my_tiles %}
-https://github.com/user-attachments/assets/2e0c2146-eb85-4d73-9442-86829ca0b33f？w400|https://www.tumblr.com/webcateyes/796665905283235840?source=share
+https://64.media.tumblr.com/debfaefbafaabb45f938e5b843d30343/eba6ce16da93e21e-1a/s1280x1920/65ad6d8d27f8a7e921423ca7e8813ce103fb84c4.jpg?w400|https://www.tumblr.com/webcateyes/796665905283235840?source=share
 {% endcapture %}
 {% include multitile.html data=my_tiles size="150" %}
-
 <details markdown="1">
   
 <summary>contents</summary>
