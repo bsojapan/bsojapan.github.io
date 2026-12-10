@@ -89,8 +89,8 @@ Executives at Sapporo Breweries at the time felt the need to strengthen middle-a
 
 From the very launch of the project, heated debate—and conflict—arose among the production team over whom to address and how to depict the story.
 
-Original Author/Supervisor (Noboru Kojima) and the Sponsor Side: Insisted on narrowing the target to adult managers, arguing that as a practical lesson, "dramatic embellishment is unnecessary; historical facts and the reality of weaponry should be depicted matter-of-factly." They viewed conventional war-movie human drama and sentimentality as obstacles.
-Anime Screenwriting Side (Jinzō Toriumi and others): Argued that "precisely because it is a television anime, dramatic appeal is essential, and themes that resonate with younger generations who do not know the war must be included." The collision of these two vectors—an objective war history for adults and compelling drama accessible to youth and children—ultimately produced a weighty work set clearly apart from earlier children's anime.
+- ** Original Author/Supervisor (Noboru Kojima) and the Sponsor Side: ** Insisted on narrowing the target to adult managers, arguing that as a practical lesson, "dramatic embellishment is unnecessary; historical facts and the reality of weaponry should be depicted matter-of-factly." They viewed conventional war-movie human drama and sentimentality as obstacles.
+- **Anime Screenwriting Side (Jinzō Toriumi and others):** Argued that "precisely because it is a television anime, dramatic appeal is essential, and themes that resonate with younger generations who do not know the war must be included." The collision of these two vectors—an objective war history for adults and compelling drama accessible to youth and children—ultimately produced a weighty work set clearly apart from earlier children's anime.
 ## Completion and Groundbreaking Qualities of the Anime
 
 Even if prompted in part by budgetary and technical constraints, combining a fresh perspective, a primary focus on middle-aged adults, and a measured touch of drama resulted in a pioneering anime.
@@ -99,18 +99,20 @@ Even if prompted in part by budgetary and technical constraints, combining a fre
 
 In "1970," Japanese television anime—alongside titles like Sazae-san, Attack No. 1, and tokusatsu shows like Kamen Rider—was positioned squarely as children's entertainment.
 
-A Forerunner of Adult and Educational Anime: Ketsudan featured real-life military officers and politicians under their actual names, blending narration (by Hikaru Urano), weighty gekiga-style realistic artwork, and actual archival newsreel footage to pioneer an entirely new genre: the "anim documentary."
-Unprecedented Research by the Production Staff: Tatsunoko Production mobilized its full resources to thoroughly research records from the Defense Agency's War History Office and other archives. In doing so, it anticipated the methods of modern CG-reenactment documentaries (such as National Geographic's Mayday: Air Crash Investigation or World War II series) using hand-drawn animation back in "1970."
+- **A Forerunner of Adult and Educational Anime:** featured real-life military officers and politicians under their actual names, blending narration (by Hikaru Urano), weighty gekiga-style realistic artwork, and actual archival newsreel footage to pioneer an entirely new genre: the "anim documentary."
+- **Unprecedented Research by the Production Staff:** Tatsunoko Production mobilized its full resources to thoroughly research records from the Defense Agency's War History Office and other archives. In doing so, it anticipated the methods of modern CG-reenactment documentaries (such as National Geographic's Mayday: Air Crash Investigation or World War II series) using hand-drawn animation back in "1970."
 
 ### Challenging the "War Taboo" in Domestic Japan (Originality of Perspective)
 
 In Japanese society in "1970," bringing the Pacific War (Greater East Asia War) to prime-time television carried steep political and emotional hurdles.
 
-"Bringing the War into the Living Room": It dealt directly with the Pacific War during prime-time family viewing hours.
-Moving Beyond a "Victimhood View of History": Accepting the risk of being criticized for "glorifying war (leaning right)," it confronted the actual operations of the former Japanese military and the dilemmas faced by its commanders head-on.
+- **"Bringing the War into the Living Room":** It dealt directly with the Pacific War during prime-time family viewing hours.
+- **Moving Beyond a "Victimhood View of History":** Accepting the risk of being criticized for "glorifying war (leaning right)," it confronted the actual operations of the former Japanese military and the dilemmas faced by its commanders head-on.
+
 ### Multiplying Perspectives Within the Story's Conflict
 
-Both Japanese and American Perspectives (Two-Sided Portrayal): What made Ketsudan groundbreaking was that it depicted the struggles and decisions of American commanders (such as Nimitz, Spruance, and Halsey) on equal footing alongside Japanese commanders. Rather than framing the war as good versus evil, it calmly examined campaigns through lenses close to modern "failure studies" (shippaigaku) and business management theory: intelligence gaps, organizational rigidity, and leadership misjudgments.
+- **Both Japanese and American Perspectives (Two-Sided Portrayal):** What made Ketsudan groundbreaking was that it depicted the struggles and decisions of American commanders (such as Nimitz, Spruance, and Halsey) on equal footing alongside Japanese commanders. Rather than framing the war as good versus evil, it calmly examined campaigns through lenses close to modern "failure studies" (shippaigaku) and business management theory: intelligence gaps, organizational rigidity, and leadership misjudgments.
+
 ### Extraordinary Promotion and Media-Mix Rollout
 
 Sapporo Breweries funded not only the program's production costs, but also a tie-in magazine (a film-story publication) issued by Nippon Television, printing over 200,000 copies of the inaugural issue and distributing it nationwide through liquor shops, restaurants, and bookstores—demonstrating remarkable commitment.
