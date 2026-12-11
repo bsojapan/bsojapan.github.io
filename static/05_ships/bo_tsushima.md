@@ -34,7 +34,7 @@ List of Representative Naval Battles of the Pre-Dreadnought Era
   - Notable Aspects: As an early naval engagement featuring modern pre-dreadnought battleships and armored cruisers, this battle served as the decisive moment for the United States’ emergence as an up-and-coming naval power.
 5. [Battle of Manila Bay](https://en.wikipedia.org/wiki/Battle_of_Manila_Bay) (May 1898 – Spanish-American War)
   - Overview: The American Asiatic Squadron, commanded by George Dewey, launched a surprise attack on the Spanish fleet anchored in Manila Bay, Philippines, securing a one-sided victory. 
-  - Notable Aspects: This battle demonstrated to the world how the firepower and mobility of modern steel warships could utterly overwhelm an obsolete fleet; it also solidified the United States' expansion into the Pacific.
+  - Notable Aspects: This battle demonstrated to the world The Battleship Revolution Triggered by the British Industrial Revolution and how the firepower and mobility of modern steel warships could utterly overwhelm an obsolete fleet; it also solidified the United States' expansion into the Pacific.
 </details>
 
 ## The Battleship Revolution Triggered by the British Industrial Revolution
