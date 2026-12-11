@@ -87,7 +87,7 @@ Urakaze was the eleventh ship of the Kagerō-class destroyers and was completed 
 
 ## Battleships
 
-## Aircarryer
+## Aircraft carryer
 
 ## Submarins
 
