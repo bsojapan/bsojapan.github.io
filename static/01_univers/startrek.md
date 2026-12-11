@@ -138,7 +138,7 @@ https://64.media.tumblr.com/4ce08ca76db078bebd600740cf2492a1/15f510688469418c-d9
 https://64.media.tumblr.com/5b8d364917fde7903b373363df30edaa/f3e7e32b99753542-9c/s1280x1920/076baab32c57f63d241676aa09d4e220d05e2f88.jpg|https://www.tumblr.com/webcateyes/820630750299897856/post-by-webcateyes-4-images?source=share
 {% endcapture %}
 {% include multitile.html data=my_tiles size="150" %}
-<details>
+<details markdown="1">
   
   <summary>contents</summary>
 
