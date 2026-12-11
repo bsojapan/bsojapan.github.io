@@ -1,7 +1,7 @@
 ---
 layout: contents
 title: "Pre-Dreadnought -- on the Water"
-permalink: /static/05_ship/wwii_jpn.html
+permalink: /static/05_ship/bo_tsushima.html
 image_back: "/assets/images/p_wall_ship.jpg"
 ---
 
