@@ -50,12 +50,11 @@ In the opening of the seventh film (STVII), the Excelsior-class NCC-1701-B appea
 
 ##### NCC-1701 Enterprise siries
 The lineage of Federation flagships and their respective classes include:
--  Enterprise NX-01
-
+- Enterprise NX-01
 Class: NX Class 
 Series: Star Trek: Enterprise
 
--  U.S.S. Enterprise NCC-1701
+- U.S.S. Enterprise NCC-1701
 {% capture my_tiles %}
 https://64.media.tumblr.com/a22db75e6a399b58d834a3089e01128f/1427fe1bec18cbeb-8d/s640x960/27f4d02eee8b9ad1d2b0132bda9bd8b3f6b76606.jpg|https://www.tumblr.com/webcateyes/820582789814583296?source=share
 {% endcapture %}
@@ -74,6 +73,7 @@ Series: Star Trek: The Original Series Movies (II-VI)
 
 {% endcapture %}
 {% include multitile.html data=my_tiles size="150" %}
+
 -  U.S.S. Enterprise NCC-1701-B
 {% capture my_tiles %}
 https://64.media.tumblr.com/6a5a6fdc08cca1deac427d17c7632841/8028789864ec2721-f8/s540x810/57c0acb3878e6eb7c168faac96213329321f40e0.jpg|https://www.tumblr.com/webcateyes/820583514393149440/post-by-webcateyes-4-images?source=share
@@ -121,6 +121,7 @@ Series: Star Trek: Picard (Season 3)
 Class: Universe Class
 Series: Star Trek: Enterprise ("Azati Prime" - 26th Century Timeline)
 
+#### Earth Federation
 ##### NX class 
   
 ##### Constitution class 
@@ -141,8 +142,9 @@ https://64.media.tumblr.com/5b8d364917fde7903b373363df30edaa/f3e7e32b99753542-9c
   
   <summary>contents</summary>
 
- - *The U.S.S. Excelsior (NCC-2000)* is a heavy cruiser of the United Federation of Planets Starfleet in the Star Trek series, and the lead ship of the Excelsior class.
-Overview and History
+  - *The U.S.S. Excelsior (NCC-2000)* is a heavy cruiser of the United Federation of Planets Starfleet in the Star Trek series, and the lead ship of the Excelsior class.
+
+**Overview and History**
 First Appearance and Experimental Ship Era (NX-2000): It first appeared in Star Trek III: The Search for Spock as the experimental ship "NX-2000," equipped with a next-generation transwarp drive. However, the drive malfunctioned during the pursuit of Captain Kirk and his crew's attempt to hijack the Enterprise, resulting in the experiment's failure.
 Formalization and Captain Sulu's Era (NCC-2000): The ship was refitted with a conventional warp drive and formally adopted as the "NCC-2000." Later, Captain Hikaru Sulu became its captain, and it played a significant role in a three-year exploratory mission and in the peace negotiations between the Federation and the Klingon Empire in Star Trek VI: The Undiscovered Country.
 Main Specifications (Settings)
@@ -151,8 +153,9 @@ Length / Width / Height: 511.25m / 195.64m / 86.76m
 Crew: 750 (34 decks)
 Main Commanders: Colonel Lawrence H. Styles, Colonel Hikaru Sulu.
 
- - *The U.S.S. Melbourne (NCC-62043)* was an Excelsior-class starship of the United Federation of Planets Starfleet.
-Overview and Role
+  - *The U.S.S. Melbourne (NCC-62043)* was an Excelsior-class starship of the United Federation of Planets Starfleet.
+
+**Overview and Role**
 Ship Class/Register Number: Excelsior-class / NCC-62043
 Main Appearances: Appeared in the first episode of Star Trek: Deep Space Nine (DS9), "Beyond the Sacred Temple," among others.
 Final Moments: Deployed as part of the Federation fleet engaging a Borg cube in the Battle of Wolf 359 in 2367. Its shields were breached, half of its saucer section was severed, and it was heavily damaged and sunk.
