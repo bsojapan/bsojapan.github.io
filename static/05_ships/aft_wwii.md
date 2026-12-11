@@ -8,8 +8,8 @@ image_back: "/assets/images/p_wall_ship.jpg"
 Military ships
 
 ## after WWII
-### Japan, JSDMF 
-#### DDG Kongo-class Missile Destroyer (Japan, JSDMF)
+### Japan, JMSDF 
+#### DDG Kongo-class Missile Destroyer (Japan, JMSDF)
 {% capture my_tiles %}
 
 {% endcapture %}
