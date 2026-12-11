@@ -1,3 +1,24 @@
+---
+layout: contents
+title: "WWII Japan, IJN -- on the Water"
+permalink: /static/05_ship/wwii_jpn.html
+image_back: "/assets/images/p_wall_ship.jpg"
+---
+
+Military ships
+## destroyers
+
+### Hatsuharu-class first-class destroyers
+{% capture my_tiles %}
+
+{% endcapture %}
+{% include multitile.html data=my_tiles size="150" %}
+<details markdown="1">
+  
+  <summary>contents</summary>
+
+  </details>
+
 Introduction
 During the era of the pre-dreadnought battleship (roughly the 1890s to 1906), some of the most historically and tactically significant naval engagements took place in Southeast Asia and the surrounding waters.
 Presented here are five notable naval battles from this period, headlined by the Battle of Tsushima (1905). For further details, please refer to sources such as Wikipedia.
