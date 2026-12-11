@@ -48,7 +48,7 @@ The USS Enterprise series is the quintessential ship of this series, and its inf
 
 In the opening of the seventh film (STVII), the Excelsior-class NCC-1701-B appears. Later in the film, the Galaxy-class NCC-1701-D is heavily damaged; however, it is later restored in Star Trek: Picard. Ambassador class USS-1701-C apear in TV sereis Star Trek: The Next Generation. In films 8-10 (STVIII-STX), the Sovereign-class NCC-1701-E plays a prominent role. Later models included the Odyssey-class 1701-F, the Neo-Constitution class (Constitution III) 1701-G, and the ultra-large Universe-class NCC-1701-J. The chronological original was the NX-class NX-01 from Star Trek: Enterprise.
 
-##### NCC-1701 Enterprise siries
+##### NCC-1701 Enterprise series
 The lineage of Federation flagships and their respective classes include:
 - Enterprise NX-01
 Class: NX Class 
@@ -62,17 +62,19 @@ https://64.media.tumblr.com/a22db75e6a399b58d834a3089e01128f/1427fe1bec18cbeb-8d
 Class: Constitution Class (Original Series)
 Series: Star Trek: The Original Series & Strange New Worlds
 
--  U.S.S. Enterprise NCC-1701 Refit / -A
+-  U.S.S. Enterprise NCC-1701 Refit
+  {% capture my_tiles %}
+
+{% endcapture %}
+{% include multitile.html data=my_tiles size="150" %}
+
+-  U.S.S. Enterprise NCC-1701-A
 {% capture my_tiles %}
 https://64.media.tumblr.com/85fa68fdd506a90d7f575b432ec7f4ab/075db8b0e262caee-bb/s1280x1920/25778ad435664e4f8d0af1774946cb504c2b993a.jpg|https://www.tumblr.com/webcateyes/820582343853129728?source=share
 {% endcapture %}
 {% include multitile.html data=my_tiles size="150" %}
 Class: Constitution Class (Refitted)
 Series: Star Trek: The Original Series Movies (II-VI)
-{% capture my_tiles %}
-
-{% endcapture %}
-{% include multitile.html data=my_tiles size="150" %}
 
 -  U.S.S. Enterprise NCC-1701-B
 {% capture my_tiles %}
@@ -121,7 +123,10 @@ Series: Star Trek: Picard (Season 3)
 Class: Universe Class
 Series: Star Trek: Enterprise ("Azati Prime" - 26th Century Timeline)
 
-#### Earth Federation
+---
+
+***Various type Star Ships***
+
 ##### NX class 
   
 ##### Constitution class 
