@@ -24,12 +24,12 @@ Additionally, the mechanical quick-reloading torpedo system adopted for this cla
 
 Approximately one month after the outbreak of the Pacific War, in January 1942, Hatsuharu collided with the light cruiser Nagara, severely damaging her bow. After repairs were completed, she participated in northern operations and headed toward Kiska Island. However, in October of that year, she was damaged by Allied bombers (such as B-24s and B-26s) about 40 km northeast of Kiska Island, returning to Maizuru Port in November. After undergoing lengthy repairs, she returned to active duty in October 1943 and was subsequently engaged in convoy escort missions in both southern and northern waters. Ultimately, in November 1944, she was sunk in an air raid in Manila Bay while preparing for a transport operation to Leyte Island (Operation TA), after which the Imperial Japanese Navy effectively lost and withdrew its organized surface fleet operations from the Philippines.
 
-初春 開戦時 （1941年/日本） 1/700
+初春 開戦時 （1941年/日本） 1/700 : 大規模改修済（艦橋縮小、バルジ追加、第二主砲塔移動）
 
-初春 キスカ作戦時 （1943年/日本） 1/700
+初春 キスカ作戦時 （1943年/日本） 1/700: 対空機銃増設（艦橋、煙突周り）、22号電探追加
 </details>
 
-### Kagerō-class  first-class destroyers
+### Kagerō-class first-class destroyers
 {% capture my_tiles %}
 
 {% endcapture %}
