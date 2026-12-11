@@ -1,26 +1,19 @@
 ---
 layout: contents
-title: "WWII Japan, IJN -- on the Water"
+title: "Pre-Dreadnought -- on the Water"
 permalink: /static/05_ship/wwii_jpn.html
 image_back: "/assets/images/p_wall_ship.jpg"
 ---
 
 Military ships
-## destroyers
 
-### Hatsuharu-class first-class destroyers
-{% capture my_tiles %}
-
-{% endcapture %}
-{% include multitile.html data=my_tiles size="150" %}
+## Introduction
 <details markdown="1">
   
   <summary>contents</summary>
 
-  </details>
 
-Introduction
-During the era of the pre-dreadnought battleship (roughly the 1890s to 1906), some of the most historically and tactically significant naval engagements took place in Southeast Asia and the surrounding waters.
+  During the era of the pre-dreadnought battleship (roughly the 1890s to 1906), some of the most historically and tactically significant naval engagements took place in Southeast Asia and the surrounding waters.
 Presented here are five notable naval battles from this period, headlined by the Battle of Tsushima (1905). For further details, please refer to sources such as Wikipedia.
 
 These engagements symbolize the dawn of modern naval warfare, characterized by the evolution of armored warships, the advancement of steam propulsion, and the introduction of technologies like the torpedo and wireless communication. Notably, Japan—which had begun its modernization process during this time—was a participant in three of these conflicts.
@@ -41,6 +34,13 @@ List of Representative Naval Battles of the Pre-Dreadnought Era
 • 5. Battle of Manila Bay (May 1898 – Spanish-American War)
 • Overview: The American Asiatic Squadron, commanded by George Dewey, launched a surprise attack on the Spanish fleet anchored in Manila Bay, Philippines, securing a one-sided victory. 
 • Notable Aspects: This battle demonstrated to the world how the firepower and mobility of modern steel warships could utterly overwhelm an obsolete fleet; it also solidified the United States' expansion into the Pacific.
+</details>
+
+## bbb
+<details markdown="1">
+  
+  <summary>contents</summary>
+
 
 Naval warfare during this era saw a dramatic evolution, transitioning from the pre-dreadnought battleship to the *Dreadnought* (the dreadnought-type battleship). The primary technical impetus for this transition lay in the shift toward longer-range naval gunnery and the dramatic improvement in accuracy achieved through the adoption of a uniform armament of large-caliber guns.
 Combat data from the Russo-Japanese War—most notably the Battle of the Yellow Sea and the Battle of Tsushima—demonstrated that the prevailing design philosophy for battleships had become obsolete. The key factors can be summarized as follows:
@@ -63,3 +63,17 @@ Combat data from the Russo-Japanese War—most notably the Battle of the Yellow 
 • From Individual Skill to a System: Previously, gunners in each turret aimed their weapons independently. However, long-range combat necessitated complex calculations accounting for factors such as the Earth’s rotation, wind direction, and the relative speed between one’s own ship and the enemy.
 • Technological Breakthrough: A system was developed in which ranges were measured from an observation post high atop the ship’s bridge, trajectories were calculated using a mechanical device (a precursor to the analog computer), and the aiming of all turrets was controlled centrally via electrical signals. This allowed the full potential of the ship’s heavy-caliber guns to be realized.
 In conclusion, when the British commissioned the *Dreadnought* in 1906—a vessel incorporating all these cutting-edge technologies—every existing battleship in the world (the so-called "pre-dreadnoughts") was rendered obsolete overnight. This triggered a new naval arms race among the great powers, ushering in the era of the "super-dreadnought."
+</details>
+
+## destroyers
+
+### a
+{% capture my_tiles %}
+
+{% endcapture %}
+{% include multitile.html data=my_tiles size="150" %}
+<details markdown="1">
+  
+  <summary>contents</summary>
+
+  </details>
