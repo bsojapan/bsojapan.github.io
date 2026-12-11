@@ -9,7 +9,7 @@ Military ships
 
 ## after WWII
 ### Japan, JSDMF 
-#### Kongo-class Missile Cruser (Japan, JSDMF)
+#### DDG Kongo-class Missile Destroyer (Japan, JSDMF)
 {% capture my_tiles %}
 
 {% endcapture %}
