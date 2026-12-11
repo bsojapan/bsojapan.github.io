@@ -49,7 +49,6 @@ Urakaze was the eleventh ship of the Kagerō-class destroyers and was completed 
 浦風（1944年/日本） 1/700
 </details>
 
-
  ### aaa
  {% capture my_tiles %}
 
