@@ -132,6 +132,20 @@ https://64.media.tumblr.com/345ade49be3061129fc69b0ae4574a2e/fc4ed63914fef4f6-fc
 ##### Constitution refit class 
 
 ##### Excelsior class
+{% capture my_tiles %}
+https://64.media.tumblr.com/4ce08ca76db078bebd600740cf2492a1/15f510688469418c-d9/s1280x1920/3564fb817cef7f95973a0d9a254f86d2508d5de8.jpg|https://www.tumblr.com/webcateyes/816309335614455808/japanese-candy-toy-by-furuta-in-the-summer-of?source=share
+https://64.media.tumblr.com/5b8d364917fde7903b373363df30edaa/f3e7e32b99753542-9c/s1280x1920/076baab32c57f63d241676aa09d4e220d05e2f88.jpg|https://www.tumblr.com/webcateyes/820630750299897856/post-by-webcateyes-4-images?source=share
+{% endcapture %}
+{% include multitile.html data=my_tiles size="150" %}
+<details>
+  
+  <summary>contents</summary>
+  The U.S.S. Melbourne (NCC-62043) was an Excelsior-class starship of the United Federation of Planets Starfleet.
+Overview and Role
+Ship Class/Register Number: Excelsior-class / NCC-62043
+Main Appearances: Appeared in the first episode of Star Trek: Deep Space Nine (DS9), "Beyond the Sacred Temple," among others.
+Final Moments: Deployed as part of the Federation fleet engaging a Borg cube in the Battle of Wolf 359 in 2367. Its shields were breached, half of its saucer section was severed, and it was heavily damaged and sunk.
+</details>
 
 ##### Miranda class
 {% capture my_tiles %}
