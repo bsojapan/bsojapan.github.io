@@ -141,7 +141,7 @@ https://64.media.tumblr.com/5b8d364917fde7903b373363df30edaa/f3e7e32b99753542-9c
   
   <summary>contents</summary>
 
--The U.S.S. Excelsior (NCC-2000) is a heavy cruiser of the United Federation of Planets Starfleet in the Star Trek series, and the lead ship of the Excelsior class.
+- The U.S.S. Excelsior (NCC-2000) is a heavy cruiser of the United Federation of Planets Starfleet in the Star Trek series, and the lead ship of the Excelsior class.
 Overview and History
 First Appearance and Experimental Ship Era (NX-2000): It first appeared in Star Trek III: The Search for Spock as the experimental ship "NX-2000," equipped with a next-generation transwarp drive. However, the drive malfunctioned during the pursuit of Captain Kirk and his crew's attempt to hijack the Enterprise, resulting in the experiment's failure.
 Formalization and Captain Sulu's Era (NCC-2000): The ship was refitted with a conventional warp drive and formally adopted as the "NCC-2000." Later, Captain Hikaru Sulu became its captain, and it played a significant role in a three-year exploratory mission and in the peace negotiations between the Federation and the Klingon Empire in Star Trek VI: The Undiscovered Country.
