@@ -54,72 +54,66 @@ The lineage of Federation flagships and their respective classes include:
 Class: NX Class 
 Series: Star Trek: Enterprise
 
-- U.S.S. Enterprise NCC-1701
+- U.S.S. Enterprise NCC-1701 Class: Constitution Class 
+Series: Star Trek: The Original Series & Strange New Worlds
 {% capture my_tiles %}
 https://64.media.tumblr.com/a22db75e6a399b58d834a3089e01128f/1427fe1bec18cbeb-8d/s640x960/27f4d02eee8b9ad1d2b0132bda9bd8b3f6b76606.jpg|https://www.tumblr.com/webcateyes/820582789814583296?source=share
 {% endcapture %}
 {% include multitile.html data=my_tiles size="150" %}
-Class: Constitution Class (Original Series)
-Series: Star Trek: The Original Series & Strange New Worlds
 
--  U.S.S. Enterprise NCC-1701 Refit
+-  U.S.S. Enterprise NCC-1701 Refit  Class: Constitution Class Refit
+Series: Star Trek: The Motion Picture / Star Trek II 
   {% capture my_tiles %}
 
 {% endcapture %}
 {% include multitile.html data=my_tiles size="150" %}
 
--  U.S.S. Enterprise NCC-1701-A
+-  U.S.S. Enterprise NCC-1701-A Refit  Class: Constitution Class Refit
+Series: Star Trek IV/ Star Trek V Class: Constitution Class (Refitted)
+Series: Star Trek: The Original Series Movies (II-VI)
 {% capture my_tiles %}
 https://64.media.tumblr.com/85fa68fdd506a90d7f575b432ec7f4ab/075db8b0e262caee-bb/s1280x1920/25778ad435664e4f8d0af1774946cb504c2b993a.jpg|https://www.tumblr.com/webcateyes/820582343853129728?source=share
 {% endcapture %}
 {% include multitile.html data=my_tiles size="150" %}
-Class: Constitution Class (Refitted)
-Series: Star Trek: The Original Series Movies (II-VI)
 
--  U.S.S. Enterprise NCC-1701-B
+-  U.S.S. Enterprise NCC-1701-B Class: Excelsior Class
+Series: Star Trek: Generations
 {% capture my_tiles %}
 https://64.media.tumblr.com/6a5a6fdc08cca1deac427d17c7632841/8028789864ec2721-f8/s540x810/57c0acb3878e6eb7c168faac96213329321f40e0.jpg|https://www.tumblr.com/webcateyes/820583514393149440/post-by-webcateyes-4-images?source=share
 {% endcapture %}
 {% include multitile.html data=my_tiles size="150" %}
-Class: Excelsior Class
-Series: Star Trek: Generations
 
--  U.S.S. Enterprise NCC-1701-C
+-  U.S.S. Enterprise NCC-1701-C Class: Ambassador Class
+Series: Star Trek: The Next Generation ("Yesterday's Enterprise")
 {% capture my_tiles %}
 https://64.media.tumblr.com/79510e64621eb1bbc7732444873fe995/3f8e86265bf30ea2-24/s540x810/0dafb31356abd0bea85cdeb6de3eab5e11093801.jpg|https://www.tumblr.com/webcateyes/820584188129542144?source=share
 {% endcapture %}
 {% include multitile.html data=my_tiles size="150" %}
-Class: Ambassador Class
-Series: Star Trek: The Next Generation ("Yesterday's Enterprise")
 
--  U.S.S. Enterprise NCC-1701-D
+-  U.S.S. Enterprise NCC-1701-D Class: Galaxy Class
+Series: Star Trek: The Next Generation
 {% capture my_tiles %}
 https://64.media.tumblr.com/5fb5c6215b870e5ea3ae84eba015a311/9cafa94273b92078-22/s1280x1920/d740dd1bee1344a53b0e9bc476b4cf72072e7a25.jpg|https://www.tumblr.com/webcateyes/820585139907280896/furuta?source=share
 {% endcapture %}
 {% include multitile.html data=my_tiles size="150" %}
-Class: Galaxy Class
-Series: Star Trek: The Next Generation
 
-- U.S.S. Enterprise NCC-1701-E
+- U.S.S. Enterprise NCC-1701-E Class: Sovereign Class
+Series: Star Trek: The Next Generation Movies (First Contact, Insurrection, Nemesis)
 {% capture my_tiles %}
 https://64.media.tumblr.com/7b6722aba68b7e465a4dcd70bbe2be23/920e4de46a80c147-ff/s1280x1920/1554296c0fc914b8129a1a34edad2bae3b1fbec4.jpg|https://www.tumblr.com/webcateyes/820586699111399424?source=share
 {% endcapture %}
 {% include multitile.html data=my_tiles size="150" %}
-Class: Sovereign Class
-Series: Star Trek: The Next Generation Movies (First Contact, Insurrection, Nemesis)
+
 
 - U.S.S. Enterprise NCC-1701-F
-
 Class: Odyssey Class
 Series: Star Trek: Picard & Star Trek Online
 
 -  U.S.S. Enterprise NCC-1701-G
-
 Class: Neo-Constitution Class
 Series: Star Trek: Picard (Season 3)
 
 -  U.S.S. Enterprise NCC-1701-J
-
 Class: Universe Class
 Series: Star Trek: Enterprise ("Azati Prime" - 26th Century Timeline)
 
@@ -147,19 +141,16 @@ https://64.media.tumblr.com/5b8d364917fde7903b373363df30edaa/f3e7e32b99753542-9c
   
   <summary>contents</summary>
 
-  - *The U.S.S. Excelsior (NCC-2000)* is a heavy cruiser of the United Federation of Planets Starfleet in the Star Trek series, and the lead ship of the Excelsior class.
-
+- *The U.S.S. Excelsior (NCC-2000)* is a heavy cruiser of the United Federation of Planets Starfleet in the Star Trek series, and the lead ship of the Excelsior class.
 **Overview and History**
 First Appearance and Experimental Ship Era (NX-2000): It first appeared in Star Trek III: The Search for Spock as the experimental ship "NX-2000," equipped with a next-generation transwarp drive. However, the drive malfunctioned during the pursuit of Captain Kirk and his crew's attempt to hijack the Enterprise, resulting in the experiment's failure.
 Formalization and Captain Sulu's Era (NCC-2000): The ship was refitted with a conventional warp drive and formally adopted as the "NCC-2000." Later, Captain Hikaru Sulu became its captain, and it played a significant role in a three-year exploratory mission and in the peace negotiations between the Federation and the Klingon Empire in Star Trek VI: The Undiscovered Country.
 Main Specifications (Settings)
-Class: Excelsior-class (Heavy Cruiser)
 Length / Width / Height: 511.25m / 195.64m / 86.76m
 Crew: 750 (34 decks)
 Main Commanders: Colonel Lawrence H. Styles, Colonel Hikaru Sulu.
 
-  - *The U.S.S. Melbourne (NCC-62043)* was an Excelsior-class starship of the United Federation of Planets Starfleet.
-
+- *The U.S.S. Melbourne (NCC-62043)* was an Excelsior-class starship of the United Federation of Planets Starfleet.
 **Overview and Role**
 Ship Class/Register Number: Excelsior-class / NCC-62043
 Main Appearances: Appeared in the first episode of Star Trek: Deep Space Nine (DS9), "Beyond the Sacred Temple," among others.
