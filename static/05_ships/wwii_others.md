@@ -1,7 +1,7 @@
 ---
 layout: contents
-title: "WWII Japan, IJN -- on the Water"
-permalink: /static/05_ship/wwii_others
+title: "WWII USA, BRE, GER, FRA, ITA, etc. -- on the Water"
+permalink: /static/05_ship/wwii_others.html
 image_back: "/assets/images/p_wall_ship.jpg"
 ---
 
