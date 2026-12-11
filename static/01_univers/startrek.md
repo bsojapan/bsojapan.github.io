@@ -126,7 +126,7 @@ Series: Star Trek: Enterprise ("Azati Prime" - 26th Century Timeline)
 ##### Constitution class 
 ##### Constelation class
 {% capture my_tiles %}
-https://www.tumblr.com/webcateyes/820639547923873792?source=share|https://www.tumblr.com/webcateyes/820639547923873792?source=share
+https://64.media.tumblr.com/345ade49be3061129fc69b0ae4574a2e/fc4ed63914fef4f6-fc/s1280x1920/0dc93bc6604e4f609da5afbf376ccdece742783b.jpg|https://www.tumblr.com/webcateyes/820639547923873792?source=share
 {% endcapture %}
 {% include multitile.html data=my_tiles size="150" %}
 ##### Constitution refit class 
