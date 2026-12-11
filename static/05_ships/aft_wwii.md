@@ -8,8 +8,8 @@ image_back: "/assets/images/p_wall_ship.jpg"
 Military ships
 
 ## after WWII
-### JSDMF 
-#### Kongo class Missile Cruser (Japan, JSDMF)
+### Japan, JSDMF 
+#### Kongo-class Missile Cruser (Japan, JSDMF)
 {% capture my_tiles %}
 
 {% endcapture %}
