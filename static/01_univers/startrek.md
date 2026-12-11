@@ -43,7 +43,7 @@ https://64.media.tumblr.com/a1b0b330b296d9be937f1b967b47a34f/4eaa47f6d2aab5da-90
 
 #### Earth
 
-United Federation of Planets, 
+Core member of the United Federation of Planets, 
 The USS Enterprise series is the quintessential ship of this series, and its influence extends to NASA's Space Shuttles. In the first TV series (TOS), it was the Constitution-class NCC-1701, a beautiful, chalky white starship with a distinctive yet simple design. It was equipped with a pair of warp nacelles that warped spacetime, a design that defined subsequent ships. In the film version (TMP), it was refitted into the Constitution-class (Refit), but self-destructed in the third film (STIII). In the fourth film (STIV), a sister ship was renamed NCC-1701-A.
 
 In the opening of the seventh film (STVII), the Excelsior-class NCC-1701-B appears. Later in the film, the Galaxy-class NCC-1701-D is heavily damaged; however, it is later restored in Star Trek: Picard. Ambassador class USS-1701-C apear in TV sereis Star Trek: The Next Generation. In films 8-10 (STVIII-STX), the Sovereign-class NCC-1701-E plays a prominent role. Later models included the Odyssey-class 1701-F, the Neo-Constitution class (Constitution III) 1701-G, and the ultra-large Universe-class NCC-1701-J. The chronological original was the NX-class NX-01 from Star Trek: Enterprise.
@@ -125,8 +125,8 @@ Series: Star Trek: Enterprise ("Azati Prime" - 26th Century Timeline)
 
 ---
 
-***Various type Star Ships***
-
+***Various type of Star Ships***
+#### United Star 
 ##### NX class 
   
 ##### Constitution class 
