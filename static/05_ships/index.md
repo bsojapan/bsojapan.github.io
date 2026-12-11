@@ -9,14 +9,14 @@ Military ships
 
 ## WWII
 
-### [WWII Japan, IJN](wwii_jpn.html)
+### [WWII Japan, IJN fleet](wwii_jpn.html)
 
 
-### [WWII others](wwii_others.html)
+### [WWII other fleets](wwii_others.html)
 
 
 
 ## after WWII
 
-### [after WWII](aft_wwii.html)
+### [after WWII fleets](aft_wwii.html)
 
