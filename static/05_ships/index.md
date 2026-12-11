@@ -7,7 +7,7 @@ image_back: "/assets/images/p_wall_ship.jpg"
 
 Military ships
 
-### Hatsuharu-class destroyers
+### Hatsuharu-class first-class destroyers
 {% capture my_tiles %}
 
 {% endcapture %}
@@ -29,7 +29,7 @@ Approximately one month after the outbreak of the Pacific War, in January 1942, 
 初春 キスカ作戦時 （1943年/日本） 1/700
 </details>
 
-### 陽炎型一等駆逐艦
+### Kagerō-class  first-class destroyers
 {% capture my_tiles %}
 
 {% endcapture %}
