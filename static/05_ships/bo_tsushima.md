@@ -20,20 +20,21 @@ These engagements symbolize the dawn of modern naval warfare, characterized by t
 
 List of Representative Naval Battles of the Pre-Dreadnought Era
 
-1. Battle of Tsushima (May 1905 – Russo-Japanese War)
-- Overview: The Imperial Japanese Navy’s Combined Fleet, commanded by Tōgō Heihachirō, intercepted and effectively annihilated the Russian Baltic Fleet in the Tsushima Strait.
-- Significance: This was the largest and most decisive naval battle in history in which pre-dreadnought battleships clashed head-on. With the effective use of wireless telegraphy, high-precision gunnery (including the "crossing the T" maneuver), and the devastating power of Shimose explosive shells, it is considered the pinnacle of fleet engagements centered on battleships.
-2. Battle of the Yellow Sea (August 1904 – Russo-Japanese War)
-- Overview: This engagement pitted the Russian Port Arthur Squadron—attempting to break out of Port Arthur and reach Vladivostok—against the Japanese Combined Fleet, which sought to intercept them.
-- Significance: This marked the first time in history that a full-scale, long-range gunnery duel took place. The tactic of exchanging fire with heavy naval guns at ranges exceeding 10,000 meters shattered the established conventions of naval warfare and served as a direct catalyst for the eventual development of the "dreadnought" (a battleship armed with a uniform main battery of heavy guns). • 3. Battle of the Yalu River (September 1894 – First Sino-Japanese War)
-• Overview: A naval engagement between the modernly equipped Imperial Japanese Navy and the Qing dynasty’s Beiyang Fleet—at the time touted as the "strongest in Asia." (Also known as the "Battle of Daguoshan" to distinguish it from the Battle of the Yellow Sea during the Russo-Japanese War.)
-• Notable Aspects: This was the world’s first major fleet engagement fought between steam-powered, steel-hulled warships. Although the Qing fleet held the advantage in terms of armor and the caliber of their main guns, the Japanese fleet—superior in speed and the rapid-fire capabilities of their guns—emerged victorious. This outcome significantly influenced subsequent naval shipbuilding philosophy, particularly the emphasis on rapid-fire weaponry.
-• 4. Battle of Santiago de Cuba (July 1898 – Spanish-American War)
-• Overview: A battle in which the American fleet, which had been blockading the port, pursued and destroyed the Spanish fleet as it attempted to escape from Santiago Bay, Cuba. 
-• Notable Aspects: As an early naval engagement featuring modern pre-dreadnought battleships and armored cruisers, this battle served as the decisive moment for the United States’ emergence as an up-and-coming naval power.
-• 5. Battle of Manila Bay (May 1898 – Spanish-American War)
-• Overview: The American Asiatic Squadron, commanded by George Dewey, launched a surprise attack on the Spanish fleet anchored in Manila Bay, Philippines, securing a one-sided victory. 
-• Notable Aspects: This battle demonstrated to the world how the firepower and mobility of modern steel warships could utterly overwhelm an obsolete fleet; it also solidified the United States' expansion into the Pacific.
+1. [Battle of Tsushima](https://en.wikipedia.org/wiki/Battle_of_Tsushima) (May 1905 – Russo-Japanese War)
+  - Overview: The Imperial Japanese Navy’s Combined Fleet, commanded by Tōgō Heihachirō, intercepted and effectively annihilated the Russian Baltic Fleet in the Tsushima Strait.
+  - Significance: This was the largest and most decisive naval battle in history in which pre-dreadnought battleships clashed head-on. With the effective use of wireless telegraphy, high-precision gunnery (including the "crossing the T" maneuver), and the devastating power of Shimose explosive shells, it is considered the pinnacle of fleet engagements centered on battleships.
+2. [Battle of the Yellow Sea](https://en.wikipedia.org/wiki/Battle_of_the_Yellow_Sea) (August 1904 – Russo-Japanese War)
+  - Overview: This engagement pitted the Russian Port Arthur Squadron—attempting to break out of Port Arthur and reach Vladivostok—against the Japanese Combined Fleet, which sought to intercept them.
+  - Significance: This marked the first time in history that a full-scale, long-range gunnery duel took place. The tactic of exchanging fire with heavy naval guns at ranges exceeding 10,000 meters shattered the established conventions of naval warfare and served as a direct catalyst for the eventual development of the "dreadnought" (a battleship armed with a uniform main battery of heavy guns).
+3. [Battle of the Yalu River](https://en.wikipedia.org/wiki/Battle_of_the_Yalu_River_(1904)) (September 1894 – First Sino-Japanese War)
+  - Overview: A naval engagement between the modernly equipped Imperial Japanese Navy and the Qing dynasty’s Beiyang Fleet—at the time touted as the "strongest in Asia." (Also known as the "Battle of Daguoshan" to distinguish it from the Battle of the Yellow Sea during the Russo-Japanese War.)
+  -Notable Aspects: This was the world’s first major fleet engagement fought between steam-powered, steel-hulled warships. Although the Qing fleet held the advantage in terms of armor and the caliber of their main guns, the Japanese fleet—superior in speed and the rapid-fire capabilities of their guns—emerged victorious. This outcome significantly influenced subsequent naval shipbuilding philosophy, particularly the emphasis on rapid-fire weaponry.
+4. [Battle of Santiago de Cuba](https://en.wikipedia.org/wiki/Battle_of_Santiago_de_Cuba)(July 1898 – Spanish-American War)
+  - Overview: A battle in which the American fleet, which had been blockading the port, pursued and destroyed the Spanish fleet as it attempted to escape from Santiago Bay, Cuba. 
+  - Notable Aspects: As an early naval engagement featuring modern pre-dreadnought battleships and armored cruisers, this battle served as the decisive moment for the United States’ emergence as an up-and-coming naval power.
+5. [Battle of Manila Bay](https://en.wikipedia.org/wiki/Battle_of_Manila_Bay) (May 1898 – Spanish-American War)
+  - Overview: The American Asiatic Squadron, commanded by George Dewey, launched a surprise attack on the Spanish fleet anchored in Manila Bay, Philippines, securing a one-sided victory. 
+  - Notable Aspects: This battle demonstrated to the world how the firepower and mobility of modern steel warships could utterly overwhelm an obsolete fleet; it also solidified the United States' expansion into the Pacific.
 </details>
 
 ## bbb
