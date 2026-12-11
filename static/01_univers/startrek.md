@@ -138,6 +138,11 @@ https://64.media.tumblr.com/cb3639e2f7f8c2bc71e17feec24bc29e/7d4bc219389373e2-8b
 ### Non-Federation World
 
 #### Qu'noS
+##### Bird of play 
+{% capture my_tiles %}
+https://64.media.tumblr.com/6201dd0152a2dec4587d99982afcb268/f5dcf1e28358f7b1-64/s1280x1920/64782a2f6788d7cd37bb610f82a5e5dbbf7f3114.jpg|https://www.tumblr.com/webcateyes/820635064718245888/aa?source=share
+{% endcapture %}
+{% include multitile.html data=my_tiles size="150" %}
 
 #### Romulus
 
