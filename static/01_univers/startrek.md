@@ -111,6 +111,12 @@ Series: Star Trek: Enterprise ("Azati Prime" - 26th Century Timeline)
 ##### Ambassador class 
 
 ##### Galaxy class 
+##### Defiant class
+{% capture my_tiles %}
+https://64.media.tumblr.com/cb3639e2f7f8c2bc71e17feec24bc29e/7d4bc219389373e2-8b/s1280x1920/cf27252d15d831db0abb1a45acc9dc0f844ed4d6.jpg|https://www.tumblr.com/webcateyes/820655907453239296?source=share
+{% endcapture %}
+{% include multitile.html data=my_tiles size="150" %}
+
 
 ##### Excersior class 
 
