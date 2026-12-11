@@ -1,6 +1,6 @@
 ---
 layout: contents
-title: "WWII USA, BRE, DEU, FRA, ITA, etc. -- on the Water"
+title: "WWII USA, GBR, DEU, FRA, ITA, etc. -- on the Water"
 permalink: /static/05_ship/wwii_others.html
 image_back: "/assets/images/p_wall_ship.jpg"
 ---
