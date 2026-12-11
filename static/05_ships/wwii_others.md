@@ -44,7 +44,7 @@ Military ships
 
 ## Battleships
 
-## Aircarryer
+## Aircraft carryers
 
 ## Submarins
 
