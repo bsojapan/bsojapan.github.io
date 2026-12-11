@@ -26,7 +26,7 @@ Approximately one month after the outbreak of the Pacific War, in January 1942, 
 
 初春 開戦時 （1941年/日本） 1/700 : 大規模改修済（艦橋縮小、バルジ追加、第二主砲塔移動）
 
-初春 キスカ作戦時 （1943年/日本） 1/700: 対空機銃増設（艦橋、煙突周り）、22号電探追加
+初春 キスカ作戦時 （1943年/日本） 1/700: 対空機銃増設（艦橋、煙突周り）、22号電探追加。1943年修理中でのキスカ作戦には不参加？
 </details>
 
 ### Kagerō-class first-class destroyers
