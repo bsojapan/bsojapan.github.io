@@ -81,7 +81,7 @@ Military ships
  </details>
 
 
- ### aaa
+### aaa
  {% capture my_tiles %}
 
 {% endcapture %}
@@ -93,7 +93,7 @@ Military ships
 </details>
 
 
- ### aaa
+### aaa
  {% capture my_tiles %}
 
 {% endcapture %}
@@ -104,7 +104,7 @@ Military ships
 
 </details>
 
- ### aaa
+### aaa
  {% capture my_tiles %}
 
 {% endcapture %}
@@ -115,7 +115,7 @@ Military ships
 
 </details>
 
- ### aaa
+### aaa
  {% capture my_tiles %}
 
 {% endcapture %}
