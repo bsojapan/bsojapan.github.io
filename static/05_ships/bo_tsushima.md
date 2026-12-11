@@ -1,0 +1,44 @@
+Introduction
+During the era of the pre-dreadnought battleship (roughly the 1890s to 1906), some of the most historically and tactically significant naval engagements took place in Southeast Asia and the surrounding waters.
+Presented here are five notable naval battles from this period, headlined by the Battle of Tsushima (1905). For further details, please refer to sources such as Wikipedia.
+
+These engagements symbolize the dawn of modern naval warfare, characterized by the evolution of armored warships, the advancement of steam propulsion, and the introduction of technologies like the torpedo and wireless communication. Notably, Japan—which had begun its modernization process during this time—was a participant in three of these conflicts.
+
+List of Representative Naval Battles of the Pre-Dreadnought Era
+
+1. Battle of Tsushima (May 1905 – Russo-Japanese War)
+- Overview: The Imperial Japanese Navy’s Combined Fleet, commanded by Tōgō Heihachirō, intercepted and effectively annihilated the Russian Baltic Fleet in the Tsushima Strait.
+- Significance: This was the largest and most decisive naval battle in history in which pre-dreadnought battleships clashed head-on. With the effective use of wireless telegraphy, high-precision gunnery (including the "crossing the T" maneuver), and the devastating power of Shimose explosive shells, it is considered the pinnacle of fleet engagements centered on battleships.
+2. Battle of the Yellow Sea (August 1904 – Russo-Japanese War)
+- Overview: This engagement pitted the Russian Port Arthur Squadron—attempting to break out of Port Arthur and reach Vladivostok—against the Japanese Combined Fleet, which sought to intercept them.
+- Significance: This marked the first time in history that a full-scale, long-range gunnery duel took place. The tactic of exchanging fire with heavy naval guns at ranges exceeding 10,000 meters shattered the established conventions of naval warfare and served as a direct catalyst for the eventual development of the "dreadnought" (a battleship armed with a uniform main battery of heavy guns). • 3. Battle of the Yalu River (September 1894 – First Sino-Japanese War)
+• Overview: A naval engagement between the modernly equipped Imperial Japanese Navy and the Qing dynasty’s Beiyang Fleet—at the time touted as the "strongest in Asia." (Also known as the "Battle of Daguoshan" to distinguish it from the Battle of the Yellow Sea during the Russo-Japanese War.)
+• Notable Aspects: This was the world’s first major fleet engagement fought between steam-powered, steel-hulled warships. Although the Qing fleet held the advantage in terms of armor and the caliber of their main guns, the Japanese fleet—superior in speed and the rapid-fire capabilities of their guns—emerged victorious. This outcome significantly influenced subsequent naval shipbuilding philosophy, particularly the emphasis on rapid-fire weaponry.
+• 4. Battle of Santiago de Cuba (July 1898 – Spanish-American War)
+• Overview: A battle in which the American fleet, which had been blockading the port, pursued and destroyed the Spanish fleet as it attempted to escape from Santiago Bay, Cuba. 
+• Notable Aspects: As an early naval engagement featuring modern pre-dreadnought battleships and armored cruisers, this battle served as the decisive moment for the United States’ emergence as an up-and-coming naval power.
+• 5. Battle of Manila Bay (May 1898 – Spanish-American War)
+• Overview: The American Asiatic Squadron, commanded by George Dewey, launched a surprise attack on the Spanish fleet anchored in Manila Bay, Philippines, securing a one-sided victory. 
+• Notable Aspects: This battle demonstrated to the world how the firepower and mobility of modern steel warships could utterly overwhelm an obsolete fleet; it also solidified the United States' expansion into the Pacific.
+
+Naval warfare during this era saw a dramatic evolution, transitioning from the pre-dreadnought battleship to the *Dreadnought* (the dreadnought-type battleship). The primary technical impetus for this transition lay in the shift toward longer-range naval gunnery and the dramatic improvement in accuracy achieved through the adoption of a uniform armament of large-caliber guns.
+Combat data from the Russo-Japanese War—most notably the Battle of the Yellow Sea and the Battle of Tsushima—demonstrated that the prevailing design philosophy for battleships had become obsolete. The key factors can be summarized as follows:
+
+1. The evolution of the torpedo and the extension of engagement ranges
+
+• Background: By the 1900s, the integration of gyroscopes and improvements in propulsion systems had extended the range of torpedoes to several thousand meters or more, while also significantly enhancing their accuracy.
+• Impact: Because approaching an enemy too closely risked falling victim to torpedoes, battleships were compelled to conduct gunnery engagements from extreme ranges—often exceeding 10,000 meters. At such distances, the small- and medium-caliber guns (secondary armament) that pre-dreadnought battleships carried in large numbers were out of range, effectively becoming nothing more than useless dead weight.
+
+2. The limitations of "spotting" (observing shell splashes) and the move toward a uniform main battery
+
+• The weakness of pre-dreadnoughts: It was standard practice at the time to equip ships with a mix of different-sized guns—for example, four 30cm main guns alongside twelve 15cm secondary guns. However, it became clear that when firing a full broadside at long range, it was impossible to distinguish between the water splashes created by shells of different calibers. This made it impossible to determine which guns were off-target, rendering effective "spotting" (adjusting aim based on observed impact points) unachievable.
+• The solution (the "all-big-gun" concept): By eliminating secondary armaments and equipping ships exclusively with large-caliber guns of a single size—such as ten 30cm guns—it became possible to accurately track the impact points of a full salvo. This design shift allowed for precise adjustments, leading to a dramatic increase in hit rates. 3. Implementation of Steam Turbine Engines
+
+• Achieving Higher Speeds: Conventional reciprocating steam engines (utilizing piston motion) generated intense vibration at high speeds, which hindered precise gunnery and made the machinery prone to failure during prolonged periods of full-speed operation.
+• Innovation: The *Dreadnought* was the first battleship to employ steam turbine engines. This drastically reduced vibration—thereby improving aiming accuracy—and enabled the ship to maintain a high speed of 21 knots (approx. 39 km/h), an exceptional pace for a battleship of that era, which provided a significant tactical advantage.
+
+4. Evolution of Fire-Control Systems (Centralized Control)
+
+• From Individual Skill to a System: Previously, gunners in each turret aimed their weapons independently. However, long-range combat necessitated complex calculations accounting for factors such as the Earth’s rotation, wind direction, and the relative speed between one’s own ship and the enemy.
+• Technological Breakthrough: A system was developed in which ranges were measured from an observation post high atop the ship’s bridge, trajectories were calculated using a mechanical device (a precursor to the analog computer), and the aiming of all turrets was controlled centrally via electrical signals. This allowed the full potential of the ship’s heavy-caliber guns to be realized.
+In conclusion, when the British commissioned the *Dreadnought* in 1906—a vessel incorporating all these cutting-edge technologies—every existing battleship in the world (the so-called "pre-dreadnoughts") was rendered obsolete overnight. This triggered a new naval arms race among the great powers, ushering in the era of the "super-dreadnought."
