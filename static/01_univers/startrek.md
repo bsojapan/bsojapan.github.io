@@ -133,6 +133,12 @@ https://64.media.tumblr.com/345ade49be3061129fc69b0ae4574a2e/fc4ed63914fef4f6-fc
 
 ##### Excelsior class
 
+##### Miranda class
+{% capture my_tiles %}
+https://64.media.tumblr.com/85f615ae3d4f99ed9a94a9a757e583c3/8e30ae6944eee004-fe/s1280x1920/6663830eb0baf38c06c7a3427f14f10d026b83ec.jpg|https://www.tumblr.com/webcateyes/820641427899990016?source=share
+{% endcapture %}
+{% include multitile.html data=my_tiles size="150" %}
+
 ##### Ambassador class 
 
 ##### Galaxy class 
