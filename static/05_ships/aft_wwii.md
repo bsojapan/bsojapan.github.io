@@ -1,7 +1,7 @@
 ---
 layout: contents
 title: "after WWII  -- on the Water"
-permalink: /static/05_ship/
+permalink: /static/05_ship/aft_wwii.html
 image_back: "/assets/images/p_wall_ship.jpg"
 ---
 
