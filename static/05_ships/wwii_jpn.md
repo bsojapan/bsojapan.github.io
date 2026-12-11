@@ -1,7 +1,7 @@
 ---
 layout: contents
 title: "WWII Japan, IJN -- on the Water"
-permalink: /static/05_ship/
+permalink: /static/05_ship/wwii_jpn.html
 image_back: "/assets/images/p_wall_ship.jpg"
 ---
 
