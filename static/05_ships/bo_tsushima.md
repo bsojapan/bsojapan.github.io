@@ -9,7 +9,7 @@ Military ships
 
 ## Introduction
 {% capture my_tiles %}
-https://64.media.tumblr.com/ce77798499fb56fb986ffa277276589b/9fc3a99cc74ac411-4b/s400x600/1a52f1d54de1cac19474e8bfc294006ce0eab72d.pnj|https://64.media.tumblr.com/ce77798499fb56fb986ffa277276589b/9fc3a99cc74ac411-4b/s400x600/1a52f1d54de1cac19474e8bfc294006ce0eab72d.pnj
+https://64.media.tumblr.com/9b756475ee023f3872012c047b70f277/9fc3a99cc74ac411-2b/s1280x1920/7bdd23b8d4063d187707f0ca5d7ba22d662e3dc6.pnj|https://64.media.tumblr.com/9b756475ee023f3872012c047b70f277/9fc3a99cc74ac411-2b/s1280x1920/7bdd23b8d4063d187707f0ca5d7ba22d662e3dc6.pnj
 {% endcapture %}
 {% include multitile.html data=my_tiles size="450" %}
 <details markdown="1">
