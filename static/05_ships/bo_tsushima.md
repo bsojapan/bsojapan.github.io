@@ -84,14 +84,16 @@ Super-dreadnought |1910s–World War II | Main guns were made even larger in cal
 ## Battleships
 **The Role of Battleships in the Russo-Japanese War (1904-1905):** 
 The main battleships in the Russo-Japanese War, including the Battle of Tsushima, were all pre-dreadnought battleships.
-Japan's Main Warships (Six-Six Fleet): This includes the Combined Fleet flagship "Mikasa," as well as "Shikishima," "Fuji," and "Asahi." These were among the world's most powerful pre-dreadnought battleships at the time.
-War Lessons Created the Dreadnought: From the combat data of the Russo-Japanese War, the conclusion was reached that "in long-range combat, small-caliber secondary guns are useless, and it is overwhelmingly advantageous to use large-caliber main guns and fire them all at once." Based on this lesson, Britain built the "Dreadnought," and as a result, pre-dreadnought battleships such as the Mikasa became obsolete (outdated) just a few years after their construction.
+
+**Japan's Main Warships (Six-Six Fleet):** This includes the Combined Fleet flagship "Mikasa," as well as "Shikishima," "Fuji," and "Asahi." These were among the world's most powerful pre-dreadnought battleships at the time.
+
+**War Lessons Created the Dreadnought:** From the combat data of the Russo-Japanese War, the conclusion was reached that "in long-range combat, small-caliber secondary guns are useless, and it is overwhelmingly advantageous to use large-caliber main guns and fire them all at once." Based on this lesson, Britain built the "Dreadnought," and as a result, pre-dreadnought battleships such as the Mikasa became obsolete (outdated) just a few years after their construction.
 
 **Main Battleships of the Russo-Japanese War are all British-made** 
 The first-class battleships that formed the core of the Combined Fleet were all built in British shipyards.
 - Fuji-class battleships: Fuji, Yashima
 - Shikishima-class battleships: Shikishima, Asahi, Hatsuse, Mikasa
-Wikipedia
+
 (※In addition, there were other older battleships built in Britain before the war, such as the Fuso, but the main battleship fleet during the Russo-Japanese War consisted mainly of the six ships listed above. Furthermore, to strengthen their forces, the Japanese purchased and deployed Italian-made armored cruisers such as the Kasuga and Nisshin.)
 
 ### a
