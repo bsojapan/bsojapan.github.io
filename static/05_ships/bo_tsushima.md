@@ -170,7 +170,7 @@ consisting of two vessels: the lead ship *Katori* and her sister ship *Kashima*
   
   <summary>contents</summary>
 
-The *Borodino* class consisted of battleships built in Russia, based on a state-of-the-art French design that had been purchased.
+The *Borodino* class built in Russia, consisted of design of a state-of-the-art French battleships that had been purchased.
 Due to design modifications, the ships became overweight, resulting in an extremely high center of gravity—making them "top-heavy"—and a critically low level of stability.
 
 All four ships of this class participated in the Battle of Tsushima.
