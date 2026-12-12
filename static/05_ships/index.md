@@ -26,7 +26,9 @@ image_back: "/assets/images/p_wall_ship.jpg"
 <details markdown="1">
   
   <summary>Table of Eaglemoss models</summary>
-  
+
+世界の軍艦
+
 国名|艦種|艦型|艦名|発行年|巻号|付箋
 --- | --- | --- | --- | --- | --- | ---
 日本|戦艦|大和型|大和|2013年|1号|Top1
