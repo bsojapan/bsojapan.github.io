@@ -61,7 +61,7 @@ The key factors can be summarized as follows:
   - From Individual Skill to a System: Previously, gunners in each turret aimed their weapons independently. However, long-range combat necessitated complex calculations accounting for factors such as the Earth’s rotation, wind direction, and the relative speed between one’s own ship and the enemy.
   - Technological Breakthrough: A system was developed in which ranges were measured from an observation post high atop the ship’s bridge, trajectories were calculated using a mechanical device (a precursor to the analog computer), and the aiming of all turrets was controlled centrally via electrical signals. This allowed the full potential of the ship’s heavy-caliber guns to be realized.
 In conclusion, when the British commissioned the *Dreadnought* in 1906—a vessel incorporating all these cutting-edge technologies—every existing battleship in the world (the so-called "pre-dreadnoughts") was rendered obsolete overnight. This triggered a new naval arms race among the great powers, ushering in the era of the "super-dreadnought."
-</details markdown="1">
+</details>
 
 <details markdown="1">
   
