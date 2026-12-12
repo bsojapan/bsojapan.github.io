@@ -68,6 +68,7 @@ In conclusion, when the British commissioned the *Dreadnought* in 1906—a vesse
   <summary>table</summary>
 
 Battleship Eras and Characteristics
+
 --- | --- | --- | ---
 Era | Approximate Period |Main Characteristics |Representative Battleships
 --- | --- | --- | ---
