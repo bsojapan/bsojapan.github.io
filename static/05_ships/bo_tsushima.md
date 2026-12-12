@@ -131,16 +131,7 @@ Origins of the Name
 
   </details>
 
-  #### Katori
-{% capture my_tiles %}
-
-{% endcapture %}
-{% include multitile.html data=my_tiles size="150" %}
-<details markdown="1">
-  
-  <summary>contents</summary>
-
-  </details>
+ 
 
  ### Asahi
 {% capture my_tiles %}
@@ -152,6 +143,22 @@ Origins of the Name
   <summary>contents</summary>
 
   </details>
+
+ ### Katori-class Battleships
+{% capture my_tiles %}
+
+{% endcapture %}
+{% include multitile.html data=my_tiles size="150" %}
+<details markdown="1">
+  
+  <summary>contents</summary>
+
+Ordered from Great Britain during the Russo-Japanese War, these were the last battleships built for the Imperial Japanese Navy overseas, as well as the last of the pre-dreadnought (or semi-dreadnought) type. They did not see service in the Russo-Japanese War.
+consisting of two vessels: the lead ship *Katori* and her sister ship *Kashima*
+
+- Capital ships of the main fleet: Intended to serve as core units of the main battle fleet to replace losses sustained during the Russo-Japanese War. However, as they were completed in 1906—the same year the British unveiled the revolutionary battleship *Dreadnought*—they were rendered technologically obsolete the moment they entered service. 
+- Symbols of imperial diplomacy (vessels for the Imperial Family): In addition to their duties with the main fleet, in 1921 (the 10th year of the Taisho era), the *Katori* served the prestigious role of an "imperial yacht" (*omeshi-kan*)—a vessel designated for the use of the Crown Prince (the future Emperor Showa) during his tour of Europe. Following this, the ships were decommissioned in 1923 in accordance with the Washington Naval Treaty.
+</details>
 
 ## Russia Baltic Fleet
 ### Borodino-class battleship
