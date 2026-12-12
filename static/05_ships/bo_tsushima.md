@@ -87,13 +87,18 @@ The main battleships in the Russo-Japanese War, including the Battle of Tsushima
 The first-class battleships that formed the core of the Combined Fleet were all built in British shipyards.
   - Fuji-class battleships: Fuji, Yashima
   - Shikishima-class battleships: Shikishima, Asahi, Hatsuse, Mikasa
+
 (※In addition, there were other older battleships built in Britain before the war, such as the Fuso, but the main battleship fleet during the Russo-Japanese War consisted mainly of the six ships listed above. Furthermore, to strengthen their forces, the Japanese purchased and deployed Italian-made armored cruisers such as the Kasuga and Nisshin.)
 
-**War Lessons Created the Dreadnought:** From the combat data of the Russo-Japanese War, the conclusion was reached that "in long-range combat, small-caliber secondary guns are useless, and it is overwhelmingly advantageous to use large-caliber main guns and fire them all at once." Based on this lesson, Britain built the "Dreadnought," and as a result, pre-dreadnought battleships such as the Mikasa became obsolete (outdated) just a few years after their construction.
+### The Combined Fleet of the Imperial Japanese Navy
+The Combined Fleet (*Rengō Kantai*) of the Imperial Japanese Navy was an organization established in 1894 (during the First Sino-Japanese War) to oversee multiple fleets. Within the Navy, it was also referred to by the abbreviation "GF" (standing for "Grand Fleet").
 
+Origins of the Name
 
+• Circumstances of its creation: In 1894, on the eve of the First Sino-Japanese War, the existing "Standing Fleet" (the primary fleet) and the "Coastal Defense Fleet" (tasked with coastal security) were reorganized. The latter was renamed the "Western Sea Fleet," and the "Combined Fleet" was formed as an overarching organization to command both.
+• Initially, it was an organization formed on an ad-hoc basis for specific conflicts or naval exercises. From the mid-1920s (around 1923) onward, it became a permanent, higher-level command structure overseeing multiple fleets.
 
-### a
+### Sikishima class battleship 
 {% capture my_tiles %}
 
 {% endcapture %}
@@ -103,3 +108,72 @@ The first-class battleships that formed the core of the Combined Fleet were all 
   <summary>contents</summary>
 
   </details>
+
+  #### Shikishima
+{% capture my_tiles %}
+
+{% endcapture %}
+{% include multitile.html data=my_tiles size="150" %}
+<details markdown="1">
+  
+  <summary>contents</summary>
+
+  </details>
+
+  #### Mikasa
+{% capture my_tiles %}
+
+{% endcapture %}
+{% include multitile.html data=my_tiles size="150" %}
+<details markdown="1">
+  
+  <summary>contents</summary>
+
+  </details>
+
+  #### Katori
+{% capture my_tiles %}
+
+{% endcapture %}
+{% include multitile.html data=my_tiles size="150" %}
+<details markdown="1">
+  
+  <summary>contents</summary>
+
+  </details>
+
+ ### Asahi
+{% capture my_tiles %}
+
+{% endcapture %}
+{% include multitile.html data=my_tiles size="150" %}
+<details markdown="1">
+  
+  <summary>contents</summary>
+
+  </details>
+
+## Russia Baltic Fleet
+### Borodino-class battleship
+{% capture my_tiles %}
+
+{% endcapture %}
+{% include multitile.html data=my_tiles size="150" %}
+<details markdown="1">
+  
+  <summary>contents</summary>
+
+During the Battle of Tsushima (May 27, 1905) of the Russo-Japanese War, the battleship Borodino, as one of the Baltic Fleet's most advanced battleships, fought valiantly at the forefront, but was hit by concentrated fire from the Japanese fleet, resulting in a massive explosion, capsizing, and sinking.
+
+</details>
+
+Japan
+戦艦三笠 8
+戦艦香取 18
+戦艦敷島29
+戦艦朝日69
+Russia 
+戦艦ボロジノ61
+
+
+ 
