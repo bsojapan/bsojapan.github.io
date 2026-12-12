@@ -25,13 +25,13 @@ image_back: "/assets/images/p_wall_ship.jpg"
 
 <details markdown="1">
   
-  <summary>Table of Eaglemos models</summary>
+  <summary>Table of Eaglemoss models</summary>
   
 国名|艦種|艦型|艦名|発行年|巻号|付箋
 --- | --- | --- | --- | --- | --- | ---
 日本|戦艦|大和型|大和|2013年|1号|Top1
 日本|航空母艦|赤城型|赤城|2013年|2号|
-日本|戦艦|長門型|長門|2013年|3号| Big7,
+日本|戦艦|長門型|長門|2013年|3号| Big7
 日本|戦艦|大和型|武蔵|2013年|4号|Top1
 日本|戦艦|金剛型|金剛|2013年|5号|
 日本|戦艦|伊勢型|伊勢|2013年|6号|
@@ -109,4 +109,5 @@ image_back: "/assets/images/p_wall_ship.jpg"
 日本|軽巡洋艦|大淀型|大淀|2015年|78号|
 ロシア|戦艦|ガングート級|ガングート|2016年|79号|
 日本|航空母艦|祥鳳型|祥鳳|2016年|80号|
-  </details>
+
+</details>
