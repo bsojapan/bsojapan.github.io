@@ -69,16 +69,11 @@ In conclusion, when the British commissioned the *Dreadnought* in 1906—a vesse
 
 Battleship Eras and Characteristics
 
---- | --- | --- | ---
 Era | Approximate Period |Main Characteristics |Representative Battleships
 --- | --- | --- | ---
 Pre-dreadnought |1890s–1905 |Equipped with a mix of various types of guns, including large-caliber main guns (around 4), medium-caliber secondary guns, and small-caliber guns. |Mikasa (Japan), Borodino (Russia), Majestic (UK)
---- | --- | --- | ---
-Dreadnought | 1906–1910 | Equipped with a "single-gun doctrine" unified to large-caliber main guns (around 10). High speed achieved with steam turbines. |Dreadnought (UK),
-Kawachi/Settsu (Japan)
---- | --- | --- | ---
+Dreadnought | 1906–1910 | Equipped with a "single-gun doctrine" unified to large-caliber main guns (around 10). High speed achieved with steam turbines. |Dreadnought (UK),Kawachi/Settsu (Japan)
 Super-dreadnought |1910s–World War II | Main guns were made even larger in caliber than the dreadnought (13.5 inches or more), and displacement and armor were also significantly strengthened. |Orion (UK), Kongo, Nagato, Yamato (Japan)
---- | --- | --- | ---
 
 </details>
 
