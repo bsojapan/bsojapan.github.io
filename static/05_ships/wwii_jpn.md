@@ -104,7 +104,7 @@ Technical Breakthrough: A departure from the conventional "fleet destroyer prima
 </details>
 
 ## Light Crusers
-
+The Lineage of 7 Ships from the History of Japanese Light Cruiser Development
 
 順番|世代・位置づけ|艦型|艦名|就役年月|沈没年月|雑誌発行号数
 --- | --- | --- | --- | --- | --- | --- 
@@ -125,14 +125,15 @@ Technical Breakthrough: A departure from the conventional "fleet destroyer prima
   
 <summary>contents</summary>
 
-The Lineage of 7 Ships from the History of Japanese Light Cruiser Development
-1. The Dawn of Modern Light Cruisers (3,500-ton Class)
-1. Tatsuta (Tenryu-class: Commissioned March 1919 — Sunk March 13, 1944, off Hachijojima Island)
-Technical Significance: This was Japan's first full-fledged modern light cruiser, incorporating lessons learned from World War I (such as the British Navy's C-class light cruisers). Designed as the flagship of a torpedo squadron leading destroyers, it achieved four 14cm single guns, two 53cm triple torpedo tubes (six torpedoes), and a speed of 33 knots. However, it quickly became clear that the 3,500-ton class had limitations in terms of seaworthiness and firepower in the open ocean.
+**The Dawn of Modern Light Cruisers (3,500-ton Class)**
+Tenryu-class light cruiser is Japan's first full-fledged modern light cruiser, incorporating lessons learned from World War I (such as the British Navy's C-class light cruisers). Designed as the flagship of a torpedo squadron leading destroyers, it achieved four 14cm single guns, two 53cm triple torpedo tubes (six torpedoes), and a speed of 33 knots. However, it quickly became clear that the 3,500-ton class had limitations in terms of seaworthiness and firepower in the open ocean.
+Next three Generations of the "5,500-Ton Light Cruisers" that Became the Mainstay of the Fleet.
+The 5,500-ton class (a total of 14 ships of the Kuma, Nagara, and Sendai classes) was mass-produced as an enlarged and improved version of the Tenryu class and became the standard type of light cruiser for the Imperial Japanese Navy until the Pacific War. 
+
+*Tatsuta* (Tenryu-class: Commissioned March 1919 — Sunk March 13, 1944, off Hachijojima Island)
 </details>
 
-2. Three Generations of the "5,500-Ton Light Cruisers" that Became the Mainstay of the Fleet
-The 5,500-ton class (a total of 14 ships of the Kuma, Nagara, and Sendai classes) was mass-produced as an enlarged and improved version of the Tenryu class and became the standard type of light cruiser for the Imperial Japanese Navy until the Pacific War. List No. 80 includes all three lead ships of each class.
+2. List No. 80 includes all three lead ships of each class.
 
 ### Kuma class
  {% capture my_tiles %}
@@ -143,8 +144,11 @@ The 5,500-ton class (a total of 14 ships of the Kuma, Nagara, and Sendai classes
   
 <summary>contents</summary>
 
-2. Kuma (Kuma-class: Commissioned August 1920 — Sunk January 11, 1944, off Penang)
-Technical Significance: The earliest model of the 5,500-ton class (ships 1-5). Equipped with seven 14cm single guns, four twin 53cm torpedo tubes (eight torpedoes), and a high speed of 36 knots, it established the basic form of a torpedo squadron flagship.
+Kuma class is earliest model of the5,500-ton class light cruiser.
+The earliest model of the 5,500-ton class (ships 1-5). Equipped with seven 14cm single guns, four twin 53cm torpedo tubes (eight torpedoes), and a high speed of 36 knots, it established the basic form of a torpedo squadron flagship.
+
+*Kuma* (Kuma-class: Commissioned August 1920 — Sunk January 11, 1944, off Penang)
+
 </details>
 
 ### Nagara class
@@ -156,8 +160,10 @@ Technical Significance: The earliest model of the 5,500-ton class (ships 1-5). E
   
 <summary>contents</summary>
 
-3. Nagara (Nagara-class: Commissioned April 1922 — Sunk August 7, 1944, Amakusa Sea)
-Technical Significance: The second group of the 5,500-ton class (ships 6-11). While the basic hull design was almost identical to the Kuma-class, the torpedo armament was enlarged to newly developed 61cm (24-inch) torpedoes (four twin 61cm torpedo launchers, 8 tubes in total), and later, equipment was enhanced to serve as a flagship for a torpedo squadron (such as the installation of an aircraft launching ramp).
+The second group of the 5,500-ton class (ships 6-11). While the basic hull design was almost identical to the Kuma-class, the torpedo armament was enlarged to newly developed 61cm (24-inch) torpedoes (four twin 61cm torpedo launchers, 8 tubes in total), and later, equipment was enhanced to serve as a flagship for a torpedo squadron (such as the installation of an aircraft launching ramp).
+
+*Nagara* (Nagara-class: Commissioned April 1922 — Sunk August 7, 1944, Amakusa Sea)
+
 </details>
 
 ### Sendai
@@ -169,9 +175,9 @@ Technical Significance: The second group of the 5,500-ton class (ships 6-11). Wh
   
 <summary>contents</summary>
 
-5. Sendai (Sendai-class: Commissioned April 1924 — Sunk November 2, 1943, Battle of Bougainville)
-Technical Significance: The final group of the 5,500-ton class (12th to 14th ships). Construction of the 4th ship and beyond was cancelled due to the Washington Naval Treaty (1922). The most distinctive external feature is the four funnels resulting from a change in the arrangement of the heavy oil-fired boilers (the Kuma-class and Nagara-class had three funnels).
+The final group of the 5,500-ton class (12th to 14th ships). Construction of the 4th ship and beyond was cancelled due to the Washington Naval Treaty (1922). The most distinctive external feature is the four funnels resulting from a change in the arrangement of the heavy oil-fired boilers (the Kuma-class and Nagara-class had three funnels).
 
+*Sendai* (Sendai-class: Commissioned April 1924 — Sunk November 2, 1943, Battle of Bougainville)
 </details>
 
 ### Yubari class
@@ -184,8 +190,10 @@ Technical Significance: The final group of the 5,500-ton class (12th to 14th shi
 <summary>contents</summary>
 
 3. An unconventional experimental ship of the disarmament treaty era (designed by Yuzuru Hiraga)
-4. Yubari (Yubari-class: commissioned July 1923 — sunk April 27, 1944, off Sonsoror Island)
-Technical significance: This experimental ship was designed by naval architect Yuzuru Hiraga to conserve the naval resource limits imposed by the Washington Naval Treaty. Despite its smaller hull of approximately 2,890 tons (nominal 3,100 tons), even smaller than the Tenryu-class, it packed firepower equivalent to a 5,500-ton class (six 14cm guns and two twin 61cm torpedo tubes) and a high speed of 35.5 knots. It was the first ship in Japan to employ innovative technologies such as sloped armor and a clustered funnel (guided funnel), which would later be used in the heavy cruisers "Furutaka-class" and the "Special Type Destroyer (Fubuki-class)."
+
+This experimental ship was designed by naval architect Yuzuru Hiraga to conserve the naval resource limits imposed by the Washington Naval Treaty. Despite its smaller hull of approximately 2,890 tons (nominal 3,100 tons), even smaller than the Tenryu-class, it packed firepower equivalent to a 5,500-ton class (six 14cm guns and two twin 61cm torpedo tubes) and a high speed of 35.5 knots. It was the first ship in Japan to employ innovative technologies such as sloped armor and a clustered funnel (guided funnel), which would later be used in the heavy cruisers "Furutaka-class" and the "Special Type Destroyer (Fubuki-class)."
+
+*Yubari* (Yubari-class: commissioned July 1923 — sunk April 27, 1944, off Sonsoror Island)
 </details>
 
 ### Agano class
@@ -197,12 +205,11 @@ Technical significance: This experimental ship was designed by naval architect Y
   
 <summary>contents</summary>
 
-4. New Light Cruiser After 20 Years (Non-Treaty Era)
+Agano class light cruiser is new Light Cruiser After 20 Years (Non-Treaty Era).
 After the completion of the 5,500-ton class, the Imperial Japanese Navy prioritized allocating the naval disarmament treaty's limits to larger heavy cruisers (Furutaka-class to Tone-class), and therefore did not build any new light cruisers for approximately 18 years. With the start of the non-treaty era, the following two ship classes were introduced to replace the aging 5,500-ton class.
-6. Agano (Agano-class: Commissioned October 1942 — Sunk February 17, 1944, northeast of Truk Island)
-Technical Significance: A new type of torpedo squadron flagship (standard displacement approximately 6,650 tons) succeeding the 5,500-ton class. Equipped with three twin 15.2cm gun turrets (six guns total) and Type 93 oxygen torpedoes (two quadruple 61cm torpedo tubes, eight torpedoes total, plus a reloading system), its elegant hull design revolutionized the command capabilities and torpedo attack power of destroyer squadrons.
+A new type of torpedo squadron flagship (standard displacement approximately 6,650 tons) succeeding the 5,500-ton class. Equipped with three twin 15.2cm gun turrets (six guns total) and Type 93 oxygen torpedoes (two quadruple 61cm torpedo tubes, eight torpedoes total, plus a reloading system), its elegant hull design revolutionized the command capabilities and torpedo attack power of destroyer squadrons.
 
-
+*Agano* (Agano-class: Commissioned October 1942 — Sunk February 17, 1944, northeast of Truk Island)
 </details>
 
 ### Oyodo class
@@ -214,14 +221,62 @@ Technical Significance: A new type of torpedo squadron flagship (standard displa
   
 <summary>contents</summary>
 
-7. Oyodo (Oyodo-class: Commissioned February 1943 — Sunk July 28, 1945 during the Kure Naval Base air raid)
 Technical Significance: A large light cruiser (standard displacement approximately 8,164 tons) planned as a submarine squadron flagship and later operated as the Combined Fleet flagship. It had a unique structure with no torpedo tubes whatsoever, and concentrated two triple 15.5cm gun turrets (six guns) forward, and a large hangar and a 45m large catapult (planned to carry six new "Shiden" seaplanes) aft.
-*In addition to these seven ships (Tenryu-class, Kuma-class, Nagara-class, Yubari-class, Sendai-class, Agano-class, and Oyodo-class), with the exception of the training cruiser "Katori-class," all types of light cruisers operated by the Imperial Japanese Navy in the Pacific War are covered in List No. 80.
+
+In addition to these seven ships (Tenryu-class, Kuma-class, Nagara-class, Yubari-class, Sendai-class, Agano-class, and Oyodo-class), with the exception of the training cruiser "Katori-class," all types of light cruisers operated by the Imperial Japanese Navy in the Pacific War are covered in List No. 80.
+
+*Oyodo* (Oyodo-class: Commissioned February 1943 — Sunk July 28, 1945 during the Kure Naval Base air raid)
 </details>
 
 
 
 ## Crusers
+
+### aaa
+ {% capture my_tiles %}
+
+{% endcapture %}
+{% include multitile.html data=my_tiles size="150" %}
+<details markdown="1">
+  
+<summary>contents</summary>
+
+</details>
+
+### aaa
+ {% capture my_tiles %}
+
+{% endcapture %}
+{% include multitile.html data=my_tiles size="150" %}
+<details markdown="1">
+  
+<summary>contents</summary>
+
+</details>
+
+### aaa
+ {% capture my_tiles %}
+
+{% endcapture %}
+{% include multitile.html data=my_tiles size="150" %}
+<details markdown="1">
+  
+<summary>contents</summary>
+
+</details>
+
+### aaa
+ {% capture my_tiles %}
+
+{% endcapture %}
+{% include multitile.html data=my_tiles size="150" %}
+<details markdown="1">
+  
+<summary>contents</summary>
+
+</details>
+
+
 
 ## Battleships
 ### aaa
