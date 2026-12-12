@@ -207,7 +207,7 @@ Based on the "Eight-Eight Fleet Plan," the Imperial Japanese Navy was building a
 
 Agano class light cruiser is new Light Cruiser After 20 Years (Non-Treaty Era).
 After the completion of the 5,500-ton class, the Imperial Japanese Navy prioritized allocating the naval disarmament treaty's limits to larger heavy cruisers (Furutaka-class to Tone-class), and therefore did not build any new light cruisers for approximately 18 years. With the start of the non-treaty era, the following two ship classes were introduced to replace the aging 5,500-ton class.
-One of new class of torpedo squadron flagship (standard displacement approximately 6,650 tons) succeeding the 5,500-ton class built fore ships in October 1942〜November 1944. Equipped with three twin 15.2cm gun turrets (six guns total) and Type 93 oxygen torpedoes (two quadruple 61cm torpedo tubes, eight torpedoes total, plus a reloading system), its elegant hull design revolutionized the command capabilities and torpedo attack power of destroyer squadrons.
+One of new class of torpedo squadron flagship (standard displacement approximately 6,650 tons) succeeding the 5,500-ton class built 4 ships in October 1942〜November 1944. Equipped with three twin 15.2cm gun turrets (six guns total) and Type 93 oxygen torpedoes (two quadruple 61cm torpedo tubes, eight torpedoes total, plus a reloading system), its elegant hull design revolutionized the command capabilities and torpedo attack power of destroyer squadrons.
 
 *Agano* (Agano-class: Commissioned October 1942 — Sunk February 17, 1944, northeast of Truk Island)
 </details>
