@@ -104,7 +104,8 @@ Technical Breakthrough: A departure from the conventional "fleet destroyer prima
 </details>
 
 ## Light Crusers
-The Lineage of 7 Ships from the History of Japanese Light Cruiser Development
+The Lineage of 7 Ships from the History of Japanese Light Cruiser Development. 
+In addition to these seven classes (Tenryu-class, Kuma-class, Nagara-class, Yubari-class, Sendai-class, Agano-class, and Oyodo-class), with the exception of the training cruiser "Katori-class," all types of light cruisers operated by the Imperial Japanese Navy in the Pacific War are covered in this List.
 
 順番|世代・位置づけ|艦型|艦名|就役年月|沈没年月|雑誌発行号数
 --- | --- | --- | --- | --- | --- | --- 
@@ -189,7 +190,7 @@ The final group of the 5,500-ton class (12th to 14th ships). Construction of the
   
 <summary>contents</summary>
 
-3. An unconventional experimental ship of the disarmament treaty era (designed by Yuzuru Hiraga)
+An unconventional experimental ship of the disarmament treaty era (designed by Yuzuru Hiraga)
 
 This experimental ship was designed by naval architect Yuzuru Hiraga to conserve the naval resource limits imposed by the Washington Naval Treaty. Despite its smaller hull of approximately 2,890 tons (nominal 3,100 tons), even smaller than the Tenryu-class, it packed firepower equivalent to a 5,500-ton class (six 14cm guns and two twin 61cm torpedo tubes) and a high speed of 35.5 knots. It was the first ship in Japan to employ innovative technologies such as sloped armor and a clustered funnel (guided funnel), which would later be used in the heavy cruisers "Furutaka-class" and the "Special Type Destroyer (Fubuki-class)."
 
@@ -221,9 +222,7 @@ A new type of torpedo squadron flagship (standard displacement approximately 6,6
   
 <summary>contents</summary>
 
-Technical Significance: A large light cruiser (standard displacement approximately 8,164 tons) planned as a submarine squadron flagship and later operated as the Combined Fleet flagship. It had a unique structure with no torpedo tubes whatsoever, and concentrated two triple 15.5cm gun turrets (six guns) forward, and a large hangar and a 45m large catapult (planned to carry six new "Shiden" seaplanes) aft.
-
-In addition to these seven ships (Tenryu-class, Kuma-class, Nagara-class, Yubari-class, Sendai-class, Agano-class, and Oyodo-class), with the exception of the training cruiser "Katori-class," all types of light cruisers operated by the Imperial Japanese Navy in the Pacific War are covered in List No. 80.
+A large light cruiser (standard displacement approximately 8,164 tons) planned as a submarine squadron flagship and later operated as the Combined Fleet flagship. It had a unique structure with no torpedo tubes whatsoever, and concentrated two triple 15.5cm gun turrets (six guns) forward, and a large hangar and a 45m large catapult (planned to carry six new "Shiden" seaplanes) aft.
 
 *Oyodo* (Oyodo-class: Commissioned February 1943 — Sunk July 28, 1945 during the Kure Naval Base air raid)
 </details>
