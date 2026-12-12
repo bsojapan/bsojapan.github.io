@@ -85,7 +85,7 @@ The main battleships in the Russo-Japanese War, including the Battle of Tsushima
 {% capture my_tiles %}
 https://64.media.tumblr.com/ce77798499fb56fb986ffa277276589b/9fc3a99cc74ac411-4b/s400x600/1a52f1d54de1cac19474e8bfc294006ce0eab72d.pnj|https://64.media.tumblr.com/ce77798499fb56fb986ffa277276589b/9fc3a99cc74ac411-4b/s400x600/1a52f1d54de1cac19474e8bfc294006ce0eab72d.pnj
 {% endcapture %}
-{% include multitile.html data=my_tiles size="150" %}
+{% include multitile.html data=my_tiles size="300" %}
 
 ### The Combined Fleet of the Imperial Japanese Navy
 <details markdown="1">
