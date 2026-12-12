@@ -179,7 +179,8 @@ All four ships of this class participated in the Battle of Tsushima.
  - *Oryol* (third ship): Heavily damaged and surrendered; later incorporated into the Imperial Japanese Navy and renamed the battleship *Iwami*.
  - *Knyaz Suvorov* (fourth ship): Lost in battle; the fleet commander / Vice Admiral Rozhestvensky managed to escape.
 
-As the lead ship, the *Borodino* advanced through intense bombardment, but shortly before sunset, it suffered multiple explosions, capsized, and sank. During the Battle of Tsushima (May 27, 1905) of the Russo-Japanese War, the battleship Borodino, as one of the Baltic Fleet's most advanced battleships, fought valiantly at the forefront, but was hit by concentrated fire from the Japanese fleet, resulting in a massive explosion, capsizing, and sinking.
+As the lead ship, the *Borodino* advanced through intense bombardment, but shortly before sunset,  
+During the Battle of Tsushima (May 27, 1905) of the Russo-Japanese War, the battleship Borodino, as one of the Baltic Fleet's most advanced battleships, fought valiantly at the forefront, but was hit by concentrated fire from the Japanese fleet, it suffered multiple explosions, capsized, and sank resulting in a massive explosion, capsizing, and sinking.
 
 The *Oryol*, which did not sink, was seized by the Japanese and underwent extensive refitting as the *Iwami*, though it was eventually withdrawn from frontline service. As it became obsolete, it was later used for aerial bombing tests—conducted in response to the "Mitchell experiments" in the United States (which would later become an adversary in the Pacific War). Through these tests, Japan gained significant insight into the effects of aerial bombardment and methods for defense against it.
 
