@@ -7,7 +7,7 @@ image_back: "/assets/images/p_wall_ship.jpg"
 
 # Military ships
 
-## [Russio Japanese War: Pre-dreadnaught age](b0_tsushima.html) 
+## [Russio Japanese War: Pre-dreadnaught age](bo_tsushima.html) 
 ## WWII
 
 ### [WWII Japan, IJN fleet](wwii_jpn.html)
