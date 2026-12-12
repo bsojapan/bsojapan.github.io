@@ -95,10 +95,10 @@ The Combined Fleet (*Rengō Kantai*) of the Imperial Japanese Navy was an organi
 
 Origins of the Name
 
-• Circumstances of its creation: In 1894, on the eve of the First Sino-Japanese War, the existing "Standing Fleet" (the primary fleet) and the "Coastal Defense Fleet" (tasked with coastal security) were reorganized. The latter was renamed the "Western Sea Fleet," and the "Combined Fleet" was formed as an overarching organization to command both.
-• Initially, it was an organization formed on an ad-hoc basis for specific conflicts or naval exercises. From the mid-1920s (around 1923) onward, it became a permanent, higher-level command structure overseeing multiple fleets.
+Circumstances of its creation: In 1894, on the eve of the First Sino-Japanese War, the existing "Standing Fleet" (the primary fleet) and the "Coastal Defense Fleet" (tasked with coastal security) were reorganized. The latter was renamed the "Western Sea Fleet," and the "Combined Fleet" was formed as an overarching organization to command both.
+Initially, it was an organization formed on an ad-hoc basis for specific conflicts or naval exercises. From the mid-1920s (around 1923) onward, it became a permanent, higher-level command structure overseeing multiple fleets.
 
-### Shikishima class battleship 
+#### Shikishima class battleship 
 {% capture my_tiles %}
 
 {% endcapture %}
@@ -109,7 +109,7 @@ Origins of the Name
 
   </details>
 
-#### Shikishima
+##### Shikishima
 {% capture my_tiles %}
 
 {% endcapture %}
@@ -120,7 +120,7 @@ Origins of the Name
 
   </details>
 
-#### Mikasa
+##### Mikasa
 {% capture my_tiles %}
 
 {% endcapture %}
@@ -144,7 +144,7 @@ Furthermore, the famous telegram sent at the outbreak of hostilities—"The weat
 
   </details>
 
-### Katori-class Battleships
+#### Katori-class Battleships
 {% capture my_tiles %}
 
 {% endcapture %}
@@ -179,10 +179,10 @@ All four ships of this class participated in the Battle of Tsushima.
  - *Oryol* (third ship): Heavily damaged and surrendered; later incorporated into the Imperial Japanese Navy and renamed the battleship *Iwami*.
  - *Knyaz Suvorov* (fourth ship): Lost in battle; the fleet commander / Vice Admiral Rozhestvensky managed to escape.
 
-As the lead ship, the *Borodino* advanced through intense bombardment, but shortly before sunset, it suffered multiple explosions, capsized, and sank.
+As the lead ship, the *Borodino* advanced through intense bombardment, but shortly before sunset, it suffered multiple explosions, capsized, and sank. During the Battle of Tsushima (May 27, 1905) of the Russo-Japanese War, the battleship Borodino, as one of the Baltic Fleet's most advanced battleships, fought valiantly at the forefront, but was hit by concentrated fire from the Japanese fleet, resulting in a massive explosion, capsizing, and sinking.
 
 The *Oryol*, which did not sink, was seized by the Japanese and underwent extensive refitting as the *Iwami*, though it was eventually withdrawn from frontline service. As it became obsolete, it was later used for aerial bombing tests—conducted in response to the "Mitchell experiments" in the United States (which would later become an adversary in the Pacific War). Through these tests, Japan gained significant insight into the effects of aerial bombardment and methods for defense against it.
-During the Battle of Tsushima (May 27, 1905) of the Russo-Japanese War, the battleship Borodino, as one of the Baltic Fleet's most advanced battleships, fought valiantly at the forefront, but was hit by concentrated fire from the Japanese fleet, resulting in a massive explosion, capsizing, and sinking.
+
 
 </details>
 
