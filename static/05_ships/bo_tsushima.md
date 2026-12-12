@@ -16,7 +16,7 @@ Military ships
   During the era of the pre-dreadnought battleship (roughly the 1890s to 1906), many of the most historically and tactically significant naval engagements took place in Southeast Asia and the surrounding waters.
 Presented here are five notable naval battles from this period, headlined by the Battle of Tsushima (1905). For further details, please refer to sources such as Wikipedia.
 
-These engagements symbolize the dawn of modern naval warfare, characterized by the evolution of armored warships, the advancement of steam propulsion, and the introduction of technologies like the torpedo and wireless communication. Notably, Japan—which had begun its modernization process during this time—was a participant in three of these conflicts.
+These engagements symbolize the dawn of modern naval warfare, characterized by the evolution of armored warships, the advancement of steam propulsion, and the introduction of technologies like the torpedo and wireless communication. Notably, Japan—which had begun its modernization process during this time— and America war a participant in these conflicts.
 
 List of Representative Naval Battles of the Pre-Dreadnought Era
 
