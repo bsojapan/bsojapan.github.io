@@ -230,6 +230,8 @@ Oyodo class is a large light cruiser (standard displacement approximately 8,164 
 
 ## Heavy Crusers
 
+Japanese heavy cruisers were equipped with 20cm main guns, arranged in a width of 3 to 5 turrets. They also possessed extremely powerful offensive capabilities, including up to 16 torpedo tubes in four quadruple torpedo launchers.
+Thanks to its naval-type turbines, high-pressure boilers, and sophisticated hull design, it could achieve speeds exceeding 35 knots, with the exception of the Furutaka/Aoba class. Other countries' heavy cruisers lacked torpedo armament, had fewer guns than Japanese ships, and had a speed of just over 30 knots. However, the lag in radar technology proved fatal.
 
 順番|世代・位置づけ|艦型|艦名|就役年月|沈没年月（艦歴期間）|雑誌発行号数
 --- | --- |--- | --- | --- | --- | --- 
@@ -251,8 +253,7 @@ Oyodo class is a large light cruiser (standard displacement approximately 8,164 
 16|主砲を前部集中・後部を水上機甲板とした航空巡洋艦|利根型|利根|1938年11月|1945年7月大破着底（6年8ヶ月）|24号
 17|利根型の同型艦|利根型|筑摩|1939年5月|1944年10月（5年5ヶ月）|57号
 
-
-### aaa
+### Furutaka class / Aoba class 
  {% capture my_tiles %}
 
 {% endcapture %}
@@ -261,6 +262,46 @@ Oyodo class is a large light cruiser (standard displacement approximately 8,164 
   
 <summary>contents</summary>
 
+Furutaka-class and Aoba-class (commissioned 1926-1927: 7,100-ton class)
+Designed by naval architect Yuzuru Hiraga, these were heavily armed ships with small hulls (an enlarged version of the light cruiser "Yubari"). The Furutaka-class initially had six 20cm single guns, while the improved Aoba-class was equipped with three 20cm twin guns from the start. Later, the Furutaka-class was also converted to three twin guns.
+- *Furutaka*
+- *Kako*
+- *Aoba*
+- *Kinugasa*
+</details>
+y
+### Myoko class
+ {% capture my_tiles %}
+
+{% endcapture %}
+{% include multitile.html data=my_tiles size="150" %}
+<details markdown="1">
+  
+<summary>contents</summary>
+
+Myōkō-class (commissioned 1928-1929: first of the 10,000-ton class)
+Designed to the maximum limit of the Washington Naval Treaty (standard 10,000 tons), it achieved overwhelming firepower with five twin 20cm gun mounts (10 guns). This became the standard layout for subsequent Japanese heavy cruisers.
+- *Myoko*
+- *Nachj*
+- *Ashikaga*
+- *Haguro*
+</details>
+
+### Takao class
+ {% capture my_tiles %}
+
+{% endcapture %}
+{% include multitile.html data=my_tiles size="150" %}
+<details markdown="1">
+  
+<summary>contents</summary>
+
+Takao-class (commissioned in 1932: second of the 10,000-ton class)
+An improved version of the Myoko-class, characterized by a large, castle-like bridge equipped with fleet flagship facilities. During wartime refits, Maya had its third turret removed and was fitted with additional 12.7cm anti-aircraft guns, becoming an anti-aircraft cruiser.
+- *Takao*
+- *Atago*
+- *Chokai*
+- *Maya*
 </details>
 
 ### aaa
@@ -272,7 +313,50 @@ Oyodo class is a large light cruiser (standard displacement approximately 8,164 
   
 <summary>contents</summary>
 
+Mogami-class (commissioned 1935-1937: converted from light cruiser to heavy cruiser)
+To circumvent the heavy cruiser quota imposed by the London Naval Treaty, they were initially completed as "light cruisers" equipped with five triple 15.5cm gun mounts (15 guns total). After the treaty expired, in 1939-1940, they were refitted with five twin 20cm gun mounts (10 guns total) and converted into heavy cruisers.
+- *Mogami*
+- *Misumi*
+- *Suzuya*
+- Kumano*
 </details>
+
+### Tone class
+ {% capture my_tiles %}
+
+{% endcapture %}
+{% include multitile.html data=my_tiles size="150" %}
+<details markdown="1">
+  
+<summary>contents</summary>
+
+Tone-class (commissioned 1938-1939: heavy cruiser specializing in reconnaissance)
+Although laid down as an improved version of the Mogami-class, it was a unique ship design that prioritized reconnaissance capabilities, which would make it the "eyes" of the fleet. All of its main guns (four twin 20cm gun mounts, 8 guns total) were concentrated on the forward deck, and the entire aft deck was used as a vast operational deck for seaplanes (up to 6 aircraft).
+- *Tone*
+- *Chikuma*
+</details>
+
+## battleship
+
+順番|世代・位置づけ|艦型|艦名|就役年月|沈没・除籍年月（艦歴期間）|雑誌発行号数
+--- | --- | --- | --- | --- | --- | --- 
+1|前ド級戦艦（日本海海戦の主力・12インチ砲4門）|敷島型|敷島|1900年1月|1948年1月解体（48年0ヶ月 ※練習特務艦化）|30号
+2|前ド級戦艦（敷島型の2番艦）|敷島型|朝日|1900年7月|1942年5月戦没（41年10ヶ月 ※工作艦化）|69号
+3|前ド級戦艦（連合艦隊旗艦・日本海海戦の象徴）|敷島型|三笠|1902年3月|1923年9月除籍・記念艦保存（21年6ヶ月）|8号
+4|準弩級戦艦（日露戦争の戦訓艦・12インチ＋10インチ混載）|香取型|香取|1906年5月|1924年4月解体（17年11ヶ月 ※ワシントン条約廃艦）|18号
+5|準弩級戦艦（国産初の大型戦艦・過渡期の巨艦）|薩摩型|薩摩|1910年3月|1924年9月実艦標的処分（14年6ヶ月 ※ワシントン条約廃艦）|45号
+6|超弩級巡洋戦艦→高速戦艦（英国設計・14インチ砲8門）|金剛型|金剛|1913年8月|1944年11月戦没（31年3ヶ月）|5号
+7|超弩級巡洋戦艦→高速戦艦（国産初の金剛型・のち大和型実験艦）|金剛型|比叡|1914年8月|1942年11月戦没（28年3ヶ月）|37号
+8|超弩級巡洋戦艦→高速戦艦（民間造船所製の金剛型）|金剛型|榛名|1915年4月|1945年7月大破着底（30年3ヶ月）|9号
+9|超弩級巡洋戦艦→高速戦艦（金剛型の4番艦）|金剛型|霧島|1915年4月|1942年11月戦没（27年7ヶ月）|7号
+10|超弩級戦艦（国産初の超弩級戦艦・14インチ砲12門）|扶桑型|扶桑|1915年11月|1944年10月戦没（28年11ヶ月）|21号
+11|超弩級戦艦（扶桑型の2番艦）|扶桑型|山城|1917年3月|1944年10月戦没（27年7ヶ月）|54号
+12|超弩級戦艦（扶桑型の改良型・砲塔配置の適正化）|伊勢型|伊勢|1917年12月|1945年7月大破着底（27年7ヶ月 ※航空戦艦化）|6号
+13|超弩級戦艦（伊勢型の2番艦）|伊勢型|日向|1918年4月|1945年7月大破着底（27年3ヶ月 ※航空戦艦化）|12号
+14|超弩級戦艦（世界初の16インチ砲戦艦・ビッグセブン）|長門型|長門|1920年11月|1946年7月原爆実験沈没（25年8ヶ月）|3号
+15|超弩級戦艦（長門型の2番艦）|長門型|陸奥|1921年10月|1943年6月爆沈（21年8ヶ月）|13号
+16|超大和型戦艦（史上最大の46cm砲・基準6.4万トン）|大和型|大和|1941年12月|1945年4月戦没（3年4ヶ月）|1号
+17|超大和型戦艦（大和型の2番艦）|大和型|武蔵|1942年8月|1944年10月戦没（2年2ヶ月）|4号
 
 ### aaa
  {% capture my_tiles %}
