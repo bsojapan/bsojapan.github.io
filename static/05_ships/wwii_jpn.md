@@ -269,7 +269,7 @@ Designed by naval architect Yuzuru Hiraga, these were heavily armed ships with s
 - *Aoba*
 - *Kinugasa*
 </details>
-y
+
 ### Myoko class
  {% capture my_tiles %}
 
@@ -304,7 +304,7 @@ An improved version of the Myoko-class, characterized by a large, castle-like br
 - *Maya*
 </details>
 
-### aaa
+### Mogami class
  {% capture my_tiles %}
 
 {% endcapture %}
