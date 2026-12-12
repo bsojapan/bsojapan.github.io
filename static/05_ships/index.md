@@ -5,8 +5,9 @@ permalink: /static/05_ship/
 image_back: "/assets/images/p_wall_ship.jpg"
 ---
 
-Military ships
+# Military ships
 
+## Russio Japanese War: Pre-dreadnaught age 
 ## WWII
 
 ### [WWII Japan, IJN fleet](wwii_jpn.html)
