@@ -63,7 +63,7 @@ The key factors can be summarized as follows:
 In conclusion, when the British commissioned the *Dreadnought* in 1906—a vessel incorporating all these cutting-edge technologies—every existing battleship in the world (the so-called "pre-dreadnoughts") was rendered obsolete overnight. This triggered a new naval arms race among the great powers, ushering in the era of the "super-dreadnought."
 </details markdown="1">
 
-<details><summary>contents</summary>
+<details><summary>table</summary>
 
 Battleship Eras and Characteristics
 --- | --- | --- | ---
@@ -80,7 +80,7 @@ Super-dreadnought |1910s–World War II | Main guns were made even larger in cal
 </details>
 
 ## Battleships
-The Role of Battleships in the Russo-Japanese War (1904-1905)
+**The Role of Battleships in the Russo-Japanese War (1904-1905):** 
 The main battleships in the Russo-Japanese War, including the Battle of Tsushima, were all pre-dreadnought battleships.
 Japan's Main Warships (Six-Six Fleet): This includes the Combined Fleet flagship "Mikasa," as well as "Shikishima," "Fuji," and "Asahi." These were among the world's most powerful pre-dreadnought battleships at the time.
 War Lessons Created the Dreadnought: From the combat data of the Russo-Japanese War, the conclusion was reached that "in long-range combat, small-caliber secondary guns are useless, and it is overwhelmingly advantageous to use large-caliber main guns and fire them all at once." Based on this lesson, Britain built the "Dreadnought," and as a result, pre-dreadnought battleships such as the Mikasa became obsolete (outdated) just a few years after their construction.
