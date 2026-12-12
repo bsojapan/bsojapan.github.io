@@ -165,8 +165,8 @@ Ordered to Great Britain during the Russo-Japanese War, these were the last batt
 - Symbols of imperial diplomacy (vessels for the Imperial Family): In addition to their duties with the main fleet, in 1921 (the 10th year of the Taisho era), the *Katori* served the prestigious role of an "imperial yacht" (*omeshi-kan*)—a vessel designated for the use of the Crown Prince (the future Emperor Showa) during his tour of Europe. Following this, the ships were decommissioned in 1923 in accordance with the Washington Naval Treaty.
 </details>
 
-## Russia Baltic Fleet
-### Borodino-class battleship
+### Russia Baltic Fleet
+#### Borodino-class battleship
 {% capture my_tiles %}
 
 {% endcapture %}
