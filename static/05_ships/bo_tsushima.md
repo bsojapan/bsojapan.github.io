@@ -109,7 +109,7 @@ Origins of the Name
 
   </details>
 
-  #### Shikishima
+#### Shikishima
 {% capture my_tiles %}
 
 {% endcapture %}
@@ -120,7 +120,7 @@ Origins of the Name
 
   </details>
 
-  #### Mikasa
+#### Mikasa
 {% capture my_tiles %}
 
 {% endcapture %}
@@ -133,7 +133,7 @@ Origins of the Name
 
  
 
- ### Asahi
+#### Asahi
 {% capture my_tiles %}
 
 {% endcapture %}
@@ -144,7 +144,7 @@ Origins of the Name
 
   </details>
 
- ### Katori-class Battleships
+### Katori-class Battleships
 {% capture my_tiles %}
 
 {% endcapture %}
