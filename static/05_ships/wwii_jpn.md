@@ -207,7 +207,7 @@ Based on the "Eight-Eight Fleet Plan," the Imperial Japanese Navy was building a
 
 Agano class light cruiser is new Light Cruiser After 20 Years (Non-Treaty Era).
 After the completion of the 5,500-ton class, the Imperial Japanese Navy prioritized allocating the naval disarmament treaty's limits to larger heavy cruisers (Furutaka-class to Tone-class), and therefore did not build any new light cruisers for approximately 18 years. With the start of the non-treaty era, the following two ship classes were introduced to replace the aging 5,500-ton class.
-A new type of torpedo squadron flagship (standard displacement approximately 6,650 tons) succeeding the 5,500-ton class. Equipped with three twin 15.2cm gun turrets (six guns total) and Type 93 oxygen torpedoes (two quadruple 61cm torpedo tubes, eight torpedoes total, plus a reloading system), its elegant hull design revolutionized the command capabilities and torpedo attack power of destroyer squadrons.
+One of new class of torpedo squadron flagship (standard displacement approximately 6,650 tons) succeeding the 5,500-ton class built fore ships in October 1942〜November 1944. Equipped with three twin 15.2cm gun turrets (six guns total) and Type 93 oxygen torpedoes (two quadruple 61cm torpedo tubes, eight torpedoes total, plus a reloading system), its elegant hull design revolutionized the command capabilities and torpedo attack power of destroyer squadrons.
 
 *Agano* (Agano-class: Commissioned October 1942 — Sunk February 17, 1944, northeast of Truk Island)
 </details>
@@ -221,7 +221,7 @@ A new type of torpedo squadron flagship (standard displacement approximately 6,6
   
 <summary>contents</summary>
 
-A large light cruiser (standard displacement approximately 8,164 tons) planned as a submarine squadron flagship and later operated as the Combined Fleet flagship. It had a unique structure with no torpedo tubes whatsoever, and concentrated two triple 15.5cm gun turrets (six guns) forward, and a large hangar and a 45m large catapult (planned to carry six new "Shiden" seaplanes) aft.
+Oyodo class is a large light cruiser (standard displacement approximately 8,164 tons) planned as a submarine squadron flagship and later operated as the Combined Fleet flagship. It is built only one in February 1943. It had a unique structure with no torpedo tubes whatsoever, and concentrated two triple 15.5cm gun turrets (six guns) forward, and a large hangar and a 45m large catapult (planned to carry six new "Shiden" seaplanes) aft.
 
 *Oyodo* (Oyodo-class: Commissioned February 1943 — Sunk July 28, 1945 during the Kure Naval Base air raid)
 </details>
