@@ -103,6 +103,29 @@ Akizuki (Akizuki-class: Commissioned June 1942 — Sunk October 25, 1944, Battle
 Technical Breakthrough: A departure from the conventional "fleet destroyer primarily focused on torpedo warfare (torpedo attacks)," it was developed as an anti-aircraft destroyer to protect task forces from enemy aircraft. To accommodate the newly developed long-range 10cm high-angle guns (four twin Type 98 10cm high-angle guns, 8 guns total) and Type 94 anti-aircraft fire control system, its standard displacement was increased to approximately 2,700 tons, comparable to that of a light cruiser.
 </details>
 
+## Light Crusers
+
+
+順番|世代・位置づけ|艦型|艦名|就役年月|沈没年月|雑誌発行号数
+--- | --- | --- | --- | --- | --- | --- 
+1|日本初の近代軽巡洋艦（3,500トン型）|天龍型|龍田|1919年3月|1944年3月|48号
+2|5,500トン型（水雷戦隊旗艦の基本形・第1弾）|球磨型|球磨|1920年8月|1944年1月|68号
+3|5,500トン型（61cm魚雷の初採用・第2弾）|長良型|長良|1922年4月|1944年8月|33号
+4|小型船体への重武装実験艦（夕張型）|夕張型|夕張|1923年7月|1944年4月|55号
+5|5,500トン型（機関配置改良の最終型・第3弾）|川内型|川内|1924年4月|1943年11月|59号
+6|新型水雷戦隊旗艦（5,500トン型の後継）|阿賀野型|阿賀野|1942年10月|1944年2月|26号
+7|大型軽巡（連合艦隊旗艦・水上偵察機母艦的性格）|大淀型|大淀|1943年2月|1945年7月|78号
+
+### aaa
+ {% capture my_tiles %}
+
+{% endcapture %}
+{% include multitile.html data=my_tiles size="150" %}
+<details markdown="1">
+  
+<summary>contents</summary>
+
+</details>
 
 ### aaa
  {% capture my_tiles %}
