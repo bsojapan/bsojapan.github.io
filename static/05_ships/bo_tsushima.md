@@ -58,13 +58,31 @@ The key factors can be summarized as follows:
   - Achieving Higher Speeds: Conventional reciprocating steam engines (utilizing piston motion) generated intense vibration at high speeds, which hindered precise gunnery and made the machinery prone to failure during prolonged periods of full-speed operation.
   - Innovation: The *Dreadnought* was the first battleship to employ steam turbine engines. This drastically reduced vibration—thereby improving aiming accuracy—and enabled the ship to maintain a high speed of 21 knots (approx. 39 km/h), an exceptional pace for a battleship of that era, which provided a significant tactical advantage.
 4. Evolution of Fire-Control Systems (Centralized Control)
-
   - From Individual Skill to a System: Previously, gunners in each turret aimed their weapons independently. However, long-range combat necessitated complex calculations accounting for factors such as the Earth’s rotation, wind direction, and the relative speed between one’s own ship and the enemy.
   - Technological Breakthrough: A system was developed in which ranges were measured from an observation post high atop the ship’s bridge, trajectories were calculated using a mechanical device (a precursor to the analog computer), and the aiming of all turrets was controlled centrally via electrical signals. This allowed the full potential of the ship’s heavy-caliber guns to be realized.
 In conclusion, when the British commissioned the *Dreadnought* in 1906—a vessel incorporating all these cutting-edge technologies—every existing battleship in the world (the so-called "pre-dreadnoughts") was rendered obsolete overnight. This triggered a new naval arms race among the great powers, ushering in the era of the "super-dreadnought."
+</details markdown="1">
+
+<details><summary>contents</summary>
+
+Battleship Eras and Characteristics
+
+Era | Approximate Period |Main Characteristics |Representative Battleships
+--- | --- | --- | ---
+Pre-dreadnought |1890s–1905 |Equipped with a mix of various types of guns, including large-caliber main guns (around 4), medium-caliber secondary guns, and small-caliber guns. |Mikasa (Japan), Borodino (Russia), Majestic (UK)
+--- | --- | --- | ---
+Dreadnought | 1906–1910 | Equipped with a "single-gun doctrine" unified to large-caliber main guns (around 10). High speed achieved with steam turbines. |Dreadnought (UK),
+Kawachi/Settsu (Japan)
+--- | --- | --- | ---
+Super-dreadnought |1910s–| World War II Main guns were made even larger in caliber than the dreadnought (13.5 inches or more), and displacement and armor were also significantly strengthened. |Orion (UK), Kongo, Nagato, Yamato (Japan)
+
 </details>
 
-## destroyers
+## Battleships
+The Role of Battleships in the Russo-Japanese War (1904-1905)
+The main battleships in the Russo-Japanese War, including the Battle of Tsushima, were all pre-dreadnought battleships.
+Japan's Main Warships (Six-Six Fleet): This includes the Combined Fleet flagship "Mikasa," as well as "Shikishima," "Fuji," and "Asahi." These were among the world's most powerful pre-dreadnought battleships at the time.
+War Lessons Created the Dreadnought: From the combat data of the Russo-Japanese War, the conclusion was reached that "in long-range combat, small-caliber secondary guns are useless, and it is overwhelmingly advantageous to use large-caliber main guns and fire them all at once." Based on this lesson, Britain built the "Dreadnought," and as a result, pre-dreadnought battleships such as the Mikasa became obsolete (outdated) just a few years after their construction.
 
 ### a
 {% capture my_tiles %}
