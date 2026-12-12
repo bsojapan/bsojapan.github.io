@@ -145,7 +145,7 @@ The 5,500-ton class (a total of 14 ships of the Kuma, Nagara, and Sendai classes
   
 <summary>contents</summary>
 
-Kuma class is earliest model of the5,500-ton class light cruiser.
+Kuma class is earliest model of the5,500-ton class light cruiser build in August 1920〜October 1921.
 The earliest model of the 5,500-ton class (ships 1-5). Equipped with seven 14cm single guns, four twin 53cm torpedo tubes (eight torpedoes), and a high speed of 36 knots, it established the basic form of a torpedo squadron flagship.
 
 *Kuma* (Kuma-class: Commissioned August 1920 — Sunk January 11, 1944, off Penang)
@@ -161,7 +161,8 @@ The earliest model of the 5,500-ton class (ships 1-5). Equipped with seven 14cm 
   
 <summary>contents</summary>
 
-The second group of the 5,500-ton class (ships 6-11). While the basic hull design was almost identical to the Kuma-class, the torpedo armament was enlarged to newly developed 61cm (24-inch) torpedoes (four twin 61cm torpedo launchers, 8 tubes in total), and later, equipment was enhanced to serve as a flagship for a torpedo squadron (such as the installation of an aircraft launching ramp).
+The second group of the 5,500-ton class (ships 6-11) build in April 1922〜April 1925.
+While the basic hull design was almost identical to the Kuma-class, the torpedo armament was enlarged to newly developed 61cm (24-inch) torpedoes (four twin 61cm torpedo launchers, 8 tubes in total), and later, equipment was enhanced to serve as a flagship for a torpedo squadron (such as the installation of an aircraft launching ramp).
 
 *Nagara* (Nagara-class: Commissioned April 1922 — Sunk August 7, 1944, Amakusa Sea)
 
@@ -176,7 +177,7 @@ The second group of the 5,500-ton class (ships 6-11). While the basic hull desig
   
 <summary>contents</summary>
 
-The final group of the 5,500-ton class (12th to 14th ships). Construction of the 4th ship and beyond was cancelled due to the Washington Naval Treaty (1922). The most distinctive external feature is the four funnels resulting from a change in the arrangement of the heavy oil-fired boilers (the Kuma-class and Nagara-class had three funnels).
+The final group of the 5,500-ton class (12th to 14th ships) build in April 1924〜November 1925. Construction of the 4th ship and beyond was cancelled due to the Washington Naval Treaty (1922). The most distinctive external feature is the four funnels resulting from a change in the arrangement of the heavy oil-fired boilers (the Kuma-class and Nagara-class had three funnels).
 
 *Sendai* (Sendai-class: Commissioned April 1924 — Sunk November 2, 1943, Battle of Bougainville)
 </details>
@@ -190,9 +191,7 @@ The final group of the 5,500-ton class (12th to 14th ships). Construction of the
   
 <summary>contents</summary>
 
-An unconventional experimental ship of the disarmament treaty era (designed by Yuzuru Hiraga)
-
-This experimental ship was designed by naval architect Yuzuru Hiraga to conserve the naval resource limits imposed by the Washington Naval Treaty. Despite its smaller hull of approximately 2,890 tons (nominal 3,100 tons), even smaller than the Tenryu-class, it packed firepower equivalent to a 5,500-ton class (six 14cm guns and two twin 61cm torpedo tubes) and a high speed of 35.5 knots. It was the first ship in Japan to employ innovative technologies such as sloped armor and a clustered funnel (guided funnel), which would later be used in the heavy cruisers "Furutaka-class" and the "Special Type Destroyer (Fubuki-class)."
+Based on the "Eight-Eight Fleet Plan," the Imperial Japanese Navy was building a large number of 5,500-ton class light cruisers to serve as flagships for torpedo squadrons. This class was an unconventional experimental ship  designed by naval architect Yuzuru Hiraga to conserve the naval resource limits imposed by the Washington Naval Treaty. Despite its smaller hull of approximately 2,890 tons (nominal 3,100 tons), even smaller than the Tenryu-class, it packed firepower equivalent to a 5,500-ton class (six 14cm guns and two twin 61cm torpedo tubes) and a high speed of 35.5 knots. It was the first ship in Japan to employ innovative technologies such as sloped armor and a clustered funnel (guided funnel), which would later be used in the heavy cruisers "Furutaka-class" and the "Special Type Destroyer (Fubuki-class)."
 
 *Yubari* (Yubari-class: commissioned July 1923 — sunk April 27, 1944, off Sonsoror Island)
 </details>
