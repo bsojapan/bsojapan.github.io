@@ -44,7 +44,7 @@ List of Representative Naval Battles of the Pre-Dreadnought Era
 
 
 Naval warfare during this era saw a dramatic evolution, transitioning from the pre-dreadnought battleship to the *Dreadnought* (the dreadnought-type battleship). The primary technical impetus for this transition lay in the shift toward longer-range naval gunnery and the dramatic improvement in accuracy achieved through the adoption of a uniform armament of large-caliber guns.
-Combat data from the Russo-Japanese War—most notably the Battle of the Yellow Sea and the Battle of Tsushima—demonstrated that the prevailing design philosophy for battleships had become obsolete. The key factors can be summarized as follows:
+Combat data from the Russo-Japanese War—most notably the Battle of the Yellow Sea and the Battle of Tsushima—demonstrated that the prevailing design philosophy for battleships had become obsolete. And During the First Sino-Japanese War, in the Battle of Weihaiwei, the Japanese military utilized short-range, self-propelled torpedoes (Whitehead torpedoes) to sink—by causing them to take on water and settle on the seabed—the Qing dynasty’s Beiyang Fleet flagship, the massive battleship *Dingyuan*, the cruiser *Laiyuan*, and the training ship *Weiyuan*, thereby demonstrating the effectiveness of such weapons to the world. Subsequently, a gyro-stabilized torpedo—originally invented by the Austrian officer Obry in 1895 and later commercialized by Whitehead—was deployed during the Russo-Japanese War, where it proved highly successful. The key factors can be summarized as follows:
 
 1. The evolution of the torpedo and the extension of engagement ranges
 
