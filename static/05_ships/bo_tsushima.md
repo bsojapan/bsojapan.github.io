@@ -132,7 +132,7 @@ Origins of the Name
   </details>
 
  
-
+Furthermore, the famous telegram sent at the outbreak of hostilities—"The weather today is fine, but the waves are high"—referred to strong winds and rough seas following the passage of a low-pressure system. It signaled conditions that offered visibility suitable for long-range gunnery, while simultaneously making it difficult for the Russian ships—which were ill-suited to such sea conditions—to aim their guns, thereby allowing the Japanese forces to fully leverage their own training.
 #### Asahi
 {% capture my_tiles %}
 
