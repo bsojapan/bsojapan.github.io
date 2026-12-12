@@ -49,19 +49,14 @@ Combat data from the Russo-Japanese War—most notably the Battle of the Yellow 
 The key factors can be summarized as follows:
 
 1. The evolution of the torpedo and the extension of engagement ranges
-
   - Background: By the 1900s, the integration of gyroscopes and improvements in propulsion systems had extended the range of torpedoes to several thousand meters or more, while also significantly enhancing their accuracy.
   - Impact: Because approaching an enemy too closely risked falling victim to torpedoes, battleships were compelled to conduct gunnery engagements from extreme ranges—often exceeding 10,000 meters. At such distances, the small- and medium-caliber guns (secondary armament) that pre-dreadnought battleships carried in large numbers were out of range, effectively becoming nothing more than useless dead weight.
-
 2. The limitations of "spotting" (observing shell splashes) and the move toward a uniform main battery
-
   - The weakness of pre-dreadnoughts: It was standard practice at the time to equip ships with a mix of different-sized guns—for example, four 30cm main guns alongside twelve 15cm secondary guns. However, it became clear that when firing a full broadside at long range, it was impossible to distinguish between the water splashes created by shells of different calibers. This made it impossible to determine which guns were off-target, rendering effective "spotting" (adjusting aim based on observed impact points) unachievable.
   - The solution (the "all-big-gun" concept): By eliminating secondary armaments and equipping ships exclusively with large-caliber guns of a single size—such as ten 30cm guns—it became possible to accurately track the impact points of a full salvo. This design shift allowed for precise adjustments, leading to a dramatic increase in hit rates.
 3. Implementation of Steam Turbine Engines
-
   - Achieving Higher Speeds: Conventional reciprocating steam engines (utilizing piston motion) generated intense vibration at high speeds, which hindered precise gunnery and made the machinery prone to failure during prolonged periods of full-speed operation.
   - Innovation: The *Dreadnought* was the first battleship to employ steam turbine engines. This drastically reduced vibration—thereby improving aiming accuracy—and enabled the ship to maintain a high speed of 21 knots (approx. 39 km/h), an exceptional pace for a battleship of that era, which provided a significant tactical advantage.
-
 4. Evolution of Fire-Control Systems (Centralized Control)
 
   - From Individual Skill to a System: Previously, gunners in each turret aimed their weapons independently. However, long-range combat necessitated complex calculations accounting for factors such as the Earth’s rotation, wind direction, and the relative speed between one’s own ship and the enemy.
