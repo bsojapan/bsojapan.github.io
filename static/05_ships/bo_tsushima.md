@@ -16,7 +16,7 @@ Military ships
   During the era of the pre-dreadnought battleship (roughly the 1890s to 1906), many of the most historically and tactically significant naval engagements took place in Southeast Asia and the surrounding waters.
 Presented here are five notable naval battles from this period, headlined by the Battle of Tsushima (1905). For further details, please refer to sources such as Wikipedia.
 
-These engagements symbolize the dawn of modern naval warfare, characterized by the evolution of armored warships, the advancement of steam propulsion, and the introduction of technologies like the torpedo and wireless communication. Notably, Japan—which had begun its modernization process during this time— and America war a participant in these conflicts.
+These engagements symbolize the dawn of modern naval warfare, characterized by the evolution of armored warships, the advancement of steam propulsion, and the introduction of technologies like the torpedo and wireless communication. Notably, Japan—which had begun its modernization process during this time— and America were a participant in these conflicts.
 
 List of Representative Naval Battles of the Pre-Dreadnought Era
 
@@ -34,7 +34,7 @@ List of Representative Naval Battles of the Pre-Dreadnought Era
   - Notable Aspects: As an early naval engagement featuring modern pre-dreadnought battleships and armored cruisers, this battle served as the decisive moment for the United States’ emergence as an up-and-coming naval power.
 5. [Battle of Manila Bay](https://en.wikipedia.org/wiki/Battle_of_Manila_Bay) (May 1898 – Spanish-American War)
   - Overview: The American Asiatic Squadron, commanded by George Dewey, launched a surprise attack on the Spanish fleet anchored in Manila Bay, Philippines, securing a one-sided victory. 
-  - Notable Aspects: This battle demonstrated to the world The effectiveness of surprise attacks, and how the firepower and mobility of modern steel warships could utterly overwhelm an obsolete fleet; it also solidified the United States' expansion into the Pacific.
+  - Notable Aspects: This battle demonstrated to the world the effectiveness of surprise attacks, and how the firepower and mobility of modern steel warships could utterly overwhelm an obsolete fleet; it also solidified the United States' expansion into the Pacific.
 </details>
 
 ## The Battleship Revolution Triggered by the British Industrial Revolution
@@ -72,7 +72,7 @@ Battleship Eras and Characteristics
 Era | Approximate Period |Main Characteristics |Representative Battleships
 --- | --- | --- | ---
 Pre-dreadnought |1890s–1905 |Equipped with a mix of various types of guns, including large-caliber main guns (around 4), medium-caliber secondary guns, and small-caliber guns. |Mikasa (Japan), Borodino (Russia), Majestic (UK)
-Dreadnought | 1906–1910 | Equipped with a "single-gun doctrine" unified to large-caliber main guns (around 10). High speed achieved with steam turbines. |Dreadnought (UK),Kawachi/Settsu (Japan)
+Dreadnought | 1906–1910 | Equipped with a "single-gun doctrine" unified to large-caliber main guns (around 10). High speed achieved with steam turbines. |Dreadnought (UK), Kawachi/Settsu (Japan)
 Super-dreadnought |1910s–World War II | Main guns were made even larger in caliber than the dreadnought (13.5 inches or more), and displacement and armor were also significantly strengthened. |Orion (UK), Kongo, Nagato, Yamato (Japan)
 
 </details>
@@ -98,7 +98,7 @@ Origins of the Name
 • Circumstances of its creation: In 1894, on the eve of the First Sino-Japanese War, the existing "Standing Fleet" (the primary fleet) and the "Coastal Defense Fleet" (tasked with coastal security) were reorganized. The latter was renamed the "Western Sea Fleet," and the "Combined Fleet" was formed as an overarching organization to command both.
 • Initially, it was an organization formed on an ad-hoc basis for specific conflicts or naval exercises. From the mid-1920s (around 1923) onward, it became a permanent, higher-level command structure overseeing multiple fleets.
 
-### Sikishima class battleship 
+### Shikishima class battleship 
 {% capture my_tiles %}
 
 {% endcapture %}
@@ -177,11 +177,11 @@ All four ships of this class participated in the Battle of Tsushima.
  - *Borodino* (first ship): Sank (following a massive explosion and capsizing); lost in battle (one survivor).
  - *Imperator Aleksandr III* (second ship): Sank (capsized); lost in battle (no survivors).
  - *Oryol* (third ship): Heavily damaged and surrendered; later incorporated into the Imperial Japanese Navy and renamed the battleship *Iwami*.
- - *Knyaz Suvorov* (fourth ship): Lost in battle; the captain managed to escape.
+ - *Knyaz Suvorov* (fourth ship): Lost in battle; the fleet commander / Vice Admiral Rozhestvensky managed to escape.
 
 As the lead ship, the *Borodino* advanced through intense bombardment, but shortly before sunset, it suffered multiple explosions, capsized, and sank.
 
-The *Oryol*, which did not sink, was seized by the Japanese and underwent extensive refitting as the *Ishimi*, though it was eventually withdrawn from frontline service. As it became obsolete, it was later used for aerial bombing tests—conducted in response to the "Mitchell experiments" in the United States (which would later become an adversary in the Pacific War). Through these tests, Japan gained significant insight into the effects of aerial bombardment and methods for defense against it.
+The *Oryol*, which did not sink, was seized by the Japanese and underwent extensive refitting as the *Iwami*, though it was eventually withdrawn from frontline service. As it became obsolete, it was later used for aerial bombing tests—conducted in response to the "Mitchell experiments" in the United States (which would later become an adversary in the Pacific War). Through these tests, Japan gained significant insight into the effects of aerial bombardment and methods for defense against it.
 During the Battle of Tsushima (May 27, 1905) of the Russo-Japanese War, the battleship Borodino, as one of the Baltic Fleet's most advanced battleships, fought valiantly at the forefront, but was hit by concentrated fire from the Japanese fleet, resulting in a massive explosion, capsizing, and sinking.
 
 </details>
