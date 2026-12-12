@@ -8,6 +8,24 @@ image_back: "/assets/images/p_wall_ship.jpg"
 Military ships
 ## destroyers
 
+順番|世代|位置づけ|艦型|艦名|就役年月|沈没年月|雑誌発行号数
+1|特型 世界基準を一変させた重武装艦|吹雪型|吹雪|1928年8月|1942年10月|39号
+2|条約型（1,400t制限下の重武装と復元性破綻）|初春型|初春|1933年9月|1944年11月|（80号リスト外）
+3|条約型からの脱却（復元性改善と重雷装）|朝潮型|朝潮|1937年8月|1943年3月|51号
+4|無条約時代の艦隊型駆逐艦の完成形|陽炎型|磯風|1940年11月|1945年4月|65号
+5|防空駆逐艦（対空戦闘への特化）|秋月型|秋月|1942年6月|1944年10月|71号
+
+### Fubuki class heavy armed destroyer
+ {% capture my_tiles %}
+
+{% endcapture %}
+{% include multitile.html data=my_tiles size="150" %}
+<details markdown="1">
+  
+<summary>contents</summary>
+
+</details>
+
 ### Hatsuharu-class first-class destroyers
 {% capture my_tiles %}
 
@@ -30,6 +48,17 @@ Approximately one month after the outbreak of the Pacific War, in January 1942, 
 初春 キスカ作戦時 （1943年/日本） 1/700: 対空機銃増設（艦橋、煙突周り）、22号電探追加。1943年修理中でのキスカ作戦には不参加？
 </details>
 
+### Asashio class first class destroyer
+ {% capture my_tiles %}
+
+{% endcapture %}
+{% include multitile.html data=my_tiles size="150" %}
+<details markdown="1">
+  
+<summary>contents</summary>
+
+</details>
+
 ### Kagerō-class first-class destroyers
 {% capture my_tiles %}
 
@@ -45,9 +74,22 @@ Kagerō was the lead ship of the Kagerō-class destroyers and was completed in N
 
 Urakaze was the eleventh ship of the Kagerō-class destroyers and was completed in December 1940. Serving alongside her sister ships in Destroyer Division 17, she took part in many of the major naval battles and operations of the Pacific War, from the attack on Pearl Harbor to the Battle of Leyte Gulf. Her duties ranged widely from escorting carrier striking forces and convoys to Tokyo Express supply runs and surface combat. However, in November 1944, while returning to mainland Japan, she was torpedoed in the Taiwan Strait by the U.S. submarine USS Sealion and sank alongside the battleship Kongō.
 
-陽炎（1941年/日本） 1/700
-浦風（1944年/日本） 1/700
+- Kagero 陽炎（1941年/日本） 1/700
+- Urakaze 浦風（1944年/日本） 1/700
+- Isokaze 磯風 () 1/1100
 </details>
+
+### Akizuki class anti-aircraft destroyer
+ {% capture my_tiles %}
+
+{% endcapture %}
+{% include multitile.html data=my_tiles size="150" %}
+<details markdown="1">
+  
+<summary>contents</summary>
+
+</details>
+
 
 ### aaa
  {% capture my_tiles %}
