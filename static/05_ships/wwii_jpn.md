@@ -127,7 +127,7 @@ The Lineage of 7 Ships from the History of Japanese Light Cruiser Development
 
 **The Dawn of Modern Light Cruisers (3,500-ton Class)**
 Tenryu-class light cruiser is Japan's first full-fledged modern light cruiser, incorporating lessons learned from World War I (such as the British Navy's C-class light cruisers). Designed as the flagship of a torpedo squadron leading destroyers, it achieved four 14cm single guns, two 53cm triple torpedo tubes (six torpedoes), and a speed of 33 knots. However, it quickly became clear that the 3,500-ton class had limitations in terms of seaworthiness and firepower in the open ocean.
-Next three Generations of the "5,500-Ton Light Cruisers" that Became the Mainstay of the Fleet.
+Next three Generations were the "5,500-Ton Light Cruisers" that Became the Mainstay of the Fleet.
 The 5,500-ton class (a total of 14 ships of the Kuma, Nagara, and Sendai classes) was mass-produced as an enlarged and improved version of the Tenryu class and became the standard type of light cruiser for the Imperial Japanese Navy until the Pacific War. 
 
 *Tatsuta* (Tenryu-class: Commissioned March 1919 — Sunk March 13, 1944, off Hachijojima Island)
