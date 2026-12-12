@@ -138,7 +138,7 @@ The first-class battleships that formed the core of the Combined Fleet were all 
 </details>
 
 
-#### Asahi
+##### Asahi
 {% capture my_tiles %}
 
 {% endcapture %}
