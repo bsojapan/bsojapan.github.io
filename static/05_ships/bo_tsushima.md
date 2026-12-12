@@ -63,7 +63,9 @@ The key factors can be summarized as follows:
 In conclusion, when the British commissioned the *Dreadnought* in 1906—a vessel incorporating all these cutting-edge technologies—every existing battleship in the world (the so-called "pre-dreadnoughts") was rendered obsolete overnight. This triggered a new naval arms race among the great powers, ushering in the era of the "super-dreadnought."
 </details markdown="1">
 
-<details><summary>table</summary>
+<details markdown="1">
+  
+  <summary>table</summary>
 
 Battleship Eras and Characteristics
 --- | --- | --- | ---
