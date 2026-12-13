@@ -25,7 +25,7 @@ Britain's Tenacity: From the start of the war in Europe until the end, Britain c
 </details>
 
 
-<details>
+<details markdown="1">
  
  <summary>Caution</summary>
  
@@ -46,7 +46,7 @@ Britain's Tenacity: From the start of the war in Europe until the end, Britain c
 | At the start of the Pacific War (December 1941) | 10 | 3+2 | 6+1 | 15 | 17 | 3 | 0 |
 | At the end of the war (August 1945) | 1+3 | 0 | 5 | 15 | 23 | 3+1 | 0 |
 
-<details>
+<details markdown="1">
 
 <summary>Note</summary>
 
@@ -66,7 +66,7 @@ Main breakdown of extra numbers (+value):
 | 太平洋開戦時（1941年12月） | 10 | 0 | 0 | 8+1 | 7+1 | 0 | 0 |
 | 終戦時（1945年8月） | 2+3 | 0 | 0 | 12+40 | 28+71 | 0 | 0 |
 
-<details>
+<details markdown="1">
 
 <summary>Note</summary>
 
@@ -86,7 +86,7 @@ Main breakdown of extra numbers (+value):
 | 太平洋開戦時（1941年12月） | 18 | 4 | 4 | 15 | 18 | 0 | 0 |
 | 終戦時（1945年8月） | 0+2 | 1 | 0 | 11 | 22+3 | 0+1 | 0 |
 
-<details>
+<details markdown="1">
 
 <summary>Note</summary>
 
@@ -106,7 +106,7 @@ Main breakdown of extra numbers (+value):
 | 太平洋開戦時（1941年12月） | 17+3 | 6 | 11 | 48 | 19 | 6+1 | 0+2 |
 | 終戦時（1945年8月） | 2+1 | 2 | 8 | 48 | 46 | 6+2 | 0+2 |
 
-<details>
+<details markdown="1">
 
 <summary>Note</summary>
 
@@ -126,7 +126,7 @@ Main breakdown of extra numbers (+values):
 | 太平洋開戦時（1941年12月） | 112 | 25+20 | 37+65 | 215+50 | 172 | 48+15 | 0+2 |
 | 終戦時（1945年8月） | 38+4 | 13+25 | 10+20 | 240+30 | 377+360 | 52+15 | 0+2 |
 
-<details>
+<details markdown="1">
 
 <summary>Note</summary>
 
@@ -147,7 +147,7 @@ Main breakdown of extra numbers (+values):
 | 太平洋開戦時（1941年12月） | 64 | 249 | 84 | 54 | 112 | 212 | 0 |
 | 終戦時（1945年8月） | 56+3 | 150+200 | 32 | 128 | 232 | 175 | 0 |
 
-<details>
+<details markdown="1">
 
 <summary>Note</summary>
 
