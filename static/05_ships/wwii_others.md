@@ -17,7 +17,7 @@ Military ships
 
 </details>
 
-<details>
+<details markdown="1">
 
 <summary>Tables</summary>
  
