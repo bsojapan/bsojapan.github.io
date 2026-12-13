@@ -6,6 +6,9 @@ image_back: "/assets/images/p_wall_ship.jpg"
 ---
 
 Military ships
+
+[In case you are interested in the wastefulness of war.]({% site-url %}static/articles/20261213-loss-of-war.html)
+
 ## destroyers
 
 順番|世位置づけ|艦型|艦名|就役年月|沈没年月|雑誌発行号数
