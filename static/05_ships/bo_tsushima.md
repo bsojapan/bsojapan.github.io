@@ -85,29 +85,7 @@ Super-dreadnought |1910s–World War II | Main guns were made even larger in cal
 **The Role of Battleships in the Russo-Japanese War (1904-1905):** 
 The main battleships in the Russo-Japanese War, including the Battle of Tsushima, were all pre-dreadnought battleships.
 
-### The Combined Fleet of the Imperial Japanese Navy
-<details markdown="1">
-  
-  <summary>contents</summary>
-
-  The Combined Fleet (*Rengō Kantai*) of the Imperial Japanese Navy was an organization established in 1894 (during the First Sino-Japanese War) to oversee multiple fleets. Within the Navy, it was also referred to by the abbreviation "GF" (standing for "Grand Fleet").
-
-Origins of the Name
-
-Circumstances of its creation: In 1894, on the eve of the First Sino-Japanese War, the existing "Standing Fleet" (the primary fleet) and the "Coastal Defense Fleet" (tasked with coastal security) were reorganized. The latter was renamed the "Western Sea Fleet," and the "Combined Fleet" was formed as an overarching organization to command both.
-Initially, it was an organization formed on an ad-hoc basis for specific conflicts or naval exercises. From the mid-1920s (around 1923) onward, it became a permanent, higher-level command structure overseeing multiple fleets.
-
-**Japan's Main Warships (Six-Six Fleet):** This includes the Combined Fleet flagship "Mikasa," as well as "Shikishima," "Fuji," and "Asahi." These were among the world's most powerful pre-dreadnought battleships at the time.
-
-**Main Battleships of the Russo-Japanese War are all British-made:**  
-The first-class battleships that formed the core of the Combined Fleet were all built in British shipyards.
-  - Fuji-class battleships: Fuji, Yashima
-  - Shikishima-class battleships: Shikishima, Asahi, Hatsuse, Mikasa
-
-(※In addition, there were other older battleships built in Britain before the war, such as the Fuso, but the main battleship fleet during the Russo-Japanese War consisted mainly of the six ships listed above. Furthermore, to strengthen their forces, the Japanese purchased and deployed Italian-made armored cruisers such as the Kasuga and Nisshin.)
- </details>
-
-## Last time on Russo-Japanese War...
+### Last time on Russo-Japanese War...
 
 <details markdown="1">
   
@@ -130,7 +108,30 @@ Russia dispatched its Baltic Fleet (officially designated as the 2nd Pacific Squ
 
 </details>
  
-#### Shikishima class battleship 
+### The Combined Fleet of the Imperial Japanese Navy
+
+<details markdown="1">
+  
+  <summary>contents</summary>
+
+  The Combined Fleet (*Rengō Kantai*) of the Imperial Japanese Navy was an organization established in 1894 (during the First Sino-Japanese War) to oversee multiple fleets. Within the Navy, it was also referred to by the abbreviation "GF" (standing for "Grand Fleet").
+
+Origins of the Name
+
+Circumstances of its creation: In 1894, on the eve of the First Sino-Japanese War, the existing "Standing Fleet" (the primary fleet) and the "Coastal Defense Fleet" (tasked with coastal security) were reorganized. The latter was renamed the "Western Sea Fleet," and the "Combined Fleet" was formed as an overarching organization to command both.
+Initially, it was an organization formed on an ad-hoc basis for specific conflicts or naval exercises. From the mid-1920s (around 1923) onward, it became a permanent, higher-level command structure overseeing multiple fleets.
+
+**Japan's Main Warships (Six-Six Fleet):** This includes the Combined Fleet flagship "Mikasa," as well as "Shikishima," "Fuji," and "Asahi." These were among the world's most powerful pre-dreadnought battleships at the time.
+
+**Main Battleships of the Russo-Japanese War are all British-made:**  
+The first-class battleships that formed the core of the Combined Fleet were all built in British shipyards.
+  - Fuji-class battleships: Fuji, Yashima
+  - Shikishima-class battleships: Shikishima, Asahi, Hatsuse, Mikasa
+
+(※In addition, there were other older battleships built in Britain before the war, such as the Fuso, but the main battleship fleet during the Russo-Japanese War consisted mainly of the six ships listed above. Furthermore, to strengthen their forces, the Japanese purchased and deployed Italian-made armored cruisers such as the Kasuga and Nisshin.)
+ </details>
+
+Shikishima class battleship 
 {% capture my_tiles %}
 
 {% endcapture %}
