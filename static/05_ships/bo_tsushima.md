@@ -123,13 +123,25 @@ Initially, it was an organization formed on an ad-hoc basis for specific conflic
 
 **Japan's Main Warships (Six-Six Fleet):** This includes the Combined Fleet flagship "Mikasa," as well as "Shikishima," "Fuji," and "Asahi." These were among the world's most powerful pre-dreadnought battleships at the time.
 
-**Main Battleships of the Russo-Japanese War are all British-made:**  
+**Japanese Main Battleships of the Russo-Japanese War are all British-made:**  
 The first-class battleships that formed the core of the Combined Fleet were all built in British shipyards.
   - Fuji-class battleships: Fuji, Yashima
   - Shikishima-class battleships: Shikishima, Asahi, Hatsuse, Mikasa
 
 (※In addition, there were other older battleships built in Britain before the war, such as the Fuso, but the main battleship fleet during the Russo-Japanese War consisted mainly of the six ships listed above. Furthermore, to strengthen their forces, the Japanese purchased and deployed Italian-made armored cruisers such as the Kasuga and Nisshin.)
  </details>
+
+#### Fuji class battleship 
+{% capture my_tiles %}
+
+{% endcapture %}
+{% include multitile.html data=my_tiles size="150" %}
+<details markdown="1">
+  
+  <summary>contents</summary>
+
+  </details>
+
 
 #### Shikishima class battleship 
 {% capture my_tiles %}
