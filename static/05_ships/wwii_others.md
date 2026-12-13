@@ -117,8 +117,6 @@ Main breakdown of extra numbers (+values):
 
 </details>
 
-[In case you are interested in the wastefulness of war.]({{ site.url }}/static/articles/20261213-loss-of-war.html)
-
 
 ### 5. 駆逐艦
 
@@ -161,6 +159,8 @@ Main breakdown of extra numbers (+values):
 </details>
 
 </details>
+
+[In case you are interested in the wastefulness of war.]({{ site.url }}/static/articles/20261213-loss-of-war.html)
 
 ## Destroyers
 ### aaa
