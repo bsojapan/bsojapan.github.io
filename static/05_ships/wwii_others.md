@@ -36,7 +36,7 @@ Britain's Tenacity: From the start of the war in Europe until the end, Britain c
 
 <details markdown="1">
 
-<summary>Tables</summary>
+<summary>Tables of Military Power</summary>
  
 
 ### Battleships (including battlecruisers)
