@@ -35,7 +35,7 @@ A submarine|130|784|76|52|The loss rate of German U-boats is about 75% (about 70
 
 ## 「生産力」と「再生産力の抑制」の決定的差
 
-この損失表と[前回の就役数推移]({{ site.url }}/static/ship/wwii_others.html#overall)を重ね合わせると、総力戦の勝敗を分けた2つのメカニズムが浮かび上がります。
+この損失表と[前回の就役数推移]({{ site.url }}/static/05_ship/wwii_others.html#overall)を重ね合わせると、総力戦の勝敗を分けた2つのメカニズムが浮かび上がります。
 
 「損傷艦の再生能力」の圧倒的格差
 
