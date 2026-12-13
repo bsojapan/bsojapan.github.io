@@ -131,7 +131,7 @@ The first-class battleships that formed the core of the Combined Fleet were all 
 (※In addition, there were other older battleships built in Britain before the war, such as the Fuso, but the main battleship fleet during the Russo-Japanese War consisted mainly of the six ships listed above. Furthermore, to strengthen their forces, the Japanese purchased and deployed Italian-made armored cruisers such as the Kasuga and Nisshin.)
  </details>
 
-Shikishima class battleship 
+#### Shikishima class battleship 
 {% capture my_tiles %}
 
 {% endcapture %}
