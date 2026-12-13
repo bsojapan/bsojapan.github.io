@@ -39,9 +39,9 @@ Britain's Tenacity: From the start of the war in Europe until the end, Britain c
 <summary>Tables</summary>
  
 
-### 1. 戦艦（巡洋戦艦を含む）
+### Battleships (including battlecruisers)
 
-| 時期 | 日本 | ドイツ | イタリア | イギリス | アメリカ | 露（ソ連） | 中（中華民国） |
+| at that time | JPN | DEU | ITA | GBU | USA | RUS | CHI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 欧州開戦時（1939年9月） | 10 | 2+2 | 4 | 15 | 15 | 3 | 0 |
 | 太平洋開戦時（1941年12月） | 10 | 3+2 | 6+1 | 15 | 17 | 3 | 0 |
