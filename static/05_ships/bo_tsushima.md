@@ -106,6 +106,29 @@ The first-class battleships that formed the core of the Combined Fleet were all 
 
 (※In addition, there were other older battleships built in Britain before the war, such as the Fuso, but the main battleship fleet during the Russo-Japanese War consisted mainly of the six ships listed above. Furthermore, to strengthen their forces, the Japanese purchased and deployed Italian-made armored cruisers such as the Kasuga and Nisshin.)
  </details>
+
+## Last time on Russo-Japanese War...
+
+<details>
+  
+  <summary>contents</summary>
+
+**Japan’s "6-6" Fleet Strategy**
+A battle fleet structure consisting of six battleships—two older Fuji-class vessels and four newer Shikishima-class vessels—alongside six armored cruisers.
+
+**Attacks on Port Arthur and Blockade Operations (Beginning February 1904)**
+Immediately following the outbreak of war, the Japanese Navy engaged in operations to contain the Russian Pacific Fleet (the Port Arthur Squadron) within the harbor, utilizing naval bombardment and supporting blockade efforts.
+
+**A Devastating Loss: Striking Naval Mines (May 15, 1904)**
+While tasked with blockading Port Arthur, the Shikishima-class Hatsuse and the Fuji-class Yashima both struck Russian naval mines and sank on the same day. Losing two of its six primary battleships—one-third of its core strength—in a single stroke, the Imperial Japanese Navy faced its greatest crisis.
+
+**Battle of the Yellow Sea (August 10, 1904)**
+The four remaining battleships (Mikasa, Asahi, Fuji, and Shikishima) intercepted the Russian fleet as it attempted to break out of Port Arthur. Led by the Combined Fleet flagship Mikasa—carrying Commander-in-Chief Tōgō Heihachirō—the Japanese forces engaged in a fierce battle, successfully preventing the Russian fleet from breaking through and forcing them to retreat back into Port Arthur.
+
+**Reinforcements from the Baltic (Beginning October 1904)**
+Russia dispatched its Baltic Fleet (officially designated as the 2nd Pacific Squadron, later joined by the 3rd Pacific Squadron) on a grueling voyage—with its main battle line sailing around the Cape of Good Hope—to provide relief. Upon uniting, the combined fleet consisted of 38 vessels in total—including 8 battleships, 3 armored cruisers, and 3 armored coastal defense ships—with four state-of-the-art Borodino-class battleships, led by the flagship Knyaz Suvorov, forming the core of the battle line.
+
+</details>
  
 #### Shikishima class battleship 
 {% capture my_tiles %}
