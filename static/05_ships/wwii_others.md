@@ -41,11 +41,11 @@ Britain's Tenacity: From the start of the war in Europe until the end, Britain c
 
 ### Battleships (including battlecruisers)
 
-| at that time | JPN | DEU | ITA | GBU | USA | RUS | CHI |
+| at that time | JPN | DEU | ITA | GBU | USA | RUS | CHN |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 欧州開戦時（1939年9月） | 10 | 2+2 | 4 | 15 | 15 | 3 | 0 |
-| 太平洋開戦時（1941年12月） | 10 | 3+2 | 6+1 | 15 | 17 | 3 | 0 |
-| 終戦時（1945年8月） | 1+3 | 0 | 5 | 15 | 23 | 3+1 | 0 |
+| At the start of the war in Europe (September 1939) | 10 | 2+2 | 4 | 15 | 15 | 3 | 0 |
+| At the start of the Pacific War (December 1941) | 10 | 3+2 | 6+1 | 15 | 17 | 3 | 0 |
+| At the end of the war (August 1945) | 1+3 | 0 | 5 | 15 | 23 | 3+1 | 0 |
 
 <details>
 
@@ -61,7 +61,7 @@ Main breakdown of extra numbers (+value):
 
 ### 2. 航空母艦（正規空母・軽空母 ＋ 外数で護衛空母等）
 
-| 時期 | 日本 | ドイツ | イタリア | イギリス | アメリカ | 露（ソ連） | 中（中華民国） |
+| at that time | JPN | DEU | ITA | GBU | USA | RUS | CHN |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 欧州開戦時（1939年9月） | 6 | 0 | 0 | 7 | 5 | 0 | 0 |
 | 太平洋開戦時（1941年12月） | 10 | 0 | 0 | 8+1 | 7+1 | 0 | 0 |
@@ -81,7 +81,7 @@ Main breakdown of extra numbers (+value):
 
 ### 3. 重巡洋艦
 
-| 時期 | 日本 | ドイツ | イタリア | イギリス | アメリカ | 露（ソ連） | 中（中華民国） |
+| at that time | JPN | DEU | ITA | GBU | USA | RUS | CHN |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 欧州開戦時（1939年9月） | 18 | 4 | 7 | 15 | 18 | 0 | 0 |
 | 太平洋開戦時（1941年12月） | 18 | 4 | 4 | 15 | 18 | 0 | 0 |
@@ -101,7 +101,7 @@ Main breakdown of extra numbers (+value):
 
 ### 4. 軽巡洋艦
 
-| 時期 | 日本 | ドイツ | イタリア | イギリス | アメリカ | 露（ソ連） | 中（中華民国） |
+| at that time | JPN | DEU | ITA | GBU | USA | RUS | CHN |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 欧州開戦時（1939年9月） | 17+3 | 6 | 12 | 47 | 19 | 5+2 | 0+2 |
 | 太平洋開戦時（1941年12月） | 17+3 | 6 | 11 | 48 | 19 | 6+1 | 0+2 |
@@ -120,7 +120,7 @@ Main breakdown of extra numbers (+values):
 
 ### 5. 駆逐艦
 
-| 時期 | 日本 | ドイツ | イタリア | イギリス | アメリカ | 露（ソ連） | 中（中華民国） |
+| at that time | JPN | DEU | ITA | GBU | USA | RUS | CHN |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 欧州開戦時（1939年9月） | 111 | 22+12 | 59+69 | 184 | 150+70 | 35+18 | 0+2 |
 | 太平洋開戦時（1941年12月） | 112 | 25+20 | 37+65 | 215+50 | 172 | 48+15 | 0+2 |
@@ -141,7 +141,7 @@ Main breakdown of extra numbers (+values):
 
 ### 6. 潜水艦
 
-| 時期 | 日本 | ドイツ | イタリア | イギリス | アメリカ | 露（ソ連） | 中（中華民国） |
+| at that time | JPN | DEU | ITA | GBU | USA | RUS | CHN |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 欧州開戦時（1939年9月） | 56 | 57 | 105 | 58 | 95 | 165 | 0 |
 | 太平洋開戦時（1941年12月） | 64 | 249 | 84 | 54 | 112 | 212 | 0 |
