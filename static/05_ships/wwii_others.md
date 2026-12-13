@@ -7,9 +7,8 @@ image_back: "/assets/images/p_wall_ship.jpg"
 
 Military ships
 
-##Overall
+## Overall
 
-### aaa
  {% capture my_tiles %}
 
 {% endcapture %}
