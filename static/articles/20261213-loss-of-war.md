@@ -6,21 +6,24 @@ image_back: "/assets/images/p_wall_sky.jpg"
 ---
 
 
-総力戦の帰趨を決めるのは、
-「自国の巨大な工業生産力（補給・補充・新造能力）を維持すること」と「敵国の再生産力（資源輸送路・造船所・工場インフラ）を遮断すること」の両輪です。
+The outcome of an all-out war will depend on the following two factors:
+- "To maintain one's own country's enormous industrial production capacity (supply, replenishment, and new construction capabilities)."
+- "To cut off the enemy country's reproductive capabilities (resource transport routes, shipyards, factory infrastructure)."
 
-現代戦においては、航空戦力と海軍戦力の機動性との圧倒的な差、さらには誘導兵器による効果的、非対称な成果と損害からのWWIIの状況とは格差が大きいです。
 
-しかし、海軍戦史において最も過酷な現実は、「増産した英米のほうが、実は枢軸国（日独）よりも多くの艦艇を失っている（艦種による）」という事実です。
-つまり、連合国は「損失をゼロにしたから勝った」のではなく、
-「膨大な損失を許容し、さにそれを上回る異常なスピードで作り続けたから勝った」
+WWII 中盤以降のように海軍戦力の機動性と航空戦力の機動性との圧倒的な差によるゲームチェンジが発生し、
+現代戦においては、さらには誘導兵器とドローンによる効果的、非対称な成果と損害を理由としてWWIIの状況とは格差が大きいです。
+
+しかし、それでも象徴的な海軍戦史において最も過酷な現実は、「増産した英米もまた、実は枢軸国（日独）と同等に多くの艦艇を失っている（艦種による）」という事実です。
+つまり、連合国は「防衛によって損失を極小にしたから勝った」のではなく、
+「膨大な損失を許容し、さらにそれを上回る異常なスピードで作り続けたから勝った」
 というのが総力戦の実態です。
 
-## 日・独・英・米の主要艦艇 喪失数一覧（第二次世界大戦全期間）
+## List of major warship losses of Japan, Germany, Britain, and the United States (throughout World War II)
 
 **大戦全期間（1939〜1945年）における主要4か国の沈没・喪失数（戦没・自沈・全損扱い）の一覧**
 
-艦種|JPN|DUE|GBU|USA|Remarks and main features of loss
+catedories|JPN|DUE|GBU|USA|Remarks and main features of loss
 --- | --- | ---  | --- | --- | --- 
 Battleship(contain cruse battleship)| 11|4|5|2|Only the "Arizona" and "Oklahoma" in Pearl Harbor were lost in the United States (all wrecks were floated and repaired and returned to the front).
 Aircraft carriers (including escort aircraft carriers)|21|0|9|12|The United States lost 5 regular and light aircraft carriers + 7 escort aircraft carriers. However, the strength continued to increase as the new construction reached more than 140 ships.
@@ -32,7 +35,7 @@ A submarine|130|784|76|52|The loss rate of German U-boats is about 75% (about 70
 
 ## 「生産力」と「再生産力の抑制」の決定的差
 
-この損失表と前回の就役数推移を重ね合わせると、総力戦の勝敗を分けた2つのメカニズムが浮かび上がります。
+この損失表と[前回の就役数推移]({{ site.url }}/static/ship/wwii_others.html#overall)を重ね合わせると、総力戦の勝敗を分けた2つのメカニズムが浮かび上がります。
 
 「損傷艦の再生能力」の圧倒的格差
 
