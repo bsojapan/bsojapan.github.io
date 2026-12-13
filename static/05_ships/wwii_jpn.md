@@ -7,7 +7,7 @@ image_back: "/assets/images/p_wall_ship.jpg"
 
 Military ships
 
-[In case you are interested in the wastefulness of war.]({% site-url %}static/articles/20261213-loss-of-war.html)
+[In case you are interested in the wastefulness of war.]({{ site.url }}/static/articles/20261213-loss-of-war.html)
 
 ## destroyers
 
