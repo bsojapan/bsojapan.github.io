@@ -9,6 +9,23 @@ Military ships
 
 ##Overall
 
+### aaa
+ {% capture my_tiles %}
+
+{% endcapture %}
+{% include multitile.html data=my_tiles size="150" %}
+<details markdown="1">
+  
+<summary>contents</summary>
+
+Historical Characteristics Observed from the Overall Progression
+Axis Powers (Japan, Germany, Italy): At the start of the war, they possessed forces comparable to, or even surpassing, those of Britain and the United States in specific ship types (Japanese heavy cruisers and aircraft carriers, German and Italian submarines). However, by the end of the war in 1945, they had lost almost all of their main surface ships.
+America's Overwhelming Industrial Power: In just 3 years and 8 months from the start of the Pacific War, the number of regular and light aircraft carriers increased explosively from 7 to 28 (nearly 100 including escort carriers), destroyers from 172 to 377 (over 730 including escort destroyers), and submarines from 112 to 232.
+Britain's Tenacity: From the start of the war in Europe until the end, Britain consistently maintained a fleet of 15 battleships, 48 light cruisers, and over 200 destroyers, supporting the front lines in both the Atlantic and Pacific.
+
+</details>
+
+
 <details>
  
  <summary>Caution</summary>
