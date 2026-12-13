@@ -109,7 +109,7 @@ The first-class battleships that formed the core of the Combined Fleet were all 
 
 ## Last time on Russo-Japanese War...
 
-<details>
+<details markdown="1">
   
   <summary>contents</summary>
 
