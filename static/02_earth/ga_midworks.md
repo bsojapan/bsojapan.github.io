@@ -41,6 +41,10 @@ The war depicted in *Captain Scarlet* seems to mirror the dynamics of modern war
 
 #### SPECTRUM CLOUDBASE
 
+<details markdown="1">
+  
+<summary>contents</summary>
+
 Cloudbase is Spectrum's massive floating airbase (and supreme headquarters), measuring 630 feet (192 meters) in length and 330 feet (100 meters) in width, capable of traveling to any location on Earth.
 Although mobile, it typically remains stationed in the upper atmosphere—at an altitude of approximately 12,000 meters (40,000 feet)—hovering constantly.
 
@@ -64,9 +68,13 @@ Additionally,
 "Relaxabay" serves as the base's leisure facility,
 offering a swimming pool, tennis and squash courts,
 a small ski slope, table tennis, billiards, and more.
-
+</details>
 
 #### Angel Interceptor
+
+<details markdown="1">
+  
+<summary>contents</summary>
 
 This is Spectrum's primary supersonic single-seat interceptor fighter deployed at Cloudbase for use against the Mysterons. The aircraft is a special Cloudbase variant of the World Force Air Force's "Viper Jet"; it utilizes retractable front skids for landing gear.
 It is piloted by the "Angels," an all-female pilot team that includes members such as White, Destiny, and Symphony.
@@ -96,16 +104,25 @@ Ammunition and air-to-air or air-to-ground missiles are selected and fired based
 In terms of airframe design, it looks like an A-4 Skyhawk scaled up to the size of an F-4 Phantom.
 
 エンゼル機の初期型(左)と後期型(右)
+</details>
 
 #### SPECTRUM HELIJET 
+
+<details markdown="1">
+  
+<summary>contents</summary>
 
 A multi-purpose helicopter used for short-range transport of Spectrum personnel, particularly in areas with extremely poor geographical conditions or rugged terrain.
 Based on the "Rotor" round-tail-rotor helicopter-jet from the World Army Air Force, the Spectrum Heli-Jet measures 13.7 meters (45 ft) in length with a rotor diameter of 12 meters (39 ft), making it roughly the same size as the BK-177. It is typically armed with a machine gun and a launcher for high-explosive rockets. It can transport five people and reach a top speed of 486 km/h (302 mph).
 The rotor is powered by two air-induction turbojet engines. The ring-shaped tail design maintains aircraft stability and provides gliding capability in the event of power loss.
 Air inflators within the landing skids allow for flexible, stable landings on both land and water. Pilots have access to an OMNI-scan control screen, which displays downward visibility and the locations of all Spectrum personnel not currently within the cloud base.
-
+</details>
 
 #### SPJ (SPECTRUM PASSENGER JET)
+
+<details markdown="1">
+  
+<summary>contents</summary>
 
 This is a twin-engine, high-speed, non-combat private personnel transport aircraft—a modified version of the high-speed TVR 24 civilian airliner—designed to ferry agents and VIPs between the ground and the cloud-based facility. It was later retrofitted with Vertical Take-Off and Landing (VTOL) and Very Short Take-Off and Landing (VSTOL) systems, and is also equipped with self-defense missiles. It is also capable of landing on water, thanks to three hydrofoils extending from the base of its wings.
 
@@ -115,9 +132,12 @@ a wingspan of 37 ft (11.3 m), a gross weight of 630,427 lbs (285,957 kg), and a 
 Although the triangular fuselage cross-section might make the cabin appear cramped, the aircraft is comparable in size to the De Havilland Canada DHC-8; with a spacious cabin deck that accommodates conference tables, it serves effectively as a mobile operations center.
 
 The outer wing sections can rotate 90 degrees to act as airbrakes, enabling landing at the cloud-based facility. Thanks to powerful computer systems, the aircraft can be operated by a single pilot.
-
+</details>
 
 #### MAGNACOPTER
+<details markdown="1">
+  
+<summary>contents</summary>
 
 This is a massive, heavily armored helicopter that appeared only once in the series, designed to transport VIPs through the air in spacious comfort. It serves as an aerial carrier for MSVs, housing one in a cargo bay beneath the fuselage. Its design is based on a high-speed, armored VTOL troop transport (capable of carrying 60 soldiers) originally developed for the World Air Force (later the World Army Air Force, or WAAF). It was utilized to safely transport delegations attending critical conferences.
 
@@ -127,9 +147,12 @@ This is a massive, heavily armored helicopter that appeared only once in the ser
 -  Capacity: 20 personnel.
 
 Powered by twin turbojet engines and rocket motors. Features include a galley, restroom, computer/communications bank, and storage area; it maintains maximum security even while landed.
-
+</details>
 
 #### S.P.V (SPECTRUM PURSUIT VEHICLE)
+<details markdown="1">
+  
+<summary>contents</summary>
 
 This is a powerful, high-speed, amphibious, 10-wheel-drive pursuit vehicle—arguably the signature machine of Spectrum.
 It is built ruggedly to withstand even the roughest driving conditions.
@@ -148,9 +171,12 @@ A magnetic-disc reverse-thrust braking system
 enables it to climb obstacles that are nearly vertical.
 On water, the wheels retract, and propulsion is provided by two jet units.
 It is also equipped with an emergency ejection seat that allows the occupant to escape sideways from the vehicle body.
-
+</details>
 
 #### M.S.V. Maximum Security Vehicle
+<details markdown="1">
+  
+<summary>contents</summary>
 
 A high-speed, four-seat armored vehicle designed to transport VIPs at risk of attack by the Mysterons.
 It measures 24 feet (7.3 meters) in length, weighs 8 tons, and boasts a top speed of 200 mph (320 km/h).
@@ -162,9 +188,13 @@ While its primary propulsion comes from independent transverse diesel engines at
 Its armament includes laser cannons and electrode-based radiation cannons designed to counter the Mysterons. It is equipped with radar and two-way communication systems, as well as survival food kits; in the event of threats such as gas or radiation, the vehicle can seal itself off from the outside environment.
 
 In the series, it was deployed to protect the President and other dignitaries from Mysteron assassination plots.
-
+</details>
 
 #### SPC / SSC（Spectrum Patrol Car / Saloon Car
+<details markdown="1">
+  
+<summary>contents</summary>
+
 This is a high-speed, all-wheel-drive, five-seat sports coupe used by Spectrum personnel for general patrol and pursuit duties. It is primarily utilized for urban reconnaissance, agent transport, and high-speed pursuits in relatively low-risk environments.
 It features a striking red body and is capable of cruising at very high speeds on public roads (rated at over 320 km/h).
 
@@ -176,9 +206,12 @@ It features a striking red body and is capable of cruising at very high speeds o
 It is powered by a gas turbine engine located beneath the rear floor; air is drawn in through an intake above the cabin, and hot exhaust gases drive the compressor and power turbine to transmit power to the front and rear wheels, with exhaust vented upwards from the rear. It is equipped with a transmission, independent suspension, and magnetic brakes.
 The body is constructed from "Fleetonium" alloy—a material that is both lightweight and resilient—mounted on a reinforced chassis. The vehicle's nose is reinforced to function as a battering ram, and both the tires and windshield are bulletproof.
 Equipment includes powerful quartz headlights; a centrally mounted "Detector Eye" unit featuring an optical telescope, long-range laser projector, and infrared beam; as well as side lights and turn signals. It also carries twin rapid-fire Gatling guns (housed within the front wheel arches), an infrared detector, a telescopic scanner, airbags, and an ejection seat.
-
+</details>
 
 ####  探索トラック (SPECTRUM DETECTOR TRUCK)
+<details markdown="1">
+  
+<summary>contents</summary>
 
 The "Radar Van" is a four-wheeled van—resembling a camper—distinguished by a prominent dark green or blue rotating antenna. Eight of these vehicles exist, forming a mobile detection system designed to track targets for Spectrum agents.
 
@@ -199,8 +232,12 @@ It is capable of transporting up to six VIPs at speeds of 200 km/h (120 mph).
 The passenger lounge is located within the "container tank" section, which features "Cahelium" reinforcement and double-hulled walls. The vehicle is powered by a diesel engine, and the sealed compartment is equipped with amenities such as a conference table with seating for six.
 
 A hydraulic drawbridge-style ramp at the rear allows for boarding and disembarking. The interior boasts high-end furnishings and fixtures designed for passenger comfort, including a coffee table, a wall-mounted vending machine, and a wine cabinet.
+</details>
 
 #### スペクトラムホバークラフト (SPECTRUM HOVERCRAFT)
+<details markdown="1">
+  
+<summary>contents</summary>
 
 This blue-and-white, two-tone hovercraft is the optimal vehicle for traversing both desert and water. It is distinguished by vertical fins on its forward-swept wings. It appears to be comparable in size to the Griffon 2000 series.
 Fleets of these craft are deployed for routine patrol duties at bases such as Camp Sahara in North Africa and the SPECTRUM KOALA training facility in Australia.
@@ -212,13 +249,18 @@ The compressor turbine used to propel the air-cushioned hull is electrically dri
 The cockpit accommodates a pilot and co-pilot, with additional seating for two passengers.
 
 Constructed primarily from Fleetnium alloy and conventional marine materials, the craft is exceptionally durable yet lightweight.
+</details>
 
+#### Zero-X（Zero-X：有人火星探査船）
+<details markdown="1">
+  
+<summary>contents</summary>
 
-#### ゼロ-X（Zero-X：有人火星探査船）
 もともとは劇場版『サンダーバード・劇場版』に登場した大型宇宙船ですが、
 本作の第1話にも登場します。
 このゼロ-Xによる火星探査の際、
 ミステロンの都市を誤って攻撃してしまったことが、すべての戦いの始まり（ミステロンの地球侵略）となりました。
+</details>
 
 [Return to top](#index)
 
