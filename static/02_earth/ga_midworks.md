@@ -40,7 +40,6 @@ The war depicted in *Captain Scarlet* seems to mirror the dynamics of modern war
 ### Vehicles
 
 #### SPECTRUM CLOUDBASE
-
 <details markdown="1">
   
 <summary>contents</summary>
@@ -71,7 +70,10 @@ a small ski slope, table tennis, billiards, and more.
 </details>
 
 #### Angel Interceptor
+{% capture my_tiles %}
 
+{% endcapture %}
+{% include multitile.html data=my_tiles size="150" %}
 <details markdown="1">
   
 <summary>contents</summary>
@@ -107,7 +109,10 @@ In terms of airframe design, it looks like an A-4 Skyhawk scaled up to the size 
 </details>
 
 #### SPECTRUM HELIJET 
+{% capture my_tiles %}
 
+{% endcapture %}
+{% include multitile.html data=my_tiles size="150" %}
 <details markdown="1">
   
 <summary>contents</summary>
@@ -119,7 +124,10 @@ Air inflators within the landing skids allow for flexible, stable landings on bo
 </details>
 
 #### SPJ (SPECTRUM PASSENGER JET)
+{% capture my_tiles %}
 
+{% endcapture %}
+{% include multitile.html data=my_tiles size="150" %}
 <details markdown="1">
   
 <summary>contents</summary>
@@ -135,6 +143,10 @@ The outer wing sections can rotate 90 degrees to act as airbrakes, enabling land
 </details>
 
 #### MAGNACOPTER
+{% capture my_tiles %}
+
+{% endcapture %}
+{% include multitile.html data=my_tiles size="150" %}
 <details markdown="1">
   
 <summary>contents</summary>
@@ -150,6 +162,10 @@ Powered by twin turbojet engines and rocket motors. Features include a galley, r
 </details>
 
 #### S.P.V (SPECTRUM PURSUIT VEHICLE)
+{% capture my_tiles %}
+
+{% endcapture %}
+{% include multitile.html data=my_tiles size="150" %}
 <details markdown="1">
   
 <summary>contents</summary>
@@ -174,6 +190,10 @@ It is also equipped with an emergency ejection seat that allows the occupant to 
 </details>
 
 #### M.S.V. Maximum Security Vehicle
+{% capture my_tiles %}
+
+{% endcapture %}
+{% include multitile.html data=my_tiles size="150" %}
 <details markdown="1">
   
 <summary>contents</summary>
@@ -191,6 +211,11 @@ In the series, it was deployed to protect the President and other dignitaries fr
 </details>
 
 #### SPC / SSC（Spectrum Patrol Car / Saloon Car
+{% capture my_tiles %}
+
+{% endcapture %}
+{% include multitile.html data=my_tiles size="150" %}
+
 <details markdown="1">
   
 <summary>contents</summary>
@@ -209,6 +234,10 @@ Equipment includes powerful quartz headlights; a centrally mounted "Detector Eye
 </details>
 
 ####  探索トラック (SPECTRUM DETECTOR TRUCK)
+{% capture my_tiles %}
+
+{% endcapture %}
+{% include multitile.html data=my_tiles size="150" %}
 <details markdown="1">
   
 <summary>contents</summary>
@@ -235,6 +264,10 @@ A hydraulic drawbridge-style ramp at the rear allows for boarding and disembarki
 </details>
 
 #### スペクトラムホバークラフト (SPECTRUM HOVERCRAFT)
+{% capture my_tiles %}
+
+{% endcapture %}
+{% include multitile.html data=my_tiles size="150" %}
 <details markdown="1">
   
 <summary>contents</summary>
@@ -308,8 +341,10 @@ Within the *Joe 90* lore, the name refers to "Project File Number 90." However, 
   
 ### Vehicles
 #### MAC's CAR 
-
-https://www.tumblr.com/webcateyes/821176165584797696
+{% capture my_tiles %}
+https://www.tumblr.com/webcateyes/821176165584797696|https://www.tumblr.com/webcateyes/821176165584797696?source=share
+{% endcapture %}
+{% include multitile.html data=my_tiles size="150" %}
 
 Mac's Car is a high-speed, flight-capable vehicle in a metallic viridian green finish, built by MacLean. It has a top speed of 365 km/h. Three people can fit inside the trapezoidal cockpit located at the front. Exposed twin turbojet engines are mounted behind the cockpit, featuring integrated exhaust nozzles. To transform into flight mode, the main wings deploy and the vertical stabilizer shifts rearward; simultaneously, the front wheels slide upward toward the center to retract, while the rear wheels rotate upward and backward around their root axle. During flight, it often operates at relatively low altitudes. Its coloring, engine appearance, landing gear configuration, and retraction mechanism have led to comparisons with a grasshopper.
 -  Maximum Speed
@@ -320,7 +355,15 @@ Mac's Car is a high-speed, flight-capable vehicle in a metallic viridian green f
 
 #### Military vehicles
 ##### U-59 Wildcat Armored Car
+{% capture my_tiles %}
+
+{% endcapture %}
+{% include multitile.html data=my_tiles size="150" %}
 ##### U-87 Stronger Hi-speed Armored Car
+{% capture my_tiles %}
+
+{% endcapture %}
+{% include multitile.html data=my_tiles size="150" %}
 
 #### aircafts
 ##### military
