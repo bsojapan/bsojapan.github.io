@@ -74,7 +74,7 @@ When returning to the Space City, it performs a vertical landing from a horizont
 ### Main Vehicles
 #### Stingray(W.A.S.P.)
 {% capture my_tiles %}
-
+https://64.media.tumblr.com/d8c24b8a4303780dfb4743f3e1386cd8/0d65f3015ae6d5f7-ab/s540x810/7a40132c4dab7f697a00800d6f91f0dfb190a985.jpg|https://www.tumblr.com/webcateyes/821176326859915264?source=share
 {% endcapture %}
 {% include multitile.html data=my_tiles size="150" %}
 <details markdown="1">
@@ -96,7 +96,7 @@ A marine patrol vessel owned by the World Aquanaut Security Patrol (WASP). Opera
 
 #### Terror Fish(Titan)
 {% capture my_tiles %}
-
+https://64.media.tumblr.com/57147c54b76204cb7bd0e5d29747b22e/6f9c5501814dbcfd-a0/s540x810/086e888d57ee2538d4ad1f33df19dff6d4b1d5bd.jpg|https://www.tumblr.com/webcateyes/821176289989984256?source=share
 {% endcapture %}
 {% include multitile.html data=my_tiles size="150" %}
 <details markdown="1">
