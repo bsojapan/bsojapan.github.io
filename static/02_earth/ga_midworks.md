@@ -244,7 +244,10 @@ Constructed primarily from Fleetnium alloy and conventional marine materials, th
 
 ## JOE 90
 ### Overview
-
+<details markdown="1">
+  
+  <summary>contents</summary>
+  
 *Joe 90* chronicles the adventures of the McClaine father-and-son duo as they become involved in the operations of the World Intelligence Network (WIN).
 Professor Ian "Mac" McClaine, a computer expert, lives with his adopted nine-year-old son, Joe, and their housekeeper, Mrs. Ada Harris, following the death of his wife. They reside in a traditional cottage on the Dorset coast, where Mac develops inventions in a state-of-the-art underground laboratory.
 
@@ -255,10 +258,13 @@ Mac demonstrated the device to an old friend and WIN agent, Sam Loover. After Lo
 
 While some might point out potential compliance issues by modern standards, the series can be seen as the embodiment of a child's dream to play "Bond." Its creation was influenced by the social context of the time—specifically the popularity of the *007* film series in the UK and the massive appeal among children of the gadget-laden Aston Martin DB5 "Bond car."
 
-Within the *Joe 90* lore, the name refers to "Project File Number 90." However, the concept may have originated from the idea of ​​him being the 90th agent, following the pattern established by 007.
-
+Within the *Joe 90* lore, the name refers to "Project File Number 90." However, the concept may have originated from the idea of ​​him being the 90th agent, following the pattern established by 007. 
+</details>
+  
 ### Vehicles
 #### MAC's CAR 
+
+https://www.tumblr.com/webcateyes/821176165584797696
 
 Mac's Car is a high-speed, flight-capable vehicle in a metallic viridian green finish, built by MacLean. It has a top speed of 365 km/h. Three people can fit inside the trapezoidal cockpit located at the front. Exposed twin turbojet engines are mounted behind the cockpit, featuring integrated exhaust nozzles. To transform into flight mode, the main wings deploy and the vertical stabilizer shifts rearward; simultaneously, the front wheels slide upward toward the center to retract, while the rear wheels rotate upward and backward around their root axle. During flight, it often operates at relatively low altitudes. Its coloring, engine appearance, landing gear configuration, and retraction mechanism have led to comparisons with a grasshopper.
 -  Maximum Speed
