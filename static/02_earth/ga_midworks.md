@@ -360,7 +360,7 @@ Mac's Car is a high-speed, flight-capable vehicle in a metallic viridian green f
 #### Military vehicles
 ##### U-59 Wildcat Armored Car
 {% capture my_tiles %}
-
+https://64.media.tumblr.com/66098b874e88be9470f8f18267dd6eaf/9b7479d5512c233f-70/s2048x3072/7b2b70e4ae73cd1aa2a7a8379b93e56615a7c8dd.jpg|https://www.tumblr.com/webcateyes/821176130276065280/colonel-mcclaine-virsion?source=share
 {% endcapture %}
 {% include multitile.html data=my_tiles size="150" %}
 ##### U-87 Stronger Hi-speed Armored Car
