@@ -44,7 +44,7 @@ Following the TV series, a long-running comic strip (illustrated by artists such
 
 #### Fireball XL5
 {% capture my_tiles %}
-
+https://64.media.tumblr.com/6f91a4133a3bf66e8efc59dc7cae7e69/91b11d8204aa9c6e-55/s400x600/6ce06cf4db8b63d74b008036f93e30020504c1a1.jpg|https://64.media.tumblr.com/6f91a4133a3bf66e8efc59dc7cae7e69/91b11d8204aa9c6e-55/s1280x1920/592a9f0fcf1166d60dcf67c984f8dccab45df2bd.jpg
 {% endcapture %}
 {% include multitile.html data=my_tiles size="150" %}
 <details markdown="1">
