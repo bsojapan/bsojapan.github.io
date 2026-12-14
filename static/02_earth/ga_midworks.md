@@ -16,6 +16,9 @@ image_back: "https://64.media.tumblr.com/bc7638b4f6cd5f2adb79d4657716d9d3/e31580
 ## CAPTAIN SCARLET and The MISTERONS
 
 ### Overview
+<details markdown="1">
+  
+<summary>contents</summary>
 
 　The story centers on Spectrum, a secret defense organization led by Colonel White—a former Royal Navy officer with a background in the Secret Service—as they battle the Mysterons, an extraterrestrial enemy.
 
@@ -32,7 +35,7 @@ the dynamic presence of the Pursuit Vehicle, and the emergency ejection seats.
 
 The war depicted in *Captain Scarlet* seems to mirror the dynamics of modern warfare—particularly regarding the causes of hostilities, the logic used to justify subsequent retaliatory measures, and the way combat escalates through a cycle of reprisal. Both the Mysterons and Spectrum behave much like nations that justify war, ensuring that the conflict never truly ends. Although the series was set against the backdrop of the Cold War, the Andersons' storytelling resonates with contemporary international conflicts, vividly illustrating the folly of war.
 
-
+</details>
 
 ### Vehicles
 
