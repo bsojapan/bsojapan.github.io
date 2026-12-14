@@ -125,7 +125,7 @@ Air inflators within the landing skids allow for flexible, stable landings on bo
 
 #### SPJ (SPECTRUM PASSENGER JET)
 {% capture my_tiles %}
-
+https://64.media.tumblr.com/18c13ca89132a11b828df7355653e210/3c24533be8c5f201-7b/s1280x1920/d665767d6c14814caf5f0eb971480a7b83b0dff4.jpg|https://www.tumblr.com/webcateyes/821178115967582208?source=share
 {% endcapture %}
 {% include multitile.html data=my_tiles size="150" %}
 <details markdown="1">
