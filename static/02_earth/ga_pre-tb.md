@@ -19,6 +19,10 @@ This is the first of Gerry Anderson's landmark sci-fi series.Professor Rudolph P
   
 ### Vehicles
 #### Supercar
+{% capture my_tiles %}
+
+{% endcapture %}
+{% include multitile.html data=my_tiles size="150" %}
 
 ## FIREBALL XL-5
 ### Overview
@@ -39,6 +43,10 @@ Following the TV series, a long-running comic strip (illustrated by artists such
 ### Vehicle
 
 #### Fireball XL5
+{% capture my_tiles %}
+
+{% endcapture %}
+{% include multitile.html data=my_tiles size="150" %}
 <details markdown="1">
   
   <summary>contents</summary>
@@ -55,7 +63,6 @@ When returning to the Space City, it performs a vertical landing from a horizont
 
 ## STINGRAY
 
-
 ### Outline
 <details markdown="1">
   
@@ -66,6 +73,10 @@ When returning to the Space City, it performs a vertical landing from a horizont
 
 ### Main Vehicles
 #### Stingray(W.A.S.P.)
+{% capture my_tiles %}
+
+{% endcapture %}
+{% include multitile.html data=my_tiles size="150" %}
 <details markdown="1">
   
   <summary>contents</summary>
@@ -84,6 +95,10 @@ A marine patrol vessel owned by the World Aquanaut Security Patrol (WASP). Opera
 </details>
 
 #### Terror Fish(Titan)
+{% capture my_tiles %}
+
+{% endcapture %}
+{% include multitile.html data=my_tiles size="150" %}
 <details markdown="1">
   
   <summary>contents</summary>
