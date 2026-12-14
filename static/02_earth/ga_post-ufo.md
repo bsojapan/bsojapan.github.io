@@ -240,7 +240,7 @@ Stingray was established by the .
 ### Vehicles
 #### イーグル宇宙船  Eagle Transporter 
 {% capture my_tiles %}
-
+https://64.media.tumblr.com/523572f3ffebe942b671056700456630/560ef9c13bc3df69-74/s540x810/ff712fb32c6c54f44daa912e1d928d65240e48b3.jpg|https://www.tumblr.com/webcateyes/821185443178610688?source=share
 {% endcapture %}
 {% include multitile.html data=my_tiles size="150" %}
 <details markdown="1">
@@ -288,7 +288,7 @@ Stingray was established by the .
 {% endcapture %}
 {% include multitile.html data=my_tiles size="150" %}
 <details markdown="1">
-  
+https://64.media.tumblr.com/08c14abf0b46d4c12af728c9c4839d1c/91b11d8204aa9c6e-36/s400x600/4526804be99df1122589736ff67248f48b5cbc2c.jpg|https://www.tumblr.com/webcateyes/821185563945222144?source=share
 <summary>contents</summary>
 
 　イーグル宇宙船にポッドを換装して，
@@ -303,7 +303,7 @@ Stingray was established by the .
 
 #### ホーク  HAWK Mk IX
 {% capture my_tiles %}
-
+https://64.media.tumblr.com/925f0eb690bed60ed351ce35bb59b23b/ecaf8968ec4c50bf-be/s1280x1920/e0174692b5b2e910b9765fa91aa68507fa9fd56e.jpg|https://www.tumblr.com/webcateyes/821185690389839872?source=share
 {% endcapture %}
 {% include multitile.html data=my_tiles size="150" %}
 <details markdown="1">
