@@ -172,7 +172,6 @@ UFOが防衛網を突破して地上に降下・不時着した場合に出動�
 
 Stingray was established by the .
 
-
 　『 謎の円盤 UFO 』の続編．
 ムーンベース・アルファは，
 雨の海の近くのプラトンクレーター
@@ -196,23 +195,20 @@ Stingray was established by the .
 タイムワープやスペースワープをともない宇宙の彼方へと漂い始める．
 アルファ基地のクルーの宇宙サバイバルの始まりだった．
 
-<br>
 ジェリー･アンダーソンの人間によるSF作品の二作目．
 ２シーズン分製作され，日本でも 1977年,81年 に放映された。
-<br>
-</p>
 </details>
 
+## Vehicles
+### イーグル宇宙船  Eagle Transporter 
+{% capture my_tiles %}
 
-<!-- ============================================= -->
-<p class="coment2">
-<div class="blue1">イーグル宇宙船  Eagle Transporter </div><br>
-<a href="p-eagle-01.jpg" width="180" hight="120" alt="イーグル宇宙船  Eagle Tranceporter" title="イーグル宇宙船  Eagle Transporter"target="_newwindow">
-<img src="p-eagle-01s.JPG" align="left">
-</a>
-<a href="p-eagle-02.JPG" width="180" hight="120" alt="イーグル宇宙船  Eagle Transporter" title="イーグル宇宙船  Eagle Transporter"target="_newwindow">
-<img src="p-eagle-02s.JPG" align="right">
-</a>
+{% endcapture %}
+{% include multitile.html data=my_tiles size="150" %}
+<details markdown="1">
+  
+<summary>contents</summary>
+
 　イーグル宇宙船は国際月資源管理会議の公式惑星間宇宙船のひとつで，
 地球からと月で調達した資材でムーンベースアルファにおいて製造された汎用宇宙船．
 全長76ft(23.2m)、幅30ft(9.1m)，高さ14ft(4.3m)、総重量238t.
@@ -244,50 +240,19 @@ Stingray was established by the .
 12の運送イーグル、26の偵察イーグルおよび2機の救助イーグルフリートを保有し，
 技術スタッフによって常に飛行可能状態に保たれ，
 必要に応じて修理，製造も行う．
+</details>
 
-<br>
-<br clear="right">
-<br clear="left">
-</p>
-<p align="center">
-<a href="p-eagle-03.jpg" width="160" hight="120" alt="" title=""target="_newwindow">
-[another view 1]
-</a>
-<a href="p-eagle-04.jpg" width="160" hight="120" alt="" title=""target="_newwindow">
-[another view 2]
-</a>
-<a href="p-eagle-05.jpg" width="160" hight="120" alt="" title=""target="_newwindow">
-[another view 3]
-</a>
-<a href="p-eagle-06.jpg" width="160" hight="120" alt="" title=""target="_newwindow">
-[another view 4]
-</a>
-<br>
-<a href="p-r-eagle_11l.JPG" width="160" hight="120" alt="" title=""target="_newwindow">
-[another view A]
-</a>
-<a href="p-r-eagle_15l.JPG" width="160" hight="120" alt="" title=""target="_newwindow">
-[another view B]
-</a>
-<a href="p-r-eagle_12l.JPG" width="160" hight="120" alt="" title=""target="_newwindow">
-[another view C]
-</a>
-<a href="p-r-eagle_13l.JPG" width="160" hight="120" alt="" title=""target="_newwindow">
-[another view D]
-</a>
-<a href="p-r-eagle_14l.JPG" width="160" hight="120" alt="" title=""target="_newwindow">
-[another view E]
-</a>
-</p>
-<!-- ============================================= -->
-<p class="coment2">
-<div class="blue1">イーグル宇宙船  Rescue Eagle </div><br>
-<a href="p-r-eagle_02l.JPG" width="180" hight="120" alt="イーグル宇宙船   Rescue Eagle " title="イーグル宇宙船   Rescue Eagle "target="_newwindow">
-<img src="p-r-eagle_02s.JPG" align="right">
-</a>
-<a href="p-r-eagle_04l.JPG" width="180" hight="120" alt="イーグル宇宙船   Rescue Eagle " title="イーグル宇宙船   Rescue Eagle "target="_newwindow">
-<img src="p-r-eagle_04s.JPG" align="left">
-</a>
+
+
+### イーグル宇宙船  Rescue Eagle 
+{% capture my_tiles %}
+
+{% endcapture %}
+{% include multitile.html data=my_tiles size="150" %}
+<details markdown="1">
+  
+<summary>contents</summary>
+
 　イーグル宇宙船にポッドを換装して，
 救助ポッドを装着したもの．
 救助ポッドは外部上の赤いラインで識別できる特別タイプの乗客ポッド．
@@ -296,31 +261,17 @@ Stingray was established by the .
 通常，医寮スタッフが乗り込み，
 可動式ベッド、
 患者モニターユニットおよび現場外科治療のための設備を装備している．
-<br>
-<br clear="right">
-<br clear="left">
-</p>
-<p align="center">
-<a href="p-r-eagle_01l.JPG" width="160" hight="120" alt="" title=""target="_newwindow">
-[another view 1]
-</a>
-<a href="p-r-eagle_03l.JPG" width="160" hight="120" alt="" title=""target="_newwindow">
-[another view 2]
-</a>
-<a href="p-r-eagle_05l.JPG" width="160" hight="120" alt="" title=""target="_newwindow">
-[another view 3]
-</a>
-</p>
+</details>
 
-<!-- ============================================= -->
-<p class="coment2">
-<div class="blue1">ホーク  HAWK Mk IX</div><br>
-<a href="p-hawk01.JPG" width="160" hight="120" alt="" title="ホーク  Hauk MK-IK"target="_newwindow">
-<img src="p-hawk01s.JPG" align="right">
-</a>
-<a href="p-hawk02.JPG" width="160" hight="120" alt="" title="ホーク  Hauk MK-IK"target="_newwindow">
-<img src="p-hawk02s.JPG" align="left">
-</a>
+### ホーク  HAWK Mk IX
+{% capture my_tiles %}
+
+{% endcapture %}
+{% include multitile.html data=my_tiles size="150" %}
+<details markdown="1">
+  
+<summary>contents</summary>
+
 　ドラマ中ひとつのエピソード(WAR GAMES)に出てきたゲストメカ．
 エピソード中では，
 ムーンベースアルファのイーグル編隊を壊滅させ，
@@ -348,25 +299,34 @@ Stingray was established by the .
 原型モデルでは，
 BOXおよびパイロン前縁に発射口のようなものが見られ，
 従来型レーザー兵器が装備されていたとも考えられる．
-<br clear="right">
-<p align="center">
-<a href="p-hawk03.JPG" width="160" hight="120" alt="" title=""target="_newwindow">
-[another view 1]
-</a>
-</p>
-<!-- ============================================= -->
-<p class="coment2">
-<div class="blue1">ムーンバギー  Moon Buggy</div><br>
-　６輪月面車．25台を配備．
+</details>
+
+### ムーンバギー  Moon Buggy
+{% capture my_tiles %}
+
+{% endcapture %}
+{% include multitile.html data=my_tiles size="150" %}
+<details markdown="1">
+  
+<summary>contents</summary>
+
+６輪月面車．25台を配備．
 最新の再利用燃料で駆動する．
 どのような悪路でも充分走行可能なサスペンションを装備．
-<br clear="right">
-</p>
+</details>
 
-<!-- ============================================= -->
-<!-- ============================================= -->
 
 ### Main Vehicles
+{% capture my_tiles %}
+
+{% endcapture %}
+{% include multitile.html data=my_tiles size="150" %}
+<details markdown="1">
+  
+<summary>contents</summary>
+
+</details>
+
 #### *****
 
 ## Terahawk
