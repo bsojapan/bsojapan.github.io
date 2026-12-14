@@ -7,17 +7,25 @@ image_back: "https://64.media.tumblr.com/bc7638b4f6cd5f2adb79d4657716d9d3/e31580
 ## SUPERCAR
 ### Overview
 
-This is the first of Gerry Anderson's landmark sci-fi series.
+<details markdown="1">
+  
+  <summary>contents</summary>
+  
+  This is the first of Gerry Anderson's landmark sci-fi series.
 
 
 This is the first of Gerry Anderson's landmark sci-fi series.Professor Rudolph Popkiss and his assistant, Dr. Horatio Beaker, develop the "Supercar"—a vertical take-off and landing (VTOL) vehicle piloted by Mike Mercury—at their secret facility in the Nevada desert, known as Black Rock Laboratory. During the vehicle's maiden test flight, a young boy named Jimmy Gibson—who was aboard a plane piloted by his older brother—crashes into the ocean and sends out a distress signal amidst the dense fog. Rescued by the "Supercar Team", Jimmy joins the group alongside his chimpanzee companion, Mitch. Together, they embark on adventures involving rescue missions and investigations, all while thwarting the various schemes of the notorious Master Spy and his henchman, Zarin, who seek to capture the Supercar. The series spans 39 episodes.
-
+  </details>
+  
 ### Vehicles
 #### Supercar
 
 ## FIREBALL XL-5
 ### Overview
-
+<details markdown="1">
+  
+  <summary>contents</summary>
+  
 Set in the year 2062, this series chronicles the missions of the *Fireball XL5*, an Earth spacecraft belonging to the World Space Patrol.
 The ship is commanded by Colonel Steve Zodiac, and the crew includes Professor Matthew Matic (navigator and engineer), the captivating Dr. Venus, and the robot co-pilot, Robert. Venus's pet, Zoonie the Lazoon, also occasionally joins them on their adventures.
 
@@ -27,11 +35,14 @@ In the course of their adventures across the cosmos, the crew of the *Fireball X
 
 Produced using the "Supermarionation" technique, this was the final black-and-white series in the franchise, consisting of thirty-nine 30-minute episodes.
 Following the TV series, a long-running comic strip (illustrated by artists such as Mike Noble) was produced.
-
+</details>
 ### Vehicle
 
 #### Fireball XL5
-
+<details markdown="1">
+  
+  <summary>contents</summary>
+  
 It belongs to a class of "super-sized" or "experimental long-range" spacecraft developed by the World Space Patrol; the name reflects the immense power of its launch.
 
 The XL5 patrols Sector 25 of known interstellar space and is one of at least 30 ships in the "Fireball XL" fleet (with the XL30 having been confirmed, the number appears to serve as an identifier).
@@ -40,17 +51,25 @@ The Fireball XL class is equipped with a "gravity activator" to generate artific
 Upon takeoff from the Space City, the craft accelerates along a launch rail approximately 1.6 km (1 mile) long while mounted on a trolley; the rail terminates in a 40-degree incline. Upon arrival at an alien world, the main section typically remains in orbit while Fireball Junior descends to the surface.
 The XL5 carries out deep-space patrol missions lasting three months. Between missions, it remains on standby at Space City.
 When returning to the Space City, it performs a vertical landing from a horizontal attitude using thrusters mounted on the underside of the hull.
-
+</details>
 
 ## STINGRAY
 
 
 ### Outline
-Stingray was established by the .
+<details markdown="1">
+  
+  <summary>contents</summary>
+  
+  Stingray was established by the .
+</details>
 
 ### Main Vehicles
 #### Stingray(W.A.S.P.)
-
+<details markdown="1">
+  
+  <summary>contents</summary>
+  
 A marine patrol vessel owned by the World Aquanaut Security Patrol (WASP). Operated by a two-person crew, the craft is also equipped with space and sleeping quarters for guests. Following the construction of a prototype, the *Stingray* was developed by WASP over a period of 20 years. It carries 16 Stingray missiles and is equipped with a digital weather database, a surface video-scan periscope, and a personal mobility unit for exploration. The origin of the number "3" on the vertical fin is unclear.
 
 - specification
@@ -62,9 +81,13 @@ A marine patrol vessel owned by the World Aquanaut Security Patrol (WASP). Opera
   - Max depth: 40,000 feet
   - Engine: Dual Drumman Hydrojets
   - Ratemaster Turbine[N 1]
+</details>
 
 #### Terror Fish(Titan)
-
+<details markdown="1">
+  
+  <summary>contents</summary>
+  
 A general-purpose combat and reconnaissance submarine used by Titan, also known as the "Mechanical Fish." It is powered by a turbine engine that utilizes a chemical reaction between seawater and the biodegradable fuel "Grenanol" to drive two reversible main propulsion turbines. It is also equipped with ten attitude-control turbines and two auxiliary propulsion turbines. Its underwater speed is just over 90% that of the Stingray. The opening and closing jaw section serves as both an intake for seawater and a launch port for missiles.
 
 - specification
@@ -73,3 +96,4 @@ A general-purpose combat and reconnaissance submarine used by Titan, also known 
   - Displacement: 195 tons (surfaced), 232 tons (submerged)
   - Speed: 1,000 km/h (550 knots)
   - Range: 11,100 km (6,000 nautical miles)
+</details>
