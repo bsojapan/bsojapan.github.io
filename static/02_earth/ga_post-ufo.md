@@ -5,15 +5,6 @@ permalink: /static/02_earth/ga_post-ufo.html
 image_back: "https://64.media.tumblr.com/bc7638b4f6cd5f2adb79d4657716d9d3/e3158051a83db7e6-04/s1280x1920/820cd4f3a27246f8c18eeb475f3b6fad1d2273da.jpg"
 ---
 ## UFO
-{% capture my_tiles %}
-https://64.media.tumblr.com/1bf8852c1e7138f10be206b62759fce8/a974654b4d7210d0-03/s540x810/c6b027b7112a6b593281791a49317a133e1de0dd.jpg|https://www.tumblr.com/webcateyes/781630494595072000?source=share
-{% endcapture %}
-{% include multitile.html data=my_tiles size="150" %}
-<details markdown="1">
-  
-<summary>contents</summary>
-
-</details>
 
 ### Overview
 {% capture my_tiles %}
@@ -28,6 +19,16 @@ https://64.media.tumblr.com/1bf8852c1e7138f10be206b62759fce8/a974654b4d7210d0-03
 
 ### Vehicles
 #### UFO
+{% capture my_tiles %}
+https://64.media.tumblr.com/1bf8852c1e7138f10be206b62759fce8/a974654b4d7210d0-03/s540x810/c6b027b7112a6b593281791a49317a133e1de0dd.jpg|https://www.tumblr.com/webcateyes/781630494595072000?source=share
+{% endcapture %}
+{% include multitile.html data=my_tiles size="150" %}
+<details markdown="1">
+  
+<summary>contents</summary>
+
+</details>
+
 #### S.I.D.
 {% capture my_tiles %}
 https://64.media.tumblr.com/b4802ecf7b88298d2b133c04407b2f37/928e0ab8f75396fc-bb/s540x810/132c2a1ab104ff631af5d81a5c615f51ad392862.jpg|https://www.tumblr.com/webcateyes/821184520502067200?source=share
