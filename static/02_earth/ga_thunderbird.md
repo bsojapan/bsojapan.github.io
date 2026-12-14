@@ -118,7 +118,16 @@ A space station that supports disaster response and rescue operations. John is s
 
 #### Penelope (FAB-1)
 
+{% capture my_tiles %}
+
+{% endcapture %}
+{% include multitile.html data=my_tiles size="150" %}
+<details markdown="1">
+  
+<summary>contents</summary>
+
 A three-axle, six-wheeled Rolls-Royce owned by Lady Penelope, a former British intelligence agent. She currently serves as an IR agent responsible for intelligence gathering. The vehicle is driven by her butler, Parker—a character who, despite his bumbling nature, often takes surprisingly bold actions. ...sometimes even blowing enemies to smithereens with the missiles and other weaponry mounted on the *Penelope*...
+</details>
 
 ### Pod Vehocles
 #### High-Speed ​​Elevator Cars
