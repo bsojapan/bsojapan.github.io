@@ -191,7 +191,7 @@ It is also equipped with an emergency ejection seat that allows the occupant to 
 
 #### M.S.V. Maximum Security Vehicle
 {% capture my_tiles %}
-
+https://64.media.tumblr.com/c7c5be55c1fb0fb1103fa163d4dffc77/67512b162c950591-d5/s540x810/e33b4856cac00c6a6d2757c07167ba9810f7afea.jpg|https://www.tumblr.com/webcateyes/821177906490408960?source=share
 {% endcapture %}
 {% include multitile.html data=my_tiles size="150" %}
 <details markdown="1">
@@ -212,7 +212,7 @@ In the series, it was deployed to protect the President and other dignitaries fr
 
 #### SPC / SSC（Spectrum Patrol Car / Saloon Car
 {% capture my_tiles %}
-
+https://64.media.tumblr.com/88613508365aafbdb4484718030da082/10c28aaf572ec32a-34/s1280x1920/1ddaba37e49fdce85b5e2d69b2a9993500501988.jpg|https://www.tumblr.com/webcateyes/821180569740263424?source=share
 {% endcapture %}
 {% include multitile.html data=my_tiles size="150" %}
 
