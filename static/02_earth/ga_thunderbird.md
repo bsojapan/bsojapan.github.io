@@ -53,7 +53,7 @@ An ultra-high-speed rocket craft that spearheads rescue operations. It launches 
 
 #### Thunderbird 2
 {% capture my_tiles %}
-
+https://64.media.tumblr.com/b6750f87800f078b2617e39e855824e0/06290fd1eb3b1db0-66/s540x810/721ec2f92aeda170014e923e60ef57609851be8e.jpg|https://www.tumblr.com/webcateyes/821121879919181824?source=share
 {% endcapture %}
 {% include multitile.html data=my_tiles size="150" %}
 <details markdown="1">
@@ -65,7 +65,7 @@ A massive transport aircraft that serves as the hub of rescue operations. It dep
 
 #### Thunderbird 3
 {% capture my_tiles %}
-
+https://64.media.tumblr.com/935db5eaca170351efc1ed5fc59a8bb0/3c6d923a85d27df6-46/s500x750/9df7332074ac94461ce3b1cc3dd0611d7302a5b4.jpg|https://www.tumblr.com/webcateyes/821121986040365056?source=share
 {% endcapture %}
 {% include multitile.html data=my_tiles size="150" %}
 <details markdown="1">
@@ -106,8 +106,8 @@ It typically deploys housed within Pod 2 of Thunderbird 2. Among the Thunderbird
 
 #### Thunderbird 5
 {% capture my_tiles %}
-
-{% endcapture %}
+https://64.media.tumblr.com/90c493f9dc99724a953c8a642e7e30ae/d24040b7dad00d3e-37/s540x810/796d3f91f90de2dfa09af6f2ea682f93b1663510.jpg|
+{% endcapture %}https://www.tumblr.com/webcateyes/821122221033619456?source=share
 {% include multitile.html data=my_tiles size="150" %}
 <details markdown="1">
   
@@ -132,7 +132,7 @@ A three-axle, six-wheeled Rolls-Royce owned by Lady Penelope, a former British i
 ### Pod Vehocles
 #### High-Speed ​​Elevator Cars
 {% capture my_tiles %}
-
+https://64.media.tumblr.com/093625152a06cbd14fe8dd1227279f24/6a3f26139870d39f-2d/s540x810/0bdc52161eb152883607c277db7f1c1b963362a9.jpg|https://www.tumblr.com/webcateyes/821122340570218496?source=share
 {% endcapture %}
 {% include multitile.html data=my_tiles size="150" %}
 <details markdown="1">
@@ -145,7 +145,7 @@ In the first episode, they played a crucial role as a makeshift landing gear sys
 
 #### Recovery Vehicles (Magnetic Towing Vehicles)
 {% capture my_tiles %}
-
+https://64.media.tumblr.com/e414f412767081c0973ae5e1a676b9da/c9459cd81ce39df4-83/s540x810/ef27cb3a50b528367d90a0e5e3c05ad59d9c7814.jpg|https://www.tumblr.com/webcateyes/821175125765488640?source=share
 {% endcapture %}
 {% include multitile.html data=my_tiles size="150" %}
 <details markdown="1">
@@ -159,7 +159,7 @@ They appeared in the second episode when the military quadrupedal tank "Gong" fe
 
 #### The Mole (Jet Mole)
 {% capture my_tiles %}
-
+https://64.media.tumblr.com/99922070903360e4958b1a12dce4145d/c4efc97134082b6a-1d/s540x810/27d95150ea681753f9cc0ae1186e1fa2dc843908.jpg|https://www.tumblr.com/webcateyes/821174919508426752?source=share
 {% endcapture %}
 {% include multitile.html data=my_tiles size="150" %}
 <details markdown="1">
@@ -172,7 +172,7 @@ Mounted on a mobile platform, this vehicle burrows underground using a rotating 
 
 #### Firefly (Jet Bulldozer)
 {% capture my_tiles %}
-
+https://64.media.tumblr.com/654900d1dba0fdb0fb86d03551622455/720bf441cdf1d636-0a/s540x810/8b68ad0ac9aed5c269954a4c1d5cccb95bd8cfd5.jpg|https://www.tumblr.com/webcateyes/821122628874027009?source=share
 {% endcapture %}
 {% include multitile.html data=my_tiles size="150" %}
 <details markdown="1">
@@ -184,7 +184,7 @@ Used at sites of massive explosions, this vehicle clears away debris to facilita
 
 #### Iron Claw Tank
 {% capture my_tiles %}
-
+https://64.media.tumblr.com/86678c529fa31d8198deabf666652bcc/b1ea440a62150fa8-60/s1280x1920/d35392f0f57b224bc86179d70db05f1c070569b2.jpg|https://www.tumblr.com/webcateyes/821174985792143360?source=share
 {% endcapture %}
 {% include multitile.html data=my_tiles size="150" %}
 <details markdown="1">
@@ -199,7 +199,7 @@ When workers trapped in a coal mine were in danger of drowning due to an influx 
 
 Laser Cutter
 {% capture my_tiles %}
-
+https://64.media.tumblr.com/8f6b243c292be6077c8009ebcbe16003/b1ea440a62150fa8-1c/s540x810/cec8bee4005956d0bac0207853d90045de98fc6d.jpg|https://www.tumblr.com/webcateyes/821174985792143360?source=share
 {% endcapture %}
 {% include multitile.html data=my_tiles size="150" %}
 <details markdown="1">
@@ -210,9 +210,20 @@ Melts through thick doors using a laser beam. It was used to rescue staff member
 </details>
 
 ### Other Vehicles
+#### Fireflash
+{% capture my_tiles %}
+https://64.media.tumblr.com/f44b87db2c68d88ab15c045a44279dbc/cb61f98396ff8d10-49/s540x810/315d2635675832e5306de9273041e662367a7ece.jpg|https://www.tumblr.com/webcateyes/821122520097914880?source=share
+{% endcapture %}
+{% include multitile.html data=my_tiles size="150" %}
+<details markdown="1">
+  
+<summary>contents</summary>
+
+</details>
+
 #### Jet Helicopter
 {% capture my_tiles %}
-
+https://64.media.tumblr.com/6ba19e319e89c009985097b0db5e8f30/34e06e17f3b732e5-69/s540x810/81eb0de30be616935d7e0fd7aa5219921a6d2ec5.jpg|https://www.tumblr.com/webcateyes/821174826600415232?source=share
 {% endcapture %}
 {% include multitile.html data=my_tiles size="150" %}
 <details markdown="1">
