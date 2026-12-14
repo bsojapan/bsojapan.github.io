@@ -166,11 +166,9 @@ They appeared in the second episode when the military quadrupedal tank "Gong" fe
   
 <summary>contents</summary>
 
+Mounted on a mobile platform, this vehicle burrows underground using a rotating drill, side-mounted tank treads, and rear-mounted jet engines. It is piloted by Scott or Virgil. It appears in episodes 2, 5, and 22.
 </details>
 
-
-Mounted on a mobile platform, this vehicle burrows underground using a rotating drill, side-mounted tank treads, and rear-mounted jet engines. It is piloted by Scott or Virgil. It appears in episodes 2, 5, and 22.
-[another view 1] [another view 2] [another view 3]
 
 #### Firefly (Jet Bulldozer)
 {% capture my_tiles %}
@@ -181,11 +179,8 @@ Mounted on a mobile platform, this vehicle burrows underground using a rotating 
   
 <summary>contents</summary>
 
-</details>
-
 Used at sites of massive explosions, this vehicle clears away debris to facilitate rescue operations. It destroys large pieces of rubble by firing "nitro-shells" from a launcher located in its nose. Incidentally, "Firefly" is also the name of a famous British tank. It appears in episode 10.
-[another view 1] [another view 2] [another view 3] [another view 4] [another view 5]
-
+</details>
 
 #### Iron Claw Tank
 {% capture my_tiles %}
@@ -196,9 +191,10 @@ Used at sites of massive explosions, this vehicle clears away debris to facilita
   
 <summary>contents</summary>
 
+When workers trapped in a coal mine were in danger of drowning due to an influx of groundwater, this vehicle cut a hole in the mine shaft to rescue them along with the rushing water. Featured in the story.
 </details>
 
-When workers trapped in a coal mine were in danger of drowning due to an influx of groundwater, this vehicle cut a hole in the mine shaft to rescue them along with the rushing water. Featured in the story.
+
 
 
 Laser Cutter
@@ -210,9 +206,8 @@ Laser Cutter
   
 <summary>contents</summary>
 
-</details>
-
 Melts through thick doors using a laser beam. It was used to rescue staff members trapped inside various storage facilities. Featured in the story.
+</details>
 
 ### Other Vehicles
 #### Jet Helicopter
@@ -224,10 +219,8 @@ Melts through thick doors using a laser beam. It was used to rescue staff member
   
 <summary>contents</summary>
 
-</details>
-
 Capable of vertical takeoff/landing and hovering by directing the thrust of its four jet engines downward. Featured in Episode 8.
-[another view 1] [another view 2] [another view 3]
+</details>
 
 ## Thunderbird (Movie, 2015)
 {% capture my_tiles %}
