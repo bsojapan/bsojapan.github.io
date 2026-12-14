@@ -199,8 +199,8 @@ Stingray was established by the .
 ２シーズン分製作され，日本でも 1977年,81年 に放映された。
 </details>
 
-## Vehicles
-### イーグル宇宙船  Eagle Transporter 
+### Vehicles
+#### イーグル宇宙船  Eagle Transporter 
 {% capture my_tiles %}
 
 {% endcapture %}
@@ -244,7 +244,7 @@ Stingray was established by the .
 
 
 
-### イーグル宇宙船  Rescue Eagle 
+#### イーグル宇宙船  Rescue Eagle 
 {% capture my_tiles %}
 
 {% endcapture %}
@@ -263,7 +263,7 @@ Stingray was established by the .
 患者モニターユニットおよび現場外科治療のための設備を装備している．
 </details>
 
-### ホーク  HAWK Mk IX
+#### ホーク  HAWK Mk IX
 {% capture my_tiles %}
 
 {% endcapture %}
@@ -301,7 +301,7 @@ BOXおよびパイロン前縁に発射口のようなものが見られ，
 従来型レーザー兵器が装備されていたとも考えられる．
 </details>
 
-### ムーンバギー  Moon Buggy
+#### ムーンバギー  Moon Buggy
 {% capture my_tiles %}
 
 {% endcapture %}
