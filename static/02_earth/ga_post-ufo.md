@@ -5,6 +5,16 @@ permalink: /static/02_earth/ga_post-ufo.html
 image_back: "https://64.media.tumblr.com/bc7638b4f6cd5f2adb79d4657716d9d3/e3158051a83db7e6-04/s1280x1920/820cd4f3a27246f8c18eeb475f3b6fad1d2273da.jpg"
 ---
 ## UFO
+{% capture my_tiles %}
+https://64.media.tumblr.com/1bf8852c1e7138f10be206b62759fce8/a974654b4d7210d0-03/s540x810/c6b027b7112a6b593281791a49317a133e1de0dd.jpg|https://www.tumblr.com/webcateyes/781630494595072000?source=share
+{% endcapture %}
+{% include multitile.html data=my_tiles size="150" %}
+<details markdown="1">
+  
+<summary>contents</summary>
+
+</details>
+
 ### Overview
 {% capture my_tiles %}
 
@@ -20,7 +30,7 @@ image_back: "https://64.media.tumblr.com/bc7638b4f6cd5f2adb79d4657716d9d3/e31580
 #### UFO
 #### S.I.D.
 {% capture my_tiles %}
-
+https://64.media.tumblr.com/b4802ecf7b88298d2b133c04407b2f37/928e0ab8f75396fc-bb/s540x810/132c2a1ab104ff631af5d81a5c615f51ad392862.jpg|https://www.tumblr.com/webcateyes/821184520502067200?source=share
 {% endcapture %}
 {% include multitile.html data=my_tiles size="150" %}
 <details markdown="1">
@@ -49,7 +59,7 @@ Space Intruder Detector：宇宙侵入者探知衛星）
 
 #### INTERSEPTOR
 {% capture my_tiles %}
-
+https://64.media.tumblr.com/1f0a31d716447c1f7395e3d19ba05830/a974654b4d7210d0-5b/s540x810/f37602c1d7265103099e3c2c9ccd85e4a4fb632d.jpg|https://www.tumblr.com/webcateyes/781630494595072000?source=share
 {% endcapture %}
 {% include multitile.html data=my_tiles size="150" %}
 <details markdown="1">
@@ -60,9 +70,9 @@ Space Intruder Detector：宇宙侵入者探知衛星）
 特徴： 機首に大型の核ミサイルを「1発だけ」搭載しているのが最大の特徴です。この1発でUFOを確実に爆破・消滅させる設計のため、機銃などの通常兵器は一切ありません（そのため、撃ち漏らすと後続の防衛ラインに委ねることになります）。推進力は液体燃料ロケットです。
 </details>
 
-#### RUNA SHUTTLE
+#### RUNA SHUTTLE & RUNA MODULE
 {% capture my_tiles %}
-
+https://64.media.tumblr.com/e03d84b14c72b6f69bd34840beb54d2c/a974654b4d7210d0-12/s1280x1920/b1b3b505ec8c34e5e647587f740f6b619d185da0.jpg|https://www.tumblr.com/webcateyes/781630494595072000?source=share
 {% endcapture %}
 {% include multitile.html data=my_tiles size="150" %}
 <details markdown="1">
@@ -77,9 +87,10 @@ Space Intruder Detector：宇宙侵入者探知衛星）
 #### SKY 1
 </details>
 
-#### SKY DIVER
+#### SKY DIVER & Sky-1
 {% capture my_tiles %}
-
+https://64.media.tumblr.com/bc5e309453da763622ee1b24c9a026a4/a974654b4d7210d0-9e/s1280x1920/c57e1ccc2751e7c97e0af17080c054ade4d220f3.jpg|https://www.tumblr.com/webcateyes/781630494595072000?source=share
+https://64.media.tumblr.com/cc7666aa51a3c5300b604866f6dde3e4/0540fb3c552e9cb2-b5/s540x810/de5fbbc38195a70830a9d778cc68b6652ebc05b1.jpg|https://www.tumblr.com/webcateyes/821184837976211457?source=share
 {% endcapture %}
 {% include multitile.html data=my_tiles size="150" %}
 <details markdown="1">
@@ -93,7 +104,7 @@ Space Intruder Detector：宇宙侵入者探知衛星）
 
 #### SHADO MOBILE
 {% capture my_tiles %}
-
+https://64.media.tumblr.com/6da58f703f592e2d178d4b4a50e666e3/a974654b4d7210d0-bb/s540x810/4bef2e45ee4ce1813d793e40271ac34d27ad9ba3.jpg|https://www.tumblr.com/webcateyes/781630494595072000?source=share
 {% endcapture %}
 {% include multitile.html data=my_tiles size="150" %}
 <details markdown="1">
