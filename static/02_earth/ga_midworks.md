@@ -71,7 +71,7 @@ a small ski slope, table tennis, billiards, and more.
 
 #### Angel Interceptor
 {% capture my_tiles %}
-
+https://64.media.tumblr.com/bd9e8a61c0ab7fe3769401e89f7d42b0/6563b108363cb105-8a/s540x810/bc3432646909f96ece57bb01e552c77b1b187912.jpg|https://www.tumblr.com/webcateyes/821177485262798848?source=share
 {% endcapture %}
 {% include multitile.html data=my_tiles size="150" %}
 <details markdown="1">
@@ -110,7 +110,7 @@ In terms of airframe design, it looks like an A-4 Skyhawk scaled up to the size 
 
 #### SPECTRUM HELIJET 
 {% capture my_tiles %}
-
+https://64.media.tumblr.com/6026488ecf9f82313908069a55ff4150/39bf810100c7c06d-e5/s540x810/63ee1d0334d845a37152a8660214b9aa091ce342.jpg|https://www.tumblr.com/webcateyes/821177805820887040?source=share
 {% endcapture %}
 {% include multitile.html data=my_tiles size="150" %}
 <details markdown="1">
@@ -163,7 +163,7 @@ Powered by twin turbojet engines and rocket motors. Features include a galley, r
 
 #### S.P.V (SPECTRUM PURSUIT VEHICLE)
 {% capture my_tiles %}
-
+https://64.media.tumblr.com/a733a5d9d0cae5d8952df295ef3f3808/ec6ec5cb111ef419-be/s540x810/b7785dac0a4a1a684a329fb103a8ec434f5abc99.jpg|https://www.tumblr.com/webcateyes/821178664178892800?source=share
 {% endcapture %}
 {% include multitile.html data=my_tiles size="150" %}
 <details markdown="1">
