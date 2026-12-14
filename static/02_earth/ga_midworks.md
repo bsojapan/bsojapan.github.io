@@ -319,7 +319,7 @@ Constructed primarily from Fleetnium alloy and conventional marine materials, th
 
 [Return to top](#index)
 
-
+n
 ## JOE 90
 ### Overview
 <details markdown="1">
@@ -342,16 +342,20 @@ Within the *Joe 90* lore, the name refers to "Project File Number 90." However, 
 ### Vehicles
 #### MAC's CAR 
 {% capture my_tiles %}
-https://www.tumblr.com/webcateyes/821176165584797696|https://www.tumblr.com/webcateyes/821176165584797696?source=share
+https://64.media.tumblr.com/a07fdd965b4477b112bd1b061b085fd5/8556d406c6591f4d-ba/s2048x3072/1eb6e2e802d61a471456eaf7b58d312275015c50.jpg|https://www.tumblr.com/webcateyes/821176165584797696?source=share
 {% endcapture %}
 {% include multitile.html data=my_tiles size="150" %}
-
+<details markdown="1">
+  
+  <summary>contents</summary>
+  
 Mac's Car is a high-speed, flight-capable vehicle in a metallic viridian green finish, built by MacLean. It has a top speed of 365 km/h. Three people can fit inside the trapezoidal cockpit located at the front. Exposed twin turbojet engines are mounted behind the cockpit, featuring integrated exhaust nozzles. To transform into flight mode, the main wings deploy and the vertical stabilizer shifts rearward; simultaneously, the front wheels slide upward toward the center to retract, while the rear wheels rotate upward and backward around their root axle. During flight, it often operates at relatively low altitudes. Its coloring, engine appearance, landing gear configuration, and retraction mechanism have led to comparisons with a grasshopper.
 -  Maximum Speed
    -  Air: approx. 480 km/h (300 mph)
    -  Land: approx. 320 km/h (200 mph)
    -  Sea: approx. 130 km/h (70 knots, approx. 80 mph)
    -  Fuel Economy: Approx. 8.5 km/L (20 miles per gallon)
+</details>
 
 #### Military vehicles
 ##### U-59 Wildcat Armored Car
