@@ -1,7 +1,7 @@
 ---
 layout: contents
 title: "UNITED STATS OF AMERICA"
-permalink: /static/03_sky/us.html
+permalink: /static/03_sky/usa.html
 image_back: "/assets/images/p_wall_univers.jpg"
 ---
 
