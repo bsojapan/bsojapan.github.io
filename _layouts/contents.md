@@ -4,6 +4,8 @@
 <html lang="{{ page.lang | default: 'en' }}">
 <head>
   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  
   <title>{{ page.title }} | Blue Sky and Oceans -- 1/144 or smaller scale vehicle models</title>
   {% include googlefont.html %}
   <link rel="stylesheet" href="{{ '/assets/css/style_contents.css' | relative_url }}">
