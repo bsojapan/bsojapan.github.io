@@ -5,7 +5,9 @@ permalink: /static/04_land/
 image_back: "/assets/images/p_wall_ground.jpg"
 ---
 
-INDEX<details markdown="1">
+INDEX
+
+<details markdown="1">
   
   <summary>index</summary>
 
@@ -54,6 +56,7 @@ INDEX<details markdown="1">
     - Type 60 Self-propelled 106 mm Recoilless Gun  (60SPRR)
     - Type 87 self-propelled anti-aircraft gun (87AW)
     - Type 61 tank (61TK)</details>
+</details>
 
 <details markdown="1">
   
