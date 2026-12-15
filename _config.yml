@@ -4,7 +4,7 @@ url: "https://bsojapan.github.io"
 permalink: /blog0/:year/:month/:day/:title.html
 
 # plugins: の代わりに、古い互換性を持たせる書き方にしてみる
-gems:
+plugins:
   - jekyll-sitemap
 contents_subtitle_i: " -- Index"
 contents_subtitle_c: " -- Vehicles Overview"
