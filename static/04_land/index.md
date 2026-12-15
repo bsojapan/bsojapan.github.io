@@ -74,6 +74,7 @@ Kellogg's cereal was first launched in Japan in 1963, and it seems the promotion
 The most classic promotional item from a Japanese manufacturer is the familiar caramel candy, known as "Glico's freebies."
 That's right, it's the Glico illuminated sign in Dotonbori, Osaka, famous as one of Japan's icons. It started with picture cards in 1922.
 - [55億個のおもちゃに宿る、創意工夫の精神(The spirit of ingenuity resides in 5.5 billion toys.)](https://www.glico.com/jp/health/contents/omocha/)
+- [あの頃のグリコサインがジオラマに！(The Glico sign from back then is now a diorama!)](https://www.glico.com/jp/health/contents/tokubetsuten/)
 
 Time passe, and in 2002, Takara and Kaiyodo planned and sold "World Tank Museum," a candy toy series consisting of 1/144 scale painted tank models with a small amount of ramune candy attached. The aim was to utilize the candy distribution route rather than the plastic model kit distribution route.
 In 2004, they similarly released the 1/200 F-15 / F-4 series "World Wings Museum," but it was short-lived.
