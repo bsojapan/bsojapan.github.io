@@ -2,7 +2,7 @@
 ---
 
 <!DOCTYPE html>
-<html lang="ja">
+<html lang="{{ page.lang | default: 'en' }}">
 <head>
   <meta charset="UTF-8">
   <title>{{ page.title }} | Blue Sky and Oceans -- 1/144 or smaller scale vehicle models</title>
