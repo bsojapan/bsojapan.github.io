@@ -1,7 +1,7 @@
 ---
 layout: contents
 title: "Countries in Europe"
-permalink: /static/03_sky/eut.html
+permalink: /static/03_sky/eur.html
 image_back: "/assets/images/p_wall_univers.jpg"
 ---
 
