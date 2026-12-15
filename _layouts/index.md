@@ -9,10 +9,6 @@
   <!-- 🟢 Jekyll 4推奨：relative_url フィルターを使う -->
     <link rel="stylesheet" href="{{ '/assets/css/style_contents.css' | relative_url }}">
   {% include googletag.html %}
-
-{% include head.html %}
-
-
 </head>
 
 <body>
