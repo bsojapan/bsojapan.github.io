@@ -75,9 +75,9 @@ The most classic promotional item from a Japanese manufacturer is the familiar c
 That's right, it's the Glico illuminated sign in Dotonbori, Osaka, famous as one of Japan's icons. It started with picture cards in 1922.
 - [55億個のおもちゃに宿る、創意工夫の精神(The spirit of ingenuity resides in 5.5 billion toys.)](https://www.glico.com/jp/health/contents/omocha/)
 
-Time passe, and in 2002, Takara and Kaiyodo planned and sold "World Tank Museum," a candy toy series consisting of 1/144 scale tank models with a small amount of ramune candy attached. The aim was to utilize the candy distribution route rather than the plastic model kit distribution route.
+Time passe, and in 2002, Takara and Kaiyodo planned and sold "World Tank Museum," a candy toy series consisting of 1/144 scale painted tank models with a small amount of ramune candy attached. The aim was to utilize the candy distribution route rather than the plastic model kit distribution route.
 In 2004, they similarly released the 1/200 F-15 / F-4 series "World Wings Museum," but it was short-lived.
-Eventually, the 1/144 scale small military aircraft series was established, primarily by CafeReo, and later by F-toys Confect, which had separated from Furuta Confectionery. Nowadays, even without candy, this series of small models is classified as "shokugan" (candy toys). Perhaps a major factor is that we've accumulated a certain amount of mold stock.
+Eventually, the 1/144 scale small military aircraft series was established, primarily by CafeReo, and later by F-toys Confect, which had separated from Furuta Confectionery. Nowadays, even without candy, this series of small painted models is classified as "shokugan" (candy toys). Perhaps a major factor is that we've accumulated a certain amount of mold stock.
 
 Takara planning, Kaiyodo production “World Tank Museum Series 01” (2002.7.), “Series 02” (2002.8.), “Series 03” (2003.1.), “Series 09” (2006.4), F-toys Confect planning “ World Tank Museum Kit” (1-6, 2013-2021), Doyusha “Micro Armor” series (manufactured by dragon model). The scale is 1/144.
 
