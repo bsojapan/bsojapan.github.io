@@ -11,9 +11,7 @@
 
 {% include head.html %}
 
-<title>
-  {{ page.title }} | Blue Sky and Oceans -- 1/144 or smaller scale vehicle models 
-</title>
+
 </head>
 
 <body>
