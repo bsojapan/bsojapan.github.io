@@ -59,7 +59,7 @@ INDEX
 </details>
 
 ## Outline
-### 日本における小さい大きさの模型のブームの一つの起源
+### One of the origins of the small-scale model boom in Japan
 <details markdown="1">
   
   <summary>contents</summary>
