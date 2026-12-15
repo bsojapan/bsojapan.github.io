@@ -6,7 +6,7 @@
   {% include googlefont.html %}
   <link rel="stylesheet" href="{{ '/assets/css/style_contents.css' | relative_url }}">
   {% include googletag.html %}
-  <meta name="description" content="{{ page.description | default: site.description | escape }}">
+
   {% include head.html %}
 </head>
 <body>
