@@ -1,6 +1,6 @@
 ---
 layout: index
-title: "Site top for Blue Sky and Oceans"
+title: "1/144 Scale Model Gallery"
 image_back: "https://bsojapan.github.io/assets/images/p_wall_sky.jpg"
 ---
 
