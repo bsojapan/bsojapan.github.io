@@ -8,6 +8,8 @@ gems:
   - jekyll-sitemap
 contents_subtitle_i: " -- Index"
 contents_subtitle_c: " -- Vehicles Overview"
+description: 'A gallery of Japanese "shokugan" (candy toys): pre-painted scale models around 1/144 or smaller, sold alongside confectionery.'
+<meta name="description" content="{{ page.description | default: site.description | escape }}">
 markdown: kramdown
 kramdown:
   input: GFM
