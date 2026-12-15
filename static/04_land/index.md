@@ -64,7 +64,7 @@ INDEX
 
 A free gift included with Kellogg's cereal.
 
-Kellogg's cereal, which was at its peak in the 1950s and 1960s, is said to have originated with a children's book from 1909.
+The toys of Kellogg's cereal, which was at its peak in the 1950s and 1960s, is said to have originated with a children's book from 1909.
 
 - [THE HISTORY OF TOYS IN AMERICAN KIDS’ BREAKFAST CEREALS](https://wordsfrom.us/2024/06/toys-in-cereals/)
 - [Kellogg is putting toys back into some cereal boxes as a ‘Toy Story 5' tie-in](https://apnews.com/article/kellogg-toys-cereal-box-6502183e03fa51a9786a36c5dfb4a40f)
