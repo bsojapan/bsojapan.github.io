@@ -54,21 +54,21 @@ The lineage of Federation flagships and their respective classes include:
 Class: NX Class 
 Series: Star Trek: Enterprise
 
-- U.S.S. Enterprise NCC-1701 Class: Constitution Class 
+- U.S.S. Enterprise NCC-1701  Class: Constitution Class 
 Series: Star Trek: The Original Series & Strange New Worlds
 {% capture my_tiles %}
 https://64.media.tumblr.com/a22db75e6a399b58d834a3089e01128f/1427fe1bec18cbeb-8d/s640x960/27f4d02eee8b9ad1d2b0132bda9bd8b3f6b76606.jpg|https://www.tumblr.com/webcateyes/820582789814583296?source=share
 {% endcapture %}
 {% include multitile.html data=my_tiles size="150" %}
 
--  U.S.S. Enterprise NCC-1701 Refit  Class: Constitution Class Refit
+-  U.S.S. Enterprise NCC-1701   Class: Constitution Class Refit
 Series: Star Trek: The Motion Picture / Star Trek II 
   {% capture my_tiles %}
 
 {% endcapture %}
 {% include multitile.html data=my_tiles size="150" %}
 
--  U.S.S. Enterprise NCC-1701-A Refit  Class: Constitution Class Refit
+-  U.S.S. Enterprise NCC-1701-A  Class: Constitution Class Refit
 Series: Star Trek IV/ Star Trek V Class: Constitution Class (Refitted)
 Series: Star Trek: The Original Series Movies (II-VI)
 {% capture my_tiles %}
@@ -76,7 +76,7 @@ https://64.media.tumblr.com/85fa68fdd506a90d7f575b432ec7f4ab/075db8b0e262caee-bb
 {% endcapture %}
 {% include multitile.html data=my_tiles size="150" %}
 
--  U.S.S. Enterprise NCC-1701-B Class: Excelsior Class
+-  U.S.S. Enterprise NCC-1701-B  Class: Excelsior Class
 Series: Star Trek: Generations
 {% capture my_tiles %}
 https://64.media.tumblr.com/6a5a6fdc08cca1deac427d17c7632841/8028789864ec2721-f8/s540x810/57c0acb3878e6eb7c168faac96213329321f40e0.jpg|https://www.tumblr.com/webcateyes/820583514393149440/post-by-webcateyes-4-images?source=share
