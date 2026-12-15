@@ -3,15 +3,15 @@
 <!DOCTYPE html>
 <html lang="{{ page.lang | default: 'en' }}">
 <head>
-  <meta charset="UTF-8">
-  <title>{{ page.title }} | Blue Sky and Oceans -- 1/144 or smaller scale vehicle models</title>
   {% include googlefont.html %}
-  <link rel="stylesheet" href="{{ '/assets/css/style_contents.css' | relative_url }}">
+  <!-- 🟢 Jekyll 4推奨：relative_url フィルターを使う -->
+    <link rel="stylesheet" href="{{ '/assets/css/style_contents.css' | relative_url }}">
   {% include googletag.html %}
 </head>
 <body>
-
+  
 {% include header.html %}
+
 
 <main>
   <section>
