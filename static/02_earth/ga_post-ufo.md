@@ -298,11 +298,12 @@ https://64.media.tumblr.com/523572f3ffebe942b671056700456630/560ef9c13bc3df69-74
 #### イーグル宇宙船  Rescue Eagle 
 {% capture my_tiles %}
 https://64.media.tumblr.com/08c14abf0b46d4c12af728c9c4839d1c/91b11d8204aa9c6e-36/s400x600/4526804be99df1122589736ff67248f48b5cbc2c.jpg|https://www.tumblr.com/webcateyes/821185563945222144?source=share
-<summary>contents</summary>
 {% endcapture %}
 {% include multitile.html data=my_tiles size="150" %}
 <details markdown="1">
-
+  
+<summary>contents</summary>
+  
 　イーグル宇宙船にポッドを換装して，
 救助ポッドを装着したもの．
 救助ポッドは外部上の赤いラインで識別できる特別タイプの乗客ポッド．
