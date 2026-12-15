@@ -9,9 +9,9 @@ Model photo of vehicles
 
 
 - pre-WWII
-  - USA 
-  - Europe
-  - Jpan
+  - [USA](usa.html)
+  - [Europe](eur.html)
+  - [Japan](jpn.html)
 - WWII
   - Europe
   - USA
