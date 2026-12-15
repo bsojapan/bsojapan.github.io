@@ -1,14 +1,17 @@
 ---
 ---
 <!DOCTYPE html>
+
 <html lang="{{ page.lang | default: 'en' }}">
 <head>
-    <!-- 🟢 Jekyll 4推奨：relative_url フィルターを使う -->
-<link rel="stylesheet" href="{{ '/assets/css/style_contents.css' | relative_url }}">
-
-  {% include googletag.html %} <!-- _includes/footer.html を読み込む -->
-  {% include googlefont.html %} <!-- _includes/footer.html を読み込む -->
+  {% include googlefont.html %}
+  <!-- 🟢 Jekyll 4推奨：relative_url フィルターを使う -->
+    <link rel="stylesheet" href="{{ '/assets/css/style_contents.css' | relative_url }}">
+  {% include googletag.html %}
+</head>
+<body>
   
+{% include header.html %}
 
 <title>
   {{ page.title }} | Blue Sky and Oceans -- 1/144 or smaller scale vehicle models 
