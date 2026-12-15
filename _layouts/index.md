@@ -1,6 +1,7 @@
 ---
 ---
 <!DOCTYPE html>
+<html lang="{{ page.lang | default: 'en' }}">
 <head>
     <!-- 🟢 Jekyll 4推奨：relative_url フィルターを使う -->
 <link rel="stylesheet" href="{{ '/assets/css/style_contents.css' | relative_url }}">
@@ -29,3 +30,4 @@
   {% include footer.html %} <!-- _includes/footer.html を読み込む -->
 
 </body>
+</html>
