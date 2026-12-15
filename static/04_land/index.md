@@ -67,7 +67,7 @@ INDEX
 The models on this site are small. They're only about 50mm to 200mm in size. 
 Tank models, in particular, are only around 50mm. 
 They're incredibly small! They're so small that even fine detail is difficult to achieve.
-However, the boom in 1/144 scale model trains was sparked by this tank model.
+However, the boom in 1/144 scale model in Japan was sparked by this tank model.
 
 Why are such tiny models being manufactured and sold?
 
