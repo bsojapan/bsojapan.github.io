@@ -71,7 +71,7 @@ The toys of Kellogg's cereal, which was at its peak in the 1950s and 1960s, is s
 
 Kellogg's cereal was first launched in Japan in 1963, and it seems the promotional items started with paper masks.
 
-The most classic promotional item from a Japanese manufacturer is the familiar caramel candy, known as "Glico's freebies."
+The most classic promotional item from a Japanese manufacturer for kids is the familiar caramel candy, known as "Glico's freebies."
 That's right, it's the Glico illuminated sign in Dotonbori, Osaka, famous as one of Japan's icons. It started with picture cards in 1922.
 - [55億個のおもちゃに宿る、創意工夫の精神(The spirit of ingenuity resides in 5.5 billion toys.)](https://www.glico.com/jp/health/contents/omocha/)
 - [あの頃のグリコサインがジオラマに！(The Glico sign from back then is now a diorama!)](https://www.glico.com/jp/health/contents/tokubetsuten/)
