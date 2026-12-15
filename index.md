@@ -1,7 +1,7 @@
 ---
 layout: index
 title: "Site top for Blue Sky and Oceans"
-image_back: "http://bsojapan.github.io/assets/images/p_wall_sky.jpg"
+image_back: "https://bsojapan.github.io/assets/images/p_wall_sky.jpg"
 ---
 
 
