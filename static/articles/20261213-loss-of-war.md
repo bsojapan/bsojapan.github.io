@@ -80,11 +80,11 @@ I suspect many people find this absurd. What do you think?
 
 It is a wonderful thing for the world to share costs of this kind, both the expense of the war and of reconstruction, and to support the countries that have suffered. But what truly matters is not to start wars that waste so much and produce nothing in the first place.
 
-It seems that The leader who starts wars appear in every age. And HE starts them not because he plans are actually sound, but because he believes there is something to be gained or a case to be made. But any reasons are there, no man must be start wars. If so, perhaps the most promising way to prevent wars is for the world always to punish severely those who start them.
+It seems that leaders who start wars appear in every age. They often do so not because their plans are sound, but because they believe they have something to gain, sometimes for themselves. But whatever the reason, no one should start a war. If so, perhaps the most promising way to prevent wars is for the world always to hold those who start them strictly to account.
 
-If that could truly be achieved, the money now spent on armaments in preparation for wars that never happen could be invested in other, useful purposes.
+If that could truly be achieved, the money now spent on preparing for wars that never happen could be invested in other, useful purposes.
 
-All of them who start wars never have the brave and decision which replace their lives.
+Those who start wars rarely seem to have the courage or resolve to put their own lives on the line.
 
 
 
