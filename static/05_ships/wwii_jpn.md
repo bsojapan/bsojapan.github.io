@@ -59,9 +59,9 @@ Military ships
 
 | class |grade| number |build | features |
 |---|---|---|---|---|
-| 吹雪型（特型Ⅰ・Ⅱ・Ⅲ型）|1 | 24 | 1928–33 | 重武装の画期的な艦, 世界基準の更新|
-| 初春型 |1 | 6 | 1933–35 | 小型艦体に重武装、復原性改修 |
-| 白露型 |1 | 10 | 1936–37 | 初春型の改良 |
+| 吹雪型（特型Ⅰ・Ⅱ・Ⅲ型）|1 | 24 | 1928–33 | 重武装の画期的な艦, 世界基準の更新、規制|
+| 初春型 |1 | 6 | 1933–35 | 条約型駆逐艦、小型艦体に重武装、復原性改修 |
+| 白露型 |1 | 10 | 1936–37 | 条約型駆逐艦、初春型の改良 |
 | 朝潮型 |1 | 10 | 1937–39 | 再び大型化 |
 
 ### 決戦型から戦時急造へ（すべて一等）
@@ -109,8 +109,8 @@ Fubuki (Fubuki-class/Special Type: Commissioned August 1928 — Sunk October 11,
   
   <summary>contents</summary>
   
- The Hatsuharu-class destroyers are warship compliant with the Washington Naval Treaty，and the successor class to the Fubuki-The Hatsuharu-class destroyers were first-class destroyers designed in compliance with the limits of the London Naval Treaty, serving as successors to the Fubuki class. They featured excellent seakeeping capabilities, an enclosed bridge, improved habitability, and heavy armament within the treaty's displacement restrictions, with Hatsuharu as the lead ship. Although electric welding was extensively used to save weight, the armament was excessive for the hull size, leading to serious issues with stability and hull strength.
-
+ The Hatsuharu-class destroyers are warship compliant with the Washington Naval Treaty，and the successor class to the Fubuki-The Hatsuharu-class destroyers were first-class destroyers designed in compliance with the limits of the London Naval Treaty, serving as successors to the Fubuki class. They featured excellent seakeeping capabilities, an enclosed bridge, improved habitability, and heavy armament within the treaty's displacement restrictions, with Hatsuharu as the lead ship. Although electric welding was extensively used to save weight, the armament was excessive for the hull size, leading to serious issues with stability and hull strength.    
+A small hull was crammed with heavy armament comparable to that of a special-type destroyer, including five 12.7cm guns and three Type 90 triple torpedo tubes (a total of nine). This was the most problematic ship design. During sea trials, it listed dangerously, requiring the removal of one turret and one torpedo tube, and a major modification to widen the hull (by adding a bulge).   
 Although the lead ship Hatsuharu was commissioned in September 1933, stability deficiencies were discovered during sea trials, prompting immediate modifications such as the addition of bulges. Following the March 1934 Tomozuru Incident—in which a torpedo boat capsized—the class underwent major superstructure reductions and modifications, including shrinking the bridge and rearranging armament. Subsequently, after the Fourth Fleet Incident in September 1935, where a typhoon caused severed bows and hull damage, further refits focusing on hull reinforcement were carried out, with this series of performance improvement works completed by around 1937. (Alongside these design changes, plans for the third ship onward were revised, and construction of the class ended at a total of six vessels.)
 
 Additionally, the mechanical quick-reloading torpedo system adopted for this class enabled torpedo reloading in just about 20 seconds.
@@ -125,6 +125,19 @@ Approximately one month after the outbreak of the Pacific War, in January 1942, 
   - *Hatsuharu* at Operation Kisha （1943年/日本） 1/700: 対空機銃増設（艦橋、煙突周り）、22号電探追加。1943年修理中でのキスカ作戦には不参加？
 </details>
 
+### Shiratsuyu class first class destroyer
+
+{% capture my_tiles %}
+
+{% endcapture %}
+{% include multitile.html data=my_tiles size="150" %}
+<details markdown="1">
+  
+<summary>contents</summary>
+ 
+While learning from the failures of the Hatsuharu-class destroyers, the new destroyers were equipped with torpedo reloading systems and new quadruple torpedo launchers (8 in total + 8 spares = 16 in total), resulting in a high center of gravity. Design changes were made during construction (such as miniaturizing the bridge) to improve stability, ultimately resulting in a well-balanced ship.
+</details>
+
 ### Asashio class first class destroyer
 {% capture my_tiles %}
 
@@ -134,6 +147,8 @@ Approximately one month after the outbreak of the Pacific War, in January 1942, 
   
 <summary>contents</summary>
  
+The design effectively disregarded the treaty's limitations (anticipating a post-treaty era), significantly increasing the displacement and allowing for heavier armament than the Special Type (six 12.7cm guns and eight torpedoes). This increased displacement eliminated previous limitations, leading to the perfected form of the later Kagero-class and Yugumo-class (Type A destroyers).
+
 - *Asashio* (Asashio-class: Commissioned August 1937 — Sunk March 3, 1943, Battle of the Bismarck Sea)   
 **Technical Breakthrough:** This approximately 2,000-ton class destroyer was built during a transitional period to break free from the limitations of the London Naval Treaty (Hatsuharu-class and Shiratsuyu-class). Reflecting the lessons learned from the Fourth Fleet Incident, the hull strength and stability were fundamentally revised, and it became the prototype for large fleet destroyers that could seamlessly combine three twin 12.7cm guns (6 guns total) and Type 93 oxygen torpedoes (two quadruple mounts, 8 torpedoes total + reloading device).
 </details>
