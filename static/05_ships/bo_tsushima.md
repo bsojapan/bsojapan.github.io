@@ -233,7 +233,7 @@ Or
 The *Borodino* class built in Russia, consisted of design of a state-of-the-art French battleships that had been purchased.
 Due to design modifications, the ships became overweight, resulting in an extremely high center of gravity—making them "top-heavy"—and a critically low level of stability.
 
-All four ships of this class participated in the Battle of Tsushima.
+All operating four ships of this class participated in the Battle of Tsushima.
  - *Borodino* (first ship): Sank (following a massive explosion and capsizing); lost in battle (one survivor).
  - *Imperator Aleksandr III* (second ship): Sank (capsized); lost in battle (no survivors).
  - *Oryol* (third ship): Heavily damaged and surrendered; later incorporated into the Imperial Japanese Navy and renamed the battleship *Iwami*.
