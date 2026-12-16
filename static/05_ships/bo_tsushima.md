@@ -159,6 +159,13 @@ a single-row arrangement of funnels (unlike the parallel arrangement of the Brit
 and behind that another military mast and aft main guns.
   </details>
 
+- Fuji
+  It participated in the Battle of Tsushima as part of the First Squadron. In September 1922, it was withdrawn from frontline service and converted into a transport and training ship, participating in relief efforts following the Great Kanto Earthquake of 1923.
+From 1934 onward, it remained moored and used as a training ship.
+In the Yokosuka air raid (July 18, 1945), at the end of the Pacific War, it caught fire, was severely damaged, and sank to the bottom. It was dismantled after the war.
+- Yashima
+  旅順港の封鎖の際に触雷で沈没
+
 
 #### Shikishima class battleship 
 {% capture my_tiles %}
