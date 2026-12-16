@@ -73,7 +73,7 @@ Technical Breakthrough: This approximately 2,000-ton class destroyer was built d
 
 ### Kagerō-class first-class destroyers
 {% capture my_tiles %}
-https://64.media.tumblr.com/b94c752efedc943cdc0595b0c6c64d0f/e7d147484085fbc3-02/s2048x3072/9e7fbfbe47ed6abde082b5c3c0aa21c2d696f764.jpg|https://www.tumblr.com/webcateyes/801531061428469760/the-hamakaze-was-a-first-class-destroyer-of-the?source=share
+
 {% endcapture %}
 {% include multitile.html data=my_tiles size="150" %}
 <details markdown="1">
@@ -108,7 +108,7 @@ Technical Breakthrough: A departure from the conventional "fleet destroyer prima
 
 ### Matsu class First-class destroyer 
 % capture my_tiles %}
-https://64.media.tumblr.com/b94c752efedc943cdc0595b0c6c64d0f/e7d147484085fbc3-02/s2048x3072/9e7fbfbe47ed6abde082b5c3c0aa21c2d696f764.jpg|https://www.tumblr.com/webcateyes/801531061428469760/the-hamakaze-was-a-first-class-destroyer-of-the?source=share
+
 {% endcapture %}
 {% include multitile.html data=my_tiles size="150" %}
 <details markdown="1">
