@@ -175,9 +175,8 @@ In the Yokosuka air raid (July 18, 1945), at the end of the Pacific War, it caug
   
   <summary>contents</summary>
 
-  </details>
 
-##### Shikishima
+- Shikishima
 {% capture my_tiles %}
 
 {% endcapture %}
@@ -188,7 +187,7 @@ In the Yokosuka air raid (July 18, 1945), at the end of the Pacific War, it caug
 
   </details>
 
-##### Mikasa
+- Mikasa
 {% capture my_tiles %}
 
 {% endcapture %}
@@ -200,8 +199,7 @@ In the Yokosuka air raid (July 18, 1945), at the end of the Pacific War, it caug
  Furthermore, the famous telegram sent at the outbreak of hostilities—"The weather today is fine, but the waves are high"—referred to strong winds and rough seas following the passage of a low-pressure system. It signaled conditions that offered visibility suitable for long-range gunnery, while simultaneously making it difficult for the Russian ships—which were ill-suited to such sea conditions—to aim their guns, thereby allowing the Japanese forces to fully leverage their own training.
 </details>
 
-
-##### Asahi
+- Asahi
 {% capture my_tiles %}
 
 {% endcapture %}
@@ -212,6 +210,10 @@ In the Yokosuka air raid (July 18, 1945), at the end of the Pacific War, it caug
 
   </details>
 
+  - Hatsuse 
+  </details>
+
+  
 #### Katori-class Battleships
 {% capture my_tiles %}
 
@@ -237,7 +239,7 @@ Ordered to Great Britain during the Russo-Japanese War, these were the last batt
   
   <summary>contents</summary>
 
-Or
+
 </details>
 
 ### Russia Baltic Fleet
