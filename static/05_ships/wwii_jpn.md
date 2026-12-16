@@ -65,10 +65,9 @@ Approximately one month after the outbreak of the Pacific War, in January 1942, 
 <details markdown="1">
   
 <summary>contents</summary>
-
-- *Asashio* (Asashio-class: Commissioned August 1937 — Sunk March 3, 1943, Battle of the Bismarck Sea)
-
-  **Technical Breakthrough:** This approximately 2,000-ton class destroyer was built during a transitional period to break free from the limitations of the London Naval Treaty (Hatsuharu-class and Shiratsuyu-class). Reflecting the lessons learned from the Fourth Fleet Incident, the hull strength and stability were fundamentally revised, and it became the prototype for large fleet destroyers that could seamlessly combine three twin 12.7cm guns (6 guns total) and Type 93 oxygen torpedoes (two quadruple mounts, 8 torpedoes total + reloading device).
+ 
+- *Asashio* (Asashio-class: Commissioned August 1937 — Sunk March 3, 1943, Battle of the Bismarck Sea)   
+**Technical Breakthrough:** This approximately 2,000-ton class destroyer was built during a transitional period to break free from the limitations of the London Naval Treaty (Hatsuharu-class and Shiratsuyu-class). Reflecting the lessons learned from the Fourth Fleet Incident, the hull strength and stability were fundamentally revised, and it became the prototype for large fleet destroyers that could seamlessly combine three twin 12.7cm guns (6 guns total) and Type 93 oxygen torpedoes (two quadruple mounts, 8 torpedoes total + reloading device).
 </details>
 
 ### Kagerō-class first-class destroyers
@@ -102,7 +101,7 @@ Urakaze was the eleventh ship of the Kagerō-class destroyers and was completed 
   
 <summary>contents</summary>
 
-Akizuki (Akizuki-class: Commissioned June 1942 — Sunk October 25, 1944, Battle of Cape Engaño)
+Akizuki (Akizuki-class: Commissioned June 1942 — Sunk October 25, 1944, Battle of Cape Engaño)    
 **Technical Breakthrough:** A departure from the conventional "fleet destroyer primarily focused on torpedo warfare (torpedo attacks)," it was developed as an anti-aircraft destroyer to protect task forces from enemy aircraft. To accommodate the newly developed long-range 10cm high-angle guns (four twin Type 98 10cm high-angle guns, 8 guns total) and Type 94 anti-aircraft fire control system, its standard displacement was increased to approximately 2,700 tons, comparable to that of a light cruiser.
 </details>
 
