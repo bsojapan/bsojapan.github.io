@@ -84,7 +84,7 @@ It seems that leaders who start wars appear in every age. They often do so not b
 
 If that could truly be achieved, the money now spent on preparing for wars that never happen could be invested in other, useful purposes.
 
-Those who start wars rarely seem to have the courage or resolve to put their own lives on the line.
+They might fight if attacked, but few would start a war if they had to stake their own lives on it, for it is rarely their people they are fighting for.
 
 
 
