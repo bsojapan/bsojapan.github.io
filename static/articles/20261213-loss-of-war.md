@@ -80,7 +80,7 @@ I suspect many people find this absurd. What do you think?
 
 It is a wonderful thing for the world to share costs of this kind, both the expense of the war and of reconstruction, and to support the countries that have suffered. But what truly matters is not to start wars that waste so much and produce nothing in the first place.
 
-It seems that The PARSON who starts wars appear in every age. And HE starts them not because HE plans are actually sound, but because HE believes there is something to be gained or a case to be made. But any reasons are there, no man must be start wars. If so, perhaps the most promising way to prevent wars is for the world always to punish severely those who start them.
+It seems that The leader who starts wars appear in every age. And HE starts them not because he plans are actually sound, but because he believes there is something to be gained or a case to be made. But any reasons are there, no man must be start wars. If so, perhaps the most promising way to prevent wars is for the world always to punish severely those who start them.
 
 If that could truly be achieved, the money now spent on armaments in preparation for wars that never happen could be invested in other, useful purposes.
 
