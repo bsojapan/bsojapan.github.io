@@ -19,7 +19,7 @@ Military ships
 ### 草創期（日露戦争前後）：水雷艇を狩る艦
 当初は等級がなく、1912年の等級制定後に三等となった世代です。
 
-| class |grade| number |build | features |
+| class | grade | number | build | features |
 | --- | --- | --- | --- | --- |
 | 雷型 | 3 | 6 | 1899 | 英国製、日本初の駆逐艦 |
 | 東雲型 | 3 | 6 |  1899–1900 | 英国製 |
