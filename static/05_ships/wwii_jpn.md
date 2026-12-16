@@ -20,7 +20,7 @@ Military ships
 5|防空駆逐艦（対空戦闘への特化）|秋月型|秋月|1942年6月|1944年10月|71号
 
 ### Fubuki class heavy armed destroyer
- {% capture my_tiles %}
+{% capture my_tiles %}
 
 {% endcapture %}
 {% include multitile.html data=my_tiles size="150" %}
@@ -94,7 +94,7 @@ Technical Breakthrough: With the advent of the post-treaty era, the engine secti
 </details>
 
 ### Akizuki class anti-aircraft destroyer
- {% capture my_tiles %}
+{% capture my_tiles %}
 
 {% endcapture %}
 {% include multitile.html data=my_tiles size="150" %}
@@ -133,7 +133,7 @@ In addition to these seven classes (Tenryu-class, Kuma-class, Nagara-class, Yuba
 7|大型軽巡（連合艦隊旗艦・水上偵察機母艦的性格）|大淀型|大淀|1943年2月|1945年7月|78号
 
 ### Tenryu class 
- {% capture my_tiles %}
+{% capture my_tiles %}
 
 {% endcapture %}
 {% include multitile.html data=my_tiles size="150" %}
@@ -152,7 +152,7 @@ The 5,500-ton class (a total of 14 ships of the Kuma, Nagara, and Sendai classes
 2. List No. 80 includes all three lead ships of each class.
 
 ### Kuma class
- {% capture my_tiles %}
+{% capture my_tiles %}
 
 {% endcapture %}
 {% include multitile.html data=my_tiles size="150" %}
@@ -168,7 +168,7 @@ The earliest model of the 5,500-ton class (ships 1-5). Equipped with seven 14cm 
 </details>
 
 ### Nagara class
- {% capture my_tiles %}
+{% capture my_tiles %}
 
 {% endcapture %}
 {% include multitile.html data=my_tiles size="150" %}
@@ -184,7 +184,7 @@ While the basic hull design was almost identical to the Kuma-class, the torpedo 
 </details>
 
 ### Sendai
- {% capture my_tiles %}
+{% capture my_tiles %}
 
 {% endcapture %}
 {% include multitile.html data=my_tiles size="150" %}
@@ -198,7 +198,7 @@ The final group of the 5,500-ton class (12th to 14th ships) build in April 1924�
 </details>
 
 ### Yubari class
- {% capture my_tiles %}
+{% capture my_tiles %}
 
 {% endcapture %}
 {% include multitile.html data=my_tiles size="150" %}
@@ -212,7 +212,7 @@ Based on the "Eight-Eight Fleet Plan," the Imperial Japanese Navy was building a
 </details>
 
 ### Agano class
- {% capture my_tiles %}
+{% capture my_tiles %}
 
 {% endcapture %}
 {% include multitile.html data=my_tiles size="150" %}
@@ -228,7 +228,7 @@ One of new class of torpedo squadron flagship (standard displacement approximate
 </details>
 
 ### Oyodo class
- {% capture my_tiles %}
+{% capture my_tiles %}
 
 {% endcapture %}
 {% include multitile.html data=my_tiles size="150" %}
@@ -269,7 +269,7 @@ Thanks to its naval-type turbines, high-pressure boilers, and sophisticated hull
 17|利根型の同型艦|利根型|筑摩|1939年5月|1944年10月（5年5ヶ月）|57号
 
 ### Furutaka class / Aoba class 
- {% capture my_tiles %}
+{% capture my_tiles %}
 
 {% endcapture %}
 {% include multitile.html data=my_tiles size="150" %}
@@ -286,7 +286,7 @@ Designed by naval architect Yuzuru Hiraga, these were heavily armed ships with s
 </details>
 
 ### Myoko class
- {% capture my_tiles %}
+{% capture my_tiles %}
 
 {% endcapture %}
 {% include multitile.html data=my_tiles size="150" %}
@@ -303,7 +303,7 @@ Designed to the maximum limit of the Washington Naval Treaty (standard 10,000 to
 </details>
 
 ### Takao class
- {% capture my_tiles %}
+{% capture my_tiles %}
 
 {% endcapture %}
 {% include multitile.html data=my_tiles size="150" %}
@@ -320,7 +320,7 @@ An improved version of the Myoko-class, characterized by a large, castle-like br
 </details>
 
 ### Mogami class
- {% capture my_tiles %}
+{% capture my_tiles %}
 
 {% endcapture %}
 {% include multitile.html data=my_tiles size="150" %}
@@ -337,7 +337,7 @@ To circumvent the heavy cruiser quota imposed by the London Naval Treaty, they w
 </details>
 
 ### Tone class
- {% capture my_tiles %}
+{% capture my_tiles %}
 
 {% endcapture %}
 {% include multitile.html data=my_tiles size="150" %}
@@ -374,7 +374,7 @@ Although laid down as an improved version of the Mogami-class, it was a unique s
 17|超大和型戦艦（大和型の2番艦）|大和型|武蔵|1942年8月|1944年10月戦没（2年2ヶ月）|4号
 
 ### aaa
- {% capture my_tiles %}
+{% capture my_tiles %}
 
 {% endcapture %}
 {% include multitile.html data=my_tiles size="150" %}
@@ -385,7 +385,7 @@ Although laid down as an improved version of the Mogami-class, it was a unique s
 </details>
 
 ### aaa
- {% capture my_tiles %}
+{% capture my_tiles %}
 
 {% endcapture %}
 {% include multitile.html data=my_tiles size="150" %}
@@ -399,7 +399,7 @@ Although laid down as an improved version of the Mogami-class, it was a unique s
 
 ## Battleships
 ### aaa
- {% capture my_tiles %}
+{% capture my_tiles %}
 
 {% endcapture %}
 {% include multitile.html data=my_tiles size="150" %}
@@ -410,7 +410,7 @@ Although laid down as an improved version of the Mogami-class, it was a unique s
 </details>
 
 ### aaa
- {% capture my_tiles %}
+{% capture my_tiles %}
 
 {% endcapture %}
 {% include multitile.html data=my_tiles size="150" %}
@@ -421,7 +421,7 @@ Although laid down as an improved version of the Mogami-class, it was a unique s
 </details>
 
 ### aaa
- {% capture my_tiles %}
+{% capture my_tiles %}
 
 {% endcapture %}
 {% include multitile.html data=my_tiles size="150" %}
