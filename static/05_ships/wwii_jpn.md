@@ -15,11 +15,11 @@ Military ships
   
 <summary>table</summary>
 
-日本海軍の駆逐艦を時代順にまとめます。
-期間は**竣工年**、隻数は日本海軍向けに完成した数です。
+This is a list of Japanese Navy destroyers, arranged chronologically.   
+The time period is indicated by the **year of completion**, and the number represents the total number of ships completed for the Japanese Navy.
 
-### 草創期（日露戦争前後）：水雷艇を狩る艦
-当初は等級がなく、1912年の等級制定後に三等となった世代です。
+### Early period (around the Russo-Japanese War): Ships that hunted torpedo boats
+This generation initially had no ranking system, but became third class after the ranking system was established in 1912.
 
 
 | class | grade | number | build | features |
@@ -32,7 +32,7 @@ Military ships
 | 神風型（初代） | 3 | 32 | 1905–09 | 戦時の大量建造 |
 
 
-### 大型化と二本立て（明治末～第一次大戦）
+### Larger scale and a dual-pronged approach (late Meiji era to World War I)
 
 | class |grade| number |build | features |
 |---|---|---|---|---|
@@ -45,7 +45,7 @@ Military ships
 | 楢型 | 二等 | 6 | 1918 ||
 | 江風型 | 一等 | 2 | 1918 ||
 
-### 国産様式の確立（八八艦隊計画期）
+### Establishment of domestic production methods (during the Eight-Eight Fleet plan period)
 
 | class |grade| number |build | features |
 |---|---|---|---|---|
@@ -55,7 +55,7 @@ Military ships
 | 神風型（2代） | 一等 | 9 | 1922–25 |
 | 睦月型 | 一等 | 12 | 1925–27 |
 
-### 特型と軍縮条約期（すべて一等）
+### Special Type and Disarmament Treaty Period (all first class)
 
 | class |grade| number |build | features |
 |---|---|---|---|---|
@@ -64,18 +64,18 @@ Military ships
 | 白露型 |1 | 10 | 1936–37 | 条約型駆逐艦、初春型の改良 |
 | 朝潮型 |1 | 10 | 1937–39 | 再び大型化 |
 
-### 決戦型から戦時急造へ（すべて一等）
+### From battle-ready aircraft to wartime emergency production (all first class)
 
 | class |grade| number |build | features |
 |---|---|---|---|---|
-| 陽炎型 | 甲型 | 19 | 1939–41 | 艦隊決戦用（砲雷のバランス）, 艦隊型の完成形 |
-| 夕雲型 | 甲型 | 19 | 1941–44 | 艦隊決戦用（砲雷のバランス）, 陽炎型の改良 |
-| 秋月型 | 乙型 | 12 | 1942–45 | **防空駆逐艦** |
-| 島風 | 丙型 | 1 | 1943 | **高速・重雷装の試作艦** |
-| 松型 | 丁型 | 18 | 1944–45 | 戦時急造、対空・対潜重視の量産艦 |
-| 橘型 | 改丁型 | 14 | 1945 | さらに工程を簡略化 |
+| 陽炎型 | Type A | 19 | 1939–41 | 艦隊決戦用（砲雷のバランス）, 艦隊型の完成形 |
+| 夕雲型 | Type A | 19 | 1941–44 | 艦隊決戦用（砲雷のバランス）, 陽炎型の改良 |
+| 秋月型 | Type B | 12 | 1942–45 | **防空駆逐艦** |
+| 島風 | Type C | 1 | 1943 | 高速・重雷装の試作艦 |
+| 松型 | Type D | 18 | 1944–45 | 戦時急造、対空・対潜重視の量産艦 |
+| 橘型 | kai-Type D  | 14 | 1945 | さらに工程を簡略化 |
 
-この一覧には、戦利艦や外国から一時的に入手した艦、水雷艇は含めていません。
+This list does not include captured ships, ships temporarily acquired from foreign countries, or torpedo boats.
 </details>
 
 
