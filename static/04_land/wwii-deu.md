@@ -1,8 +1,8 @@
 ---
 layout: contents
-title: "Pre-Dreadnought -- on the Water"
-permalink: /static/05_ship/bo_tsushima.html
-image_back: "/assets/images/p_wall_ship.jpg"
+title: "WWII DEU  -- on the EARTH"
+permalink: /static/04_land/bo_tsushima.html
+image_back: "/assets/images/p_wall_land.jpg"
 ---
 
 Military ships
