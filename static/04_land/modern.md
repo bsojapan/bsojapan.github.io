@@ -2,7 +2,7 @@
 layout: contents
 title: "Modern Tanks  -- on the EARTH"
 permalink: /static/04_land/modern.html
-image_back: "/assets/images/p_wall_land.jpg"
+image_back: "/assets/images/p_wall_ground.jpg"
 ---
 
 Military ships
