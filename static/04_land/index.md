@@ -84,14 +84,14 @@ Glico Caramel is famous for its toy "freebies" (omake) in Japan.
 Glico is also the company behind the illuminated sign in Dotonbori, Osaka. The freebies started with picture cards in 1922.
 - [55億個のおもちゃに宿る、創意工夫の精神(The spirit of ingenuity resides in 5.5 billion toys.)](https://www.glico.com/jp/health/contents/omocha/)
 - [あの頃のグリコサインがジオラマに！(The Glico sign from back then is now a diorama!)](https://www.glico.com/jp/health/contents/tokubetsuten/)
+Time passed, and in 2002 Takara planned and Kaiyodo manufactured "World Tank Museum," a candy toy series of pre-painted 1/144 scale tanks, each packed with a small piece of ramune candy.
+The aim was to use the candy distribution route rather than the plastic model kit route. Hobby shops are few and attract a limited number of customers, while supermarkets and convenience stores are everywhere and are visited by far more people. By adding candy, the models could be sold as confectionery in those stores.
+Distribution is divided by territory: confectionery and hobby models normally go through different routes. So these tanks were rarely seen in hobby shops, but filled the candy aisles. Since the boom, electronics retailers, which belong to neither camp, have carried them in their toy sections, and still do today.
 
-Time passed, and in 2002, Takara planned and Kaiyodo manufactured "World Tank Museum," a candy toy series consisting of 1/144 scale painted tank models with a small amount of ramune candy attached. 
-The aim was to utilize the candy distribution route rather than the plastic model kit distribution route. 
-Distribution was split by whether a product contained candy: these tanks were rarely sold in hobby shops, but appeared in the candy aisles of supermarkets and convenience stores. Today even electronics retailers stock them in their toy sections.
-
-In 2004, they similarly released the 1/200 F-15 / F-4 series "World Wings Museum," but it was short-lived.
-Eventually, the 1/144 scale small military aircraft and tank series was established, first by Doyusha and CafeReo (planner), and later by SWEET, PLATZ and F-toys Confect (planner, a spin-off of Furuta Confectionery.) 
-Nowadays, even without candy, this series of small painted models in small package is classified as "shokugan" (candy toys). Although they are niche, they seem to be influencing the activity of 1/144 scale aircraft models as well. The shokugan boom has also helped keep 1/144 scale models an appealing, evolving genre: the growing variety of molds has widened the product lineup for all kinds of subjects.
+In 2004 they released a similar series of 1/200 scale F-15 and F-4 aircraft, "World Wings Museum," but it was short-lived.
+Eventually, small 1/144 scale military aircraft and tank series became established, first through Doyusha and CafeReo (planner), and later through SWEET, PLATZ and F-toys Confect (planner; a spin-off of Furuta Confectionery).
+Today, even without candy, these small pre-painted models in small packages are classified as "shokugan" (食玩, candy toys). 1/144 models remain a niche, but as shokugan they have expanded a steady demand and kept themselves in production.
+The boom also left the makers with injection molds for a wide variety of subjects. Once enough different molds had accumulated, reissues and new variants became possible, so the genre can keep growing. In that sense, today's 1/144 scene is a legacy of Takara's shokugan boom.
 
 Takara planning, Kaiyodo production “World Tank Museum Series 01” (2002.7.), “Series 02” (2002.8.), “Series 03” (2003.1.), “Series 09” (2006.4), F-toys Confect planning “ World Tank Museum Kit” (1-6, 2013-2021), Doyusha “Micro Armor” series (manufactured by dragon model). The scale is 1/144.
 
