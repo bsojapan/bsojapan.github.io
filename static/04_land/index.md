@@ -11,51 +11,48 @@ INDEX
   
   <summary>index</summary>
 
-- Battle Tank — Tanks in WW II
-
-  - German Reich / Greater German Reich　
+- Tanks and AFVs of WWII
+  - Germany (German Reich / Greater German Reich)
     - Panzerkampfwagen 38(t)
     - Panzerkampfwagen II Ausf. F
-    - Panzerkampfwagen III Ausf. G spät. Panzer III late production
-    - Medium Tank IV Ausf. J
-    - Hetzer light tank destroyer
-    - Panther G tank
-    - Jagdpanther heavy tank destroyer (Germany)
-    - TIGER Porsche-type prototype
-    - TIGER I Early Type Heavy Tank
-    - TIGER I Late Model Heavy Tank
-    - TIGER II King Tiger Henschel heavy tank (Germany)
-    - Yakut Tiger
-    - Nashorn / Hornisse
-    - Elephant Heavy Tank Destroyer (Germany)
-    - 88mm anti-aircraft gun Type 36 (Germany)
-    - FIESELER FI.156 STORCH
-    - Kubelwagen
-    - Ferdinand tank destroyer (Germany)
-    - Sd.Kfz.251D half-track
-  - United Kingdum
-    - Firefly (UK)
+    - Panzerkampfwagen III Ausf. G (late production)
+    - Panzerkampfwagen IV Ausf. J medium tank
+    - Jagdpanzer 38(t) Hetzer light tank destroyer
+    - Panther Ausf. G medium tank
+    - Jagdpanther heavy tank destroyer
+    - Tiger (P) Porsche-type prototype
+    - Tiger I (early production) heavy tank
+    - Tiger I (late production) heavy tank
+    - Tiger II (King Tiger) Henschel-turret heavy tank
+    - Jagdtiger heavy tank destroyer
+    - Nashorn / Hornisse tank destroyer
+    - Elefant heavy tank destroyer
+    - 8.8 cm Flak 36 anti-aircraft gun
+    - Fieseler Fi 156 Storch liaison aircraft
+    - Kübelwagen
+    - Ferdinand heavy tank destroyer
+    - Sd.Kfz. 251 Ausf. D half-track
+  - United Kingdom
+    - Sherman Firefly
+  - USA
+    - M4A1 (76) Sherman
+  - Soviet Union (USSR)
+    - T-34/76 medium tank
+    - T-34/85 medium tank
+    - KV-1A (Kliment Voroshilov) heavy tank
+    - IS-2 (JS-2) Iosif Stalin heavy tank
+    - ISU-152 heavy self-propelled gun
+
+- Tanks and AFVs after WWII
 
   - USA
-    - M4A1/76 Sharman(USA)
-  - U.S.S.R
-    - T34/76 Medium Tank
-    - T34/85 Medium Tank
-    - KV-1A Kliment Voroshilov  Heavy Tank
-    - JS-2m Stalin heavy tank
-    - ISU-152
-
-- War tanks and AFVs after WW II
-
-  - US AMERICA
-    - M1A1/A2 エイブラムス
-    - M2A2/M3A2 ブラッドレー
+    - M1A1/M1A2 Abrams
+    - M2A2/M3A2 Bradley
     - M270 MLRS
-
-  - JAPAN
-    - Type 60 Self-propelled 106 mm Recoilless Gun  (60SPRR)
+  - Japan
+    - Type 60 self-propelled 106 mm recoilless gun (60SPRR)
     - Type 87 self-propelled anti-aircraft gun (87AW)
-    - Type 61 tank (61TK)</details>
+    - Type 61 tank (61TK)
 </details>
 
 ## Outline
