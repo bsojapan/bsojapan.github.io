@@ -29,7 +29,8 @@ Military ships
 <summary>contents</summary>
 
 Fubuki (Fubuki-class/Special Type: Commissioned August 1928 — Sunk October 11, 1942, Battle of Savo Island)
-Technical Breakthrough: With a standard displacement of approximately 1,680 tons (nominal), this innovative ship type mounted three twin 12.7cm guns (all turrets) and three triple 61cm torpedo tubes (9 torpedoes), causing a "Special Type destroyer shock" to navies around the world. While it established the basic layout for subsequent fleet destroyers, its heavy armament led to insufficient stability, which became a problem in the later Tomozuru Incident and Fourth Fleet Incident.
+
+  **Technical Breakthrough:** With a standard displacement of approximately 1,680 tons (nominal), this innovative ship type mounted three twin 12.7cm guns (all turrets) and three triple 61cm torpedo tubes (9 torpedoes), causing a "Special Type destroyer shock" to navies around the world. While it established the basic layout for subsequent fleet destroyers, its heavy armament led to insufficient stability, which became a problem in the later Tomozuru Incident and Fourth Fleet Incident.
 </details>
 
 ### Hatsuharu-class first-class destroyers
@@ -50,11 +51,13 @@ Additionally, the mechanical quick-reloading torpedo system adopted for this cla
 Approximately one month after the outbreak of the Pacific War, in January 1942, Hatsuharu collided with the light cruiser Nagara, severely damaging her bow. After repairs were completed, she participated in northern operations and headed toward Kiska Island. However, in October of that year, she was damaged by Allied bombers (such as B-24s and B-26s) about 40 km northeast of Kiska Island, returning to Maizuru Port in November. After undergoing lengthy repairs, she returned to active duty in October 1943 and was subsequently engaged in convoy escort missions in both southern and northern waters. Ultimately, in November 1944, she was sunk in an air raid in Manila Bay while preparing for a transport operation to Leyte Island (Operation TA), after which the Imperial Japanese Navy effectively lost and withdrew its organized surface fleet operations from the Philippines.
 
 - Hatsuharu-class: Commissioned September 1933 — Lost November 13, 1944 during the Manila Bay air raid)   
-**Technical and Historical Significance:** Due to the 1930 London Naval Treaty which limited the standard displacement of destroyers (primarily under 1,500 tons), it was built with a radical design that "crammed firepower comparable to the Fubuki-class (5 x 12.7cm guns + 3 x 61cm triple torpedo tubes + reloading system) into a hull approximately 300 tons smaller than the Fubuki-class (standard 1,400 tons)."   
-**Bridging to the Next Generation (Asashio-class):** As a result, the center of gravity became high, drastically worsening stability. Following the Tomozuru Incident of 1934 and the Fourth Fleet Incident of 1935, the Asashio-class destroyers were forced to undertake large-scale performance improvement work (around 1936-1937), including reducing and rearranging their main guns (moving the No. 2 turret to the stern) and reducing and adding bulges to their torpedo tubes. Learning from this "failure of an unreasonably small, heavily armed ship," the Asashio-class destroyers were developed with an eye on withdrawing from the disarmament treaty, and the hull size was increased to approximately 2,000 tons, returning to a more reasonable configuration.
 
-- *Hatsharu* at War beginning（1941年/日本） 1/700 : 大規模改修済（艦橋縮小、バルジ追加、第二主砲塔移動）
-- *Hatsuharu* at Operation Kisha （1943年/日本） 1/700: 対空機銃増設（艦橋、煙突周り）、22号電探追加。1943年修理中でのキスカ作戦には不参加？
+  **Technical and Historical Significance:** Due to the 1930 London Naval Treaty which limited the standard displacement of destroyers (primarily under 1,500 tons), it was built with a radical design that "crammed firepower comparable to the Fubuki-class (5 x 12.7cm guns + 3 x 61cm triple torpedo tubes + reloading system) into a hull approximately 300 tons smaller than the Fubuki-class (standard 1,400 tons)."   
+
+  **Bridging to the Next Generation (Asashio-class):** As a result, the center of gravity became high, drastically worsening stability. Following the Tomozuru Incident of 1934 and the Fourth Fleet Incident of 1935, the Asashio-class destroyers were forced to undertake large-scale performance improvement work (around 1936-1937), including reducing and rearranging their main guns (moving the No. 2 turret to the stern) and reducing and adding bulges to their torpedo tubes. Learning from this "failure of an unreasonably small, heavily armed ship," the Asashio-class destroyers were developed with an eye on withdrawing from the disarmament treaty, and the hull size was increased to approximately 2,000 tons, returning to a more reasonable configuration.
+
+  - *Hatsharu* at War beginning（1941年/日本） 1/700 : 大規模改修済（艦橋縮小、バルジ追加、第二主砲塔移動）
+  - *Hatsuharu* at Operation Kisha （1943年/日本） 1/700: 対空機銃増設（艦橋、煙突周り）、22号電探追加。1943年修理中でのキスカ作戦には不参加？
 </details>
 
 ### Asashio class first class destroyer
@@ -67,7 +70,8 @@ Approximately one month after the outbreak of the Pacific War, in January 1942, 
 <summary>contents</summary>
 
 - *Asashio* (Asashio-class: Commissioned August 1937 — Sunk March 3, 1943, Battle of the Bismarck Sea)
-**Technical Breakthrough:** This approximately 2,000-ton class destroyer was built during a transitional period to break free from the limitations of the London Naval Treaty (Hatsuharu-class and Shiratsuyu-class). Reflecting the lessons learned from the Fourth Fleet Incident, the hull strength and stability were fundamentally revised, and it became the prototype for large fleet destroyers that could seamlessly combine three twin 12.7cm guns (6 guns total) and Type 93 oxygen torpedoes (two quadruple mounts, 8 torpedoes total + reloading device).
+
+  **Technical Breakthrough:** This approximately 2,000-ton class destroyer was built during a transitional period to break free from the limitations of the London Naval Treaty (Hatsuharu-class and Shiratsuyu-class). Reflecting the lessons learned from the Fourth Fleet Incident, the hull strength and stability were fundamentally revised, and it became the prototype for large fleet destroyers that could seamlessly combine three twin 12.7cm guns (6 guns total) and Type 93 oxygen torpedoes (two quadruple mounts, 8 torpedoes total + reloading device).
 </details>
 
 ### Kagerō-class first-class destroyers
