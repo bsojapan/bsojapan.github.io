@@ -146,6 +146,7 @@ The first-class battleships that formed the core of the Combined Fleet were all 
   <summary>contents</summary>
 
  The Fuji-class battleships were ordered as a countermeasure against the Qing Dingyuan and Zhenyuan.
+ Construction began in 1894 and was completed in 1897, so it was not ready in time for the First Sino-Japanese War, and both of the Chinese ships had already been destroyed.
 They combined the Royal Sovereign-class battleship, which improved the seaworthiness of the British Tragulfa-class, with the technology of the subsequent Majestic-class battleship.
 Numerically, the armor thickness surpassed that of the Yamato-class, but the materials were different.
 The main guns were reinforced with fully armored turrets,
