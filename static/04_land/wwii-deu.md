@@ -1,7 +1,7 @@
 ---
 layout: contents
 title: "WWII DEU  -- on the EARTH"
-permalink: /static/04_land/bo_tsushima.html
+permalink: /static/04_land/wwii-deu.html
 image_back: "/assets/images/p_wall_land.jpg"
 ---
 
