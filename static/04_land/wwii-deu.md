@@ -29,7 +29,7 @@ Military ships
     - Ferdinand heavy tank destroyer
     - Sd.Kfz. 251 Ausf. D half-track
    
-  ## Introduction
+## Introduction
 {% capture my_tiles %}
 https://64.media.tumblr.com/9b756475ee023f3872012c047b70f277/9fc3a99cc74ac411-2b/s1280x1920/7bdd23b8d4063d187707f0ca5d7ba22d662e3dc6.pnj|https://64.media.tumblr.com/9b756475ee023f3872012c047b70f277/9fc3a99cc74ac411-2b/s1280x1920/7bdd23b8d4063d187707f0ca5d7ba22d662e3dc6.pnj
 {% endcapture %}
@@ -38,6 +38,6 @@ https://64.media.tumblr.com/9b756475ee023f3872012c047b70f277/9fc3a99cc74ac411-2b
   
   <summary>contents</summary>
 
-</detales>
+</details>
 
 
