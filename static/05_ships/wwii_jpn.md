@@ -49,13 +49,12 @@ Additionally, the mechanical quick-reloading torpedo system adopted for this cla
 
 Approximately one month after the outbreak of the Pacific War, in January 1942, Hatsuharu collided with the light cruiser Nagara, severely damaging her bow. After repairs were completed, she participated in northern operations and headed toward Kiska Island. However, in October of that year, she was damaged by Allied bombers (such as B-24s and B-26s) about 40 km northeast of Kiska Island, returning to Maizuru Port in November. After undergoing lengthy repairs, she returned to active duty in October 1943 and was subsequently engaged in convoy escort missions in both southern and northern waters. Ultimately, in November 1944, she was sunk in an air raid in Manila Bay while preparing for a transport operation to Leyte Island (Operation TA), after which the Imperial Japanese Navy effectively lost and withdrew its organized surface fleet operations from the Philippines.
 
-- Hatsuharu (Hatsuharu-class: Commissioned September 1933 — Lost November 13, 1944 during the Manila Bay air raid)   
-Technical and Historical Significance: Due to the 1930 London Naval Treaty which limited the standard displacement of destroyers (primarily under 1,500 tons), it was built with a radical design that "crammed firepower comparable to the Fubuki-class (5 x 12.7cm guns + 3 x 61cm triple torpedo tubes + reloading system) into a hull approximately 300 tons smaller than the Fubuki-class (standard 1,400 tons)."
-Bridging to the Next Generation (Asashio-class): As a result, the center of gravity became high, drastically worsening stability. Following the Tomozuru Incident of 1934 and the Fourth Fleet Incident of 1935, the Asashio-class destroyers were forced to undertake large-scale performance improvement work (around 1936-1937), including reducing and rearranging their main guns (moving the No. 2 turret to the stern) and reducing and adding bulges to their torpedo tubes. Learning from this "failure of an unreasonably small, heavily armed ship," the Asashio-class destroyers were developed with an eye on withdrawing from the disarmament treaty, and the hull size was increased to approximately 2,000 tons, returning to a more reasonable configuration.
+- Hatsuharu-class: Commissioned September 1933 — Lost November 13, 1944 during the Manila Bay air raid)   
+**Technical and Historical Significance:** Due to the 1930 London Naval Treaty which limited the standard displacement of destroyers (primarily under 1,500 tons), it was built with a radical design that "crammed firepower comparable to the Fubuki-class (5 x 12.7cm guns + 3 x 61cm triple torpedo tubes + reloading system) into a hull approximately 300 tons smaller than the Fubuki-class (standard 1,400 tons)."   
+**Bridging to the Next Generation (Asashio-class):** As a result, the center of gravity became high, drastically worsening stability. Following the Tomozuru Incident of 1934 and the Fourth Fleet Incident of 1935, the Asashio-class destroyers were forced to undertake large-scale performance improvement work (around 1936-1937), including reducing and rearranging their main guns (moving the No. 2 turret to the stern) and reducing and adding bulges to their torpedo tubes. Learning from this "failure of an unreasonably small, heavily armed ship," the Asashio-class destroyers were developed with an eye on withdrawing from the disarmament treaty, and the hull size was increased to approximately 2,000 tons, returning to a more reasonable configuration.
 
-初春 開戦時 （1941年/日本） 1/700 : 大規模改修済（艦橋縮小、バルジ追加、第二主砲塔移動）
-
-初春 キスカ作戦時 （1943年/日本） 1/700: 対空機銃増設（艦橋、煙突周り）、22号電探追加。1943年修理中でのキスカ作戦には不参加？
+- *Hatsharu* at War beginning（1941年/日本） 1/700 : 大規模改修済（艦橋縮小、バルジ追加、第二主砲塔移動）
+- *Hatsuharu* at Operation Kisha （1943年/日本） 1/700: 対空機銃増設（艦橋、煙突周り）、22号電探追加。1943年修理中でのキスカ作戦には不参加？
 </details>
 
 ### Asashio class first class destroyer
@@ -67,8 +66,8 @@ Bridging to the Next Generation (Asashio-class): As a result, the center of grav
   
 <summary>contents</summary>
 
-Asashio (Asashio-class: Commissioned August 1937 — Sunk March 3, 1943, Battle of the Bismarck Sea)
-Technical Breakthrough: This approximately 2,000-ton class destroyer was built during a transitional period to break free from the limitations of the London Naval Treaty (Hatsuharu-class and Shiratsuyu-class). Reflecting the lessons learned from the Fourth Fleet Incident, the hull strength and stability were fundamentally revised, and it became the prototype for large fleet destroyers that could seamlessly combine three twin 12.7cm guns (6 guns total) and Type 93 oxygen torpedoes (two quadruple mounts, 8 torpedoes total + reloading device).
+- *Asashio* (Asashio-class: Commissioned August 1937 — Sunk March 3, 1943, Battle of the Bismarck Sea)
+**Technical Breakthrough:** This approximately 2,000-ton class destroyer was built during a transitional period to break free from the limitations of the London Naval Treaty (Hatsuharu-class and Shiratsuyu-class). Reflecting the lessons learned from the Fourth Fleet Incident, the hull strength and stability were fundamentally revised, and it became the prototype for large fleet destroyers that could seamlessly combine three twin 12.7cm guns (6 guns total) and Type 93 oxygen torpedoes (two quadruple mounts, 8 torpedoes total + reloading device).
 </details>
 
 ### Kagerō-class first-class destroyers
@@ -80,15 +79,17 @@ https://64.media.tumblr.com/2bedefaa5083a2bc816f433305fd9b4d/e7d147484085fbc3-07
   
 <summary>contents</summary>
 
-Following the loss of the lead ship Kagerō, the class was renamed the Shiranui-class first-class destroyers in accordance with naval convention naming a class after its oldest surviving ship. Drawing on the design experience of preceding classes—the Fubuki class, which had range limitations; the Hatsuharu class, which suffered from stability issues, and its improved Shiratsuyu class; and the Asashio class, which grew larger following the expiration of naval treaties—this class was developed as a culmination that overcame their respective shortcomings.
+In accordance with naval convention naming a class after its oldest surviving ship, following the loss of the lead ship Kagerō, the class was renamed the Shiranui-class first-class destroyers. 
 
-- Kagero 陽炎（1941年/日本） 1/700. 
+Drawing on the design experience of preceding classes—the Fubuki class, which had range limitations; the Hatsuharu class, which suffered from stability issues, and its improved Shiratsuyu class; and the Asashio class, which grew larger following the expiration of naval treaties—this class was developed as a culmination that overcame their respective shortcomings.
+
+- *Kagero* 陽炎（1941年/日本） 1/700. 
  Kagerō was the lead ship of the Kagerō-class destroyers and was completed in November 1939. At the outbreak of the Pacific War, she belonged to Destroyer Division 18 of Destroyer Squadron 2, and later came under the command of Destroyer Squadron 1, escorting Vice Admiral Nagumo's Carrier Striking Force during the attack on Pearl Harbor, the invasion of Rabaul, and the Indian Ocean raid. After returning to Destroyer Squadron 2, she participated in numerous fierce engagements, including the Battle of the Eastern Solomons, the bombardment of Henderson Field, the Battle of the Santa Cruz Islands, the Naval Battle of Guadalcanal, and the Battle of Tassafaronga. However, in May 1943, while engaged in a transport mission to Kolombangara alongside the destroyers Kuroshio and Oyashio, she struck a mine in Blackett Strait (near Kula Gulf) in the Solomon Islands, becoming immobilized, and was sunk the following day by U.S. aircraft—prompting the remaining ships to be redesignated as the Shiranui class by convention.
 - Urakaze 浦風（1944年/日本） 1/700.
 Urakaze was the eleventh ship of the Kagerō-class destroyers and was completed in December 1940. Serving alongside her sister ships in Destroyer Division 17, she took part in many of the major naval battles and operations of the Pacific War, from the attack on Pearl Harbor to the Battle of Leyte Gulf. Her duties ranged widely from escorting carrier striking forces and convoys to Tokyo Express supply runs and surface combat. However, in November 1944, while returning to mainland Japan, she was torpedoed in the Taiwan Strait by the U.S. submarine USS Sealion and sank alongside the battleship Kongō.
 - Isokaze 磯風 () 1/1100
   Isokaze (Kagero-class: Commissioned November 1940 — Sunk April 7, 1945, Battle of Cape Bōno)
-Technical Breakthrough: With the advent of the post-treaty era, the engine section (optimization of high-temperature, high-pressure boilers) and hull design of the Asashio-class were further refined, achieving both a long cruising range (5,000 nautical miles at 18 knots) and a high speed (35.5 knots), making it the perfected form of the Japanese Navy's fleet destroyer. It fought through major naval battles from the start of the war to the Battle of Cape Bōno (Yamato's suicide attack).
+**Technical Breakthrough:** With the advent of the post-treaty era, the engine section (optimization of high-temperature, high-pressure boilers) and hull design of the Asashio-class were further refined, achieving both a long cruising range (5,000 nautical miles at 18 knots) and a high speed (35.5 knots), making it the perfected form of the Japanese Navy's fleet destroyer. It fought through major naval battles from the start of the war to the Battle of Cape Bōno (Yamato's suicide attack).
 </details>
 
 ### Akizuki class anti-aircraft destroyer
@@ -101,7 +102,7 @@ Technical Breakthrough: With the advent of the post-treaty era, the engine secti
 <summary>contents</summary>
 
 Akizuki (Akizuki-class: Commissioned June 1942 — Sunk October 25, 1944, Battle of Cape Engaño)
-Technical Breakthrough: A departure from the conventional "fleet destroyer primarily focused on torpedo warfare (torpedo attacks)," it was developed as an anti-aircraft destroyer to protect task forces from enemy aircraft. To accommodate the newly developed long-range 10cm high-angle guns (four twin Type 98 10cm high-angle guns, 8 guns total) and Type 94 anti-aircraft fire control system, its standard displacement was increased to approximately 2,700 tons, comparable to that of a light cruiser.
+**Technical Breakthrough:** A departure from the conventional "fleet destroyer primarily focused on torpedo warfare (torpedo attacks)," it was developed as an anti-aircraft destroyer to protect task forces from enemy aircraft. To accommodate the newly developed long-range 10cm high-angle guns (four twin Type 98 10cm high-angle guns, 8 guns total) and Type 94 anti-aircraft fire control system, its standard displacement was increased to approximately 2,700 tons, comparable to that of a light cruiser.
 </details>
 
 ### Matsu class First-class destroyer 
