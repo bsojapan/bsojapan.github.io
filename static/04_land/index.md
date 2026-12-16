@@ -82,7 +82,7 @@ Glico is also the company behind the illuminated sign in Dotonbori, Osaka. The f
 - [55億個のおもちゃに宿る、創意工夫の精神(The spirit of ingenuity resides in 5.5 billion toys.)](https://www.glico.com/jp/health/contents/omocha/)
 - [あの頃のグリコサインがジオラマに！(The Glico sign from back then is now a diorama!)](https://www.glico.com/jp/health/contents/tokubetsuten/)
   
-Time passed, and in 2002 Takara planned and Kaiyodo manufactured "World Tank Museum," a candy toy series of pre-painted 1/144 scale tanks, each packed with a small piece of ramune candy.
+Time passed, and in 2002 Takara planned and Kaiyodo manufactured "World Tank Museum," a candy toy series of pre-painted 1/144 scale tanks, each packed with a few small ramune candy.
 The aim was to use the candy distribution route rather than the plastic model kit route. Hobby shops are few and attract a limited number of customers, while supermarkets and convenience stores are everywhere and are visited by far more people. By adding candy, the models could be sold as confectionery in those stores.
 Distribution is divided by territory: confectionery and hobby models normally go through different routes. So these tanks were rarely seen in hobby shops, but filled the candy aisles. Since the boom, electronics retailers, which belong to neither camp, have carried them in their toy sections, and still do today.
 
