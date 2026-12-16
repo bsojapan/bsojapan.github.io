@@ -164,7 +164,7 @@ From 1934 onward, it remained moored and used as a training ship.
 In the Yokosuka air raid (July 18, 1945), at the end of the Pacific War, it caught fire, was severely damaged, and sank to the bottom. It was dismantled after the war.
 - Yashima  
   It sank after hitting a mine during the blockade of Port Arthur.
-  </details>
+</details>
 
 #### Shikishima class battleship 
 {% capture my_tiles %}
