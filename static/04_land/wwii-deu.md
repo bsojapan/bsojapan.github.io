@@ -1,2 +1,22 @@
 ---
 ---
+  - Germany (German Reich / Greater German Reich)
+    - Panzerkampfwagen 38(t)
+    - Panzerkampfwagen II Ausf. F
+    - Panzerkampfwagen III Ausf. G (late production)
+    - Panzerkampfwagen IV Ausf. J medium tank
+    - Jagdpanzer 38(t) Hetzer light tank destroyer
+    - Panther Ausf. G medium tank
+    - Jagdpanther heavy tank destroyer
+    - Tiger (P) Porsche-type prototype
+    - Tiger I (early production) heavy tank
+    - Tiger I (late production) heavy tank
+    - Tiger II (King Tiger) Henschel-turret heavy tank
+    - Jagdtiger heavy tank destroyer
+    - Nashorn / Hornisse tank destroyer
+    - Elefant heavy tank destroyer
+    - 8.8 cm Flak 36 anti-aircraft gun
+    - Fieseler Fi 156 Storch liaison aircraft
+    - Kübelwagen
+    - Ferdinand heavy tank destroyer
+    - Sd.Kfz. 251 Ausf. D half-track
