@@ -106,6 +106,9 @@ The four remaining battleships (Mikasa, Asahi, Fuji, and Shikishima) intercepted
 **Reinforcements from the Baltic (Beginning October 1904)**
 Russia dispatched its Baltic Fleet (officially designated as the 2nd Pacific Squadron, later joined by the 3rd Pacific Squadron) on a grueling voyage—with its main battle line sailing around the Cape of Good Hope—to provide relief. Upon uniting, the combined fleet consisted of 38 vessels in total—including 8 battleships, 3 armored cruisers, and 3 armored coastal defense ships—with four state-of-the-art Borodino-class battleships, led by the flagship Knyaz Suvorov, forming the core of the battle line.
 
+** Battle of Hill 203 (November 26, 1904 – December 5, 1904)**
+The Japanese fleet, fearing further losses from mines, was unable to move as the Russian fleet returned to Port Arthur. With the Baltic Fleet approaching, the Japanese Army, tasked with indirect bombardment, launched an attack on the permanent concrete fortress adjacent to Port Arthur, built by the Russians. The assault on the machine gun and barbed wire defenses took 10 days, resulting in 5,000 dead and numerous wounded, but they managed to secure an observation post on the adjacent high ground. Land-based artillery fire using a 28cm howitzer then annihilated the fleet at Port Arthur in a few days.
+
 </details>
  
 ### The Combined Fleet of the Imperial Japanese Navy
