@@ -109,7 +109,8 @@ Russia dispatched its Baltic Fleet (officially designated as the 2nd Pacific Squ
 **Battle of Hill 203 (November 26, 1904 – December 5, 1904)**
 The Japanese fleet, fearing further losses from mines, was unable to move as the Russian fleet returned to Port Arthur. With the Baltic Fleet approaching, the Japanese Army, tasked with indirect bombardment, launched an attack on the permanent concrete fortress adjacent to Port Arthur, built by the Russians. The assault on the machine gun and barbed wire defenses took 10 days, resulting in 5,000 dead and numerous wounded, but they managed to secure an observation post on the adjacent high ground. Land-based artillery fire using a 28cm howitzer then annihilated the fleet at Port Arthur in a few days.
 
-At that time, the Baltic fleet had just arrived at Madacastar. And they ended up waiting for the Third Pacific Fleet as reinforcements.
+On 29 December 1984, the Baltic fleet had just arrived at Madacastar and they received news of Port Arthur's surrender.
+They ended up waiting for the Third Pacific Fleet as reinforcements.
 </details>
  
 ### The Combined Fleet of the Imperial Japanese Navy
