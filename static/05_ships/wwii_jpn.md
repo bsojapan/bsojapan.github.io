@@ -107,7 +107,7 @@ Technical Breakthrough: A departure from the conventional "fleet destroyer prima
 </details>
 
 ### Matsu class First-class destroyer 
-% capture my_tiles %}
+{% capture my_tiles %}
 
 {% endcapture %}
 {% include multitile.html data=my_tiles size="150" %}
