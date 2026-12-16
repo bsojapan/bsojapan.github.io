@@ -11,7 +11,7 @@ Military ships
 
 ## destroyers
 
-<details>
+<details markdown="1">
   
 <summary>table</summary>
 
