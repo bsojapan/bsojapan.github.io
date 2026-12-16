@@ -145,6 +145,17 @@ The first-class battleships that formed the core of the Combined Fleet were all 
   
   <summary>contents</summary>
 
+ The Fuji-class battleships were ordered as a countermeasure against the Qing Dingyuan and Zhenyuan.
+They combined the Royal Sovereign-class battleship, which improved the seaworthiness of the British Tragulfa-class, with the technology of the subsequent Majestic-class battleship.
+Numerically, the armor thickness surpassed that of the Yamato-class, but the materials were different.
+The main guns were reinforced with fully armored turrets,
+and mounted twin-barreled, yet-to-be-standardized, latest Armstrong 30.5cm (40 caliber) guns.
+Because the ammunition feeder was separate from the turret, it was necessary to return the ammunition towards the bow during resupply,
+and therefore, a dangerous storage compartment for 10 rounds was located inside the turret.
+The external layout, from bow to bow, consisted of:
+the main guns, a box-shaped bridge with a military mast topped with rapid-fire machine guns,
+a single-row arrangement of funnels (unlike the parallel arrangement of the British),
+and behind that another military mast and aft main guns.
   </details>
 
 
