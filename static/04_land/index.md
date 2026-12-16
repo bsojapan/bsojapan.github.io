@@ -73,24 +73,25 @@ Why are such tiny models being manufactured and sold?
 
 A free gift included with Kellogg's cereal.
 
-The toys of Kellogg's cereal, which was at its peak in the 1950s and 1960s, is said to have originated with a children's book from 1909.
+The toys in Kellogg's cereal, which peaked in the 1950s and 1960s, are said to have originated with a children's book from 1909.
 
 - [THE HISTORY OF TOYS IN AMERICAN KIDS’ BREAKFAST CEREALS](https://wordsfrom.us/2024/06/toys-in-cereals/)
 - [Kellogg is putting toys back into some cereal boxes as a ‘Toy Story 5' tie-in](https://apnews.com/article/kellogg-toys-cereal-box-6502183e03fa51a9786a36c5dfb4a40f)
 
 Kellogg's cereal was first launched in Japan in 1963, and it seems the promotional items started with paper masks.
 
-The most classic promotional item from a Japanese manufacturer for kids is the familiar caramel candy, known as "Glico's freebies."
-That's right, it's the Glico illuminated sign in Dotonbori, Osaka, famous as one of Japan's icons. It started with picture cards in 1922.
+Glico Caramel is famous for its toy "freebies" (omake) in Japan.  
+Glico is also the company behind the illuminated sign in Dotonbori, Osaka. The freebies started with picture cards in 1922.
 - [55億個のおもちゃに宿る、創意工夫の精神(The spirit of ingenuity resides in 5.5 billion toys.)](https://www.glico.com/jp/health/contents/omocha/)
 - [あの頃のグリコサインがジオラマに！(The Glico sign from back then is now a diorama!)](https://www.glico.com/jp/health/contents/tokubetsuten/)
 
-Time passed, and in 2002, Takara and Kaiyodo planned and sold "World Tank Museum," a candy toy series consisting of 1/144 scale painted tank models with a small amount of ramune candy attached. The aim was to utilize the candy distribution route rather than the plastic model kit distribution route. It's a bit surprising that there are strict territorial boundaries for selling these items based on whether or not they contain candy, then these tank models were never sold in few model shops, but rather in the candy aisles of numerous local supermarkets and convenience stores.
-Recently, even neutral electronics retailers are selling them in the toy section.
+Time passed, and in 2002, Takara planned and Kaiyodo manufactured "World Tank Museum," a candy toy series consisting of 1/144 scale painted tank models with a small amount of ramune candy attached. 
+The aim was to utilize the candy distribution route rather than the plastic model kit distribution route. 
+Distribution was split by whether a product contained candy: these tanks were rarely sold in hobby shops, but appeared in the candy aisles of supermarkets and convenience stores. Today even electronics retailers stock them in their toy sections.
 
 In 2004, they similarly released the 1/200 F-15 / F-4 series "World Wings Museum," but it was short-lived.
-Eventually, the 1/144 scale small military aircraft and tank series was established, primarily by 
-Doyusha, CafeReo(planner) in fast, and later by SWEET, PLATZ, and F-toys Confect(planner) which had separated from Furuta Confectionery. Nowadays, even without candy, this series of small painted models in small package is classified as "shokugan" (candy toys). Although they are niche, they seem to be influencing the activity of 1/144 scale aircraft models as well. Perhaps a major factor is that we've accumulated a certain amount of mold stock.
+Eventually, the 1/144 scale small military aircraft and tank series was established, first by Doyusha and CafeReo (planner), and later by SWEET, PLATZ and F-toys Confect (planner, a spin-off of Furuta Confectionery.) 
+Nowadays, even without candy, this series of small painted models in small package is classified as "shokugan" (candy toys). Although they are niche, they seem to be influencing the activity of 1/144 scale aircraft models as well. The shokugan boom has also helped keep 1/144 scale models an appealing, evolving genre: the growing variety of molds has widened the product lineup for all kinds of subjects.
 
 Takara planning, Kaiyodo production “World Tank Museum Series 01” (2002.7.), “Series 02” (2002.8.), “Series 03” (2003.1.), “Series 09” (2006.4), F-toys Confect planning “ World Tank Museum Kit” (1-6, 2013-2021), Doyusha “Micro Armor” series (manufactured by dragon model). The scale is 1/144.
 
