@@ -59,7 +59,7 @@ Bridging to the Next Generation (Asashio-class): As a result, the center of grav
 </details>
 
 ### Asashio class first class destroyer
- {% capture my_tiles %}
+{% capture my_tiles %}
 
 {% endcapture %}
 {% include multitile.html data=my_tiles size="150" %}
@@ -106,7 +106,7 @@ Akizuki (Akizuki-class: Commissioned June 1942 — Sunk October 25, 1944, Battle
 Technical Breakthrough: A departure from the conventional "fleet destroyer primarily focused on torpedo warfare (torpedo attacks)," it was developed as an anti-aircraft destroyer to protect task forces from enemy aircraft. To accommodate the newly developed long-range 10cm high-angle guns (four twin Type 98 10cm high-angle guns, 8 guns total) and Type 94 anti-aircraft fire control system, its standard displacement was increased to approximately 2,700 tons, comparable to that of a light cruiser.
 </details>
 
-### Matsu class destroyer 
+### Matsu class First-class destroyer 
 % capture my_tiles %}
 https://64.media.tumblr.com/b94c752efedc943cdc0595b0c6c64d0f/e7d147484085fbc3-02/s2048x3072/9e7fbfbe47ed6abde082b5c3c0aa21c2d696f764.jpg|https://www.tumblr.com/webcateyes/801531061428469760/the-hamakaze-was-a-first-class-destroyer-of-the?source=share
 {% endcapture %}
