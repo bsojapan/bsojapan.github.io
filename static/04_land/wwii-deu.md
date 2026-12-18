@@ -42,6 +42,48 @@ Military Tank
   
   <summary>contents</summary>
 
+
+第一次大戦におけるドイツの戦車運用
+
+• 国産戦車「A7V」：1918年の春から実戦に投入しました。巨大な箱型の車体に18人もの乗員が乗り込む独特の戦車でしたが、生産数はわずか20両にとどまりました。
+• 鹵獲（ろかく）戦車（Beutepanzer）：ドイツ軍の戦車部隊の主力は、実は戦場でイギリス軍から奪って修理・改造したマークIV戦車などでした。その数は自国製のA7Vよりも多い数十両〜約170両（運用実態のあるもの）にのぼります。
+• 史上初の戦車戦：1918年4月のヴィレ＝ブルトヌーの戦いでは、ドイツのA7V（3両）とイギリスのマークIV（3両）が激突し、世界で初めての「戦車同士の戦闘」が発生しています。
+結果はドイツ1両装甲不能放棄撤退です。
+
+第一次大戦の主要国・戦車生産数の比較
+
+戦車を発明し大量投入したイギリス・フランスに対し、ドイツは戦車開発への着手が遅れ、資源不足もあって量産できませんでした。
+
+国	主な戦車	大戦中の生産数（目安）
+フランス	ルノー FT-17、サン・シャモンなど	約3,800〜4,000両
+イギリス	マークI 〜 マークV、ホイペットなど	約2,600〜2,800両
+ドイツ	A7V (＋イギリス製などの鹵獲戦車)	20両 (国産のみ)
+
+※このほかアメリカやイタリアもごく少数の試作・導入を行いましたが、実戦運用の中心は英・仏と、それに対抗したドイツでした。
+
+バルバロッサ作戦開始（1941年6月）までのドイツ軍の戦車構成は、本来は訓練用の軽戦車（I号・II号）が数の大半を占める状態から、中戦車（III号・IV号）とチェコ製の38(t)戦車を中心とする編成へ徐々に移行する過渡期でした。
+パンサー戦車が登場する1943年より前の、ご指定の4つの節目における各戦車の投入数（配備・保有数）は以下の通りです。
+
+時期別の主要戦車 投入・保有数の推移
+
+
+時期	|Panzer I|	Panzer II|	Panzer 38(t)|	Panzer III|	Panzer IV|	備考・構成の特徴
+---|---|---|---|---|---|---
+At the end of World War I（November 1918）|	0	|0	|0	|0	|0	|戦車はA7V（約20両）や鹵獲戦車のみ。のちに条約で戦車保有を禁止。
+At the time of the annexation of Austria (March 1938)|	約1,400〜1,500(全軍保有)|	約300〜400(全軍保有)	|0(未併合)	|Dozens of units (prototype/early models)	|Several dozen units (early model)	|It was an occupation, not a battle. The majority of the operational force consisted of Panzer I and II tanks, with only a very small number of Panzer III and IV tanks.
+During the invasion of Poland (September 1939)|	約1,445	|約1,223	|約59〜100
+(In addition, 35(t) approximately 112)	|約98	|約211	|Panzer I and Panzer II accounted for approximately 80% of the total. The 38(t) tanks acquired through the annexation of Czechoslovakia compensated for the shortage of combat power.
+During Operation Barbarossa (June 1941)	|約180〜300(前線投入分)	|約746〜1,074	|約625〜754(他に35(t)約160)|	約965〜1,440	|約439〜572	|The Panzer III became the main battle tank. Light tanks such as the Panzer II and 38(t) still accounted for about half of the total fleet.
+
+※資料によって「全軍の総保有数」「修理中を含む数」「作戦への実戦投入数」の基準が異なるため、代表的な数値の幅で記載しています。このほか各時期とも指揮戦車（Befehlswagen）やIII号突撃砲などが別途存在します。
+
+各時期における構成のポイント
+
+• 第一次大戦終了時（1918年）：当時のドイツ軍はA7V突撃戦車などを運用していましたが、翌1919年のヴェルサイユ条約で戦車の開発・保有が全面禁止されたため、このリストの戦車はすべて未開発です。
+• オーストリア併合時（1938年3月）：再軍備宣言（1935年）から間もなく、機甲師団の編成を急いでいた時期です。I号戦車（機関銃のみ装備）とII号戦車（20mm機関砲装備）が中心で、進駐作戦には第2機甲師団などが投入されました。
+• ポーランド侵攻時（1939年9月）：本来の主力となるはずのIII号・IV号戦車の生産が間に合わず、全体の約8割が軽戦車（I号・II号）という苦しい台所事情でした。1939年3月のチェコスロバキア解体で接収した優秀な軽戦車（35(t)や38(t)）が、実戦の穴を埋める重要な役割を果たしました。
+• バルバロッサ作戦開始時（1941年6月）：フランス戦の戦訓を経てIII号戦車（37mm砲から50mm砲へ強化）の増産が進み、ようやく機甲師団の中核となりました。また、38(t)戦車も信頼性の高さから多数が投入されています。ただし、ソ連のT-34やKV-1といった重装甲戦車に対しては火力・装甲ともに力不足が露呈し、のちのIV号戦車長砲身化やパンサー開発へとつながっていきます。
+
 </details>
 
 ## Vehicles
