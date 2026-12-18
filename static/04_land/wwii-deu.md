@@ -103,15 +103,19 @@ https://64.media.tumblr.com/41f27477523d98e0c61583a401cd729c/d9acbdbbbeb3d140-ce
 
 </details>
 
-### vehicle name
+### TIGER I Late Model Heavy Tank
 {% capture my_tiles %}
-
+https://64.media.tumblr.com/90857ddf810c6cdd5f06d73bae6cd597/8508a0fe6e8007f5-5d/s1280x1920/241a2a6e3d8b8fccef63864532f7f12c275c1710.jpg|https://www.tumblr.com/webcateyes/836324730289242112/tiger-i-late-model-heavy-tank
 {% endcapture %}
 {% include multitile.html data=my_tiles size="150" %}
 <details markdown="1">
   
   <summary>contents</summary>
 
+A German main battle tank. The later model was manufactured and used in 1944-1945, the year before the end of the war.
+
+- German ace tank commander Wittmann’s Tiger tank. He was eventually destroyed by an ambush with an M4 in his Yakut Tiger.
+- This is also a rare version. But what does this tank mean? It’s a parody of Japanese style. If you paint it red, it will move three times faster!
 </details>
 
 ### vehicle name
