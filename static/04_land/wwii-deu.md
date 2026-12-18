@@ -85,7 +85,7 @@ https://64.media.tumblr.com/2cab9ecf3e58d42944ed8569aedd06c3/3a7010dcda4aea74-1d
 {% capture my_tiles %}
 https://64.media.tumblr.com/699d07dafa14a499f5421e8fd3647e9f/071eff4a82a5eb88-c4/s1280x1920/da5c4deaacf9ce5d926d16491e826358f5ba32cb.jpg|https://www.tumblr.com/webcateyes/836326548895318016/tiger-porsche-type-prototype?source=share
 {% endcapture %}
-{% include multitile.html data=my_tiles size="450" %}
+{% include multitile.html data=my_tiles size="150" %}
 <details markdown="1">
   
   <summary>contents</summary>
