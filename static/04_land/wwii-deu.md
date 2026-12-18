@@ -70,9 +70,9 @@ Military Tank
 時期	|Panzer I|	Panzer II|	Panzer 38(t)|	Panzer III|	Panzer IV|	備考・構成の特徴
 ---|---|---|---|---|---|---
 At the end of World War I（November 1918）|	0	|0	|0	|0	|0	|戦車はA7V（約20両）や鹵獲戦車のみ。のちに条約で戦車保有を禁止。
-At the time of the annexation of Austria (March 1938)|	約1,400〜1,500(全軍保有)|	約300〜400(全軍保有)	|0(未併合)	|Dozens of units (prototype/early models)	|Several dozen units (early model)	|It was an occupation, not a battle. The majority of the operational force consisted of Panzer I and II tanks, with only a very small number of Panzer III and IV tanks.
+At the time of the annexation of Austria (March 1938)|	約1,400〜1,500 |	約300〜400	|0 (未併合)	|Dozens of units (prototype/early models)	|Several dozen units (early model)	|The entire army possess. It was an occupation, not a battle. The majority of the operational force consisted of Panzer I and II tanks, with only a very small number of Panzer III and IV tanks.
 During the invasion of Poland (September 1939)|	約1,445	|約1,223	|約59〜100(In addition, 35(t) approximately 112)	|約98	|約211	|Panzer I and Panzer II accounted for approximately 80% of the total. The 38(t) tanks acquired through the annexation of Czechoslovakia compensated for the shortage of combat power.
-During Operation Barbarossa (June 1941)	|約180〜300(前線投入分)	|約746〜1,074	|約625〜754(他に35(t)約160)|	約965〜1,440	|約439〜572	|The Panzer III became the main battle tank. Light tanks such as the Panzer II and 38(t) still accounted for about half of the total fleet.
+During Operation Barbarossa (June 1941)	|約180〜300 (前線投入分)	|約746〜1,074	|約625〜754(他に35(t)約160)|	約965〜1,440	|約439〜572	|The Panzer III became the main battle tank. Light tanks such as the Panzer II and 38(t) still accounted for about half of the total fleet.
 
 ※資料によって「全軍の総保有数」「修理中を含む数」「作戦への実戦投入数」の基準が異なるため、代表的な数値の幅で記載しています。このほか各時期とも指揮戦車（Befehlswagen）やIII号突撃砲などが別途存在します。
 
