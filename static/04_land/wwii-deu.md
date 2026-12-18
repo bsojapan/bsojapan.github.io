@@ -74,7 +74,7 @@ Military Tank
 {% capture my_tiles %}
 https://64.media.tumblr.com/2cab9ecf3e58d42944ed8569aedd06c3/3a7010dcda4aea74-1d/s540x810/7d4c86cddd28279e72fbb822964d45f9b2405c00.jpg|https://www.tumblr.com/webcateyes/836327453912858624/jagdpanther-heavy-tank-destroyer-germany?source=share
 {% endcapture %}
-{% include multitile.html data=my_tiles size="450" %}
+{% include multitile.html data=my_tiles size="180" %}
 <details markdown="1">
   
   <summary>contents</summary>
