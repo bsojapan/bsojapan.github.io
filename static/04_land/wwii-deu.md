@@ -5,7 +5,7 @@ permalink: /static/04_land/wwii-deu.html
 image_back: "/assets/images/p_wall_ground.jpg"
 ---
 
-Military ships
+Military Tank
 
 <details markdown="1">
   
