@@ -7,6 +7,9 @@ image_back: "/assets/images/p_wall_ground.jpg"
 
 Military ships
 
+<details markdown="1">
+  
+  <summary>index</summary>
 
   - Germany (German Reich / Greater German Reich)
     - Panzerkampfwagen 38(t)
@@ -28,7 +31,8 @@ Military ships
     - Kübelwagen
     - Ferdinand heavy tank destroyer
     - Sd.Kfz. 251 Ausf. D half-track
-   
+  </details>
+  
 ## Introduction
 {% capture my_tiles %}
 |https://webcateyes.tumblr.com/archive
