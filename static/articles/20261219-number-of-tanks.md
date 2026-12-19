@@ -14,14 +14,14 @@ Because each nation pursued development in secret, early tanks took on vastly di
 ##  the Sturmpanzerwagen A7V
 
 Named the Sturmpanzerwagen A7V, this was the first production tank developed by the German Empire during World War I, though only 20 units were ever built. 
-• Hull & Armor: It featured a flattened pyramidal front and convex side profiles. Measuring 8.00 m in overall length (7.34 m hull length) and 3.3 m in height, the vehicle weighed over 30 tons. Its frontal armor was 30 mm thick—more than double that of the British Mark IV.
-• Armament & Crew: Operating much like a "moving pillbox," it carried a crew of roughly 18 to 25 soldiers. It was armed with six 7.92 mm heavy machine guns covering the sides and rear, and a single 5.7 cm cannon in the front with a limited traverse. Equipped with armor-piercing rounds, it possessed sufficient firepower to engage even the British "Male" Mark IV, which mounted two 5.7 cm guns.
-• Weaknesses: Because its chassis relied on tracks adapted from agricultural tractors, its mobility and cross-country performance were extremely poor, frequently causing it to become bogged down in trenches and mud or overturn.
+- Hull & Armor: It featured a flattened pyramidal front and convex side profiles. Measuring 8.00 m in overall length (7.34 m hull length) and 3.3 m in height, the vehicle weighed over 30 tons. Its frontal armor was 30 mm thick—more than double that of the British Mark IV.
+- Armament & Crew: Operating much like a "moving pillbox," it carried a crew of roughly 18 to 25 soldiers. It was armed with six 7.92 mm heavy machine guns covering the sides and rear, and a single 5.7 cm cannon in the front with a limited traverse. Equipped with armor-piercing rounds, it possessed sufficient firepower to engage even the British "Male" Mark IV, which mounted two 5.7 cm guns.
+- Weaknesses: Because its chassis relied on tracks adapted from agricultural tractors, its mobility and cross-country performance were extremely poor, frequently causing it to become bogged down in trenches and mud or overturn.
 
-German Tank Operations in World War I
+## German Tank Operations in World War I
 
-• The First Tank-vs-Tank Battle: In late April 1918, during the Second Battle of Villers-Bretonneux, the German army launched a massive preliminary bombardment using poison gas (mustard gas) shells before advancing its tank units the following day. On this battlefield, three German A7Vs clashed with three British Mark IVs, resulting in the world's first tank-on-tank engagement. The battle ended with one German A7V being hit, overturning, and becoming immobilized, forcing its crew to abandon the vehicle and retreat.
-• Reliance on Captured Tanks (Beutepanzer): The actual backbone of Germany's tank force consisted of Beutepanzer—captured enemy tanks such as British Mark IVs that were repaired and modified on the battlefield. Approximately 170 captured tanks saw active service, far outnumbering the 20 domestically produced A7Vs.
+- The First Tank-vs-Tank Battle: In late April 1918, during the Second Battle of Villers-Bretonneux, the German army launched a massive preliminary bombardment using poison gas (mustard gas) shells before advancing its tank units the following day. On this battlefield, three German A7Vs clashed with three British Mark IVs, resulting in the world's first tank-on-tank engagement. The battle ended with one German A7V being hit, overturning, and becoming immobilized, forcing its crew to abandon the vehicle and retreat.
+- Reliance on Captured Tanks (Beutepanzer): The actual backbone of Germany's tank force consisted of Beutepanzer—captured enemy tanks such as British Mark IVs that were repaired and modified on the battlefield. Approximately 170 captured tanks saw active service, far outnumbering the 20 domestically produced A7Vs.
 
 **Comparison of Tank Production Among Major WWI Powers**
 In contrast to Britain and France—which invented the tank and deployed it in massive numbers—Germany was never able to establish mass production due to its delayed start and severe resource shortages.
