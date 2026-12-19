@@ -31,11 +31,12 @@ France |Renault FT-17, Saint-Chamond, etc. |Approximately 3,800-4,000 units
 United Kingdom |Mark I to Mark V, Whippet, etc. |Approximately 2,600-2,800 units
 Germany |A7V (plus captured tanks from Britain, etc.) |20 units (domestically produced only)
 
-※このほかアメリカやイタリアもごく少数の試作・導入を行いましたが、実戦運用の中心は英・仏と、それに対抗したドイツでした。
+※In addition, the United States and Italy also produced and introduced a very small number of prototypes, but the main players in actual combat use were Britain and France, and Germany, which countered them.
 
-- バルバロッサ作戦開始（1941年6月）までのドイツ軍の戦車構成は、本来は訓練用の軽戦車（I号・II号）が数の大半を占める状態から、中戦車（III号・IV号）とチェコ製の38(t)戦車を中心とする編成へ徐々に移行する過渡期でした。
+- 
 
 ## 戦間期のドイツの動き
+バルバロッサ作戦開始（1941年6月）までのドイツ軍の戦車構成は、本来は訓練用の軽戦車（I号・II号）が数の大半を占める状態から、中戦車（III号・IV号）とチェコ製の38(t)戦車を中心とする編成へ徐々に移行する過渡期でした。
 
 ## 第二次世界大戦開始頃のドイツの戦車の状況
 
@@ -46,11 +47,12 @@ Germany |A7V (plus captured tanks from Britain, etc.) |20 units (domestically pr
 時期	|Panzer I|	Panzer II|	Panzer 35(t)/38(t)|	Panzer III|	Panzer IV|	備考・構成の特徴
 ---|---|---|---|---|---|---
 At the end of World War I（November 1918）|	0	|0	|0	|0	|0	|The only tanks available were A7Vs (about 20 units) and captured tanks. Later, a treaty prohibited the possession of tanks.
-At the time of the annexation of Austria (March 1938)|	約 1,400〜1,500 |	約 300〜400	|0 (Unmerged)	|Dozens of units  (prototype/early models)	|Several dozen units (early model)	|The entire army possess. It was an occupation, not a battle. The majority of the operational force consisted of Panzer I and II tanks, with only a very small number of Panzer III and IV tanks.
-During the invasion of Poland (September 1939)|	約 1,445	|約 1,223	|35(t): approximately 112,   38(t): approximately 59〜100 |約98	|約211	|Panzer I and Panzer II accounted for approximately 80% of the total. The 38(t) tanks acquired through the annexation of Czechoslovakia compensated for the shortage of combat power.
-During Operation Barbarossa (June 1941)	|約 180〜300 (前線投入分)	|約 746〜1,074	|35(t): 約 160,   38(t): 約 625〜754 |	約 965〜1,440	|約 439〜572	|The Panzer III became the main battle tank. Light tanks such as the Panzer II and 38(t) still accounted for about half of the total fleet.
+At the time of the annexation of Austria (March 1938)|	1,400〜1,500 |	300〜400	|0 (Unmerged)	|Dozens of units  (prototype/early models)	|Several dozen units (early model)	|The entire army possess. It was an occupation, not a battle. The majority of the operational force consisted of Panzer I and II tanks, with only a very small number of Panzer III and IV tanks.
+During the invasion of Poland (September 1939)|	~1,445	|~1,223	|35(t): ~112,   38(t): 59〜100 |~98	|~211	|Panzer I and Panzer II accounted for approximately 80% of the total. The 38(t) tanks acquired through the annexation of Czechoslovakia compensated for the shortage of combat power.
+During Operation Barbarossa (June 1941)	|180〜300 (前線投入分)	| 746〜1,074	|35(t): ~160,   38(t): 625〜754 |	965〜1,440	|439〜572	|The Panzer III became the main battle tank. Light tanks such as the Panzer II and 38(t) still accounted for about half of the total fleet.
 
-※資料によって「全軍の総保有数」「修理中を含む数」「作戦への実戦投入数」の基準が異なるため、代表的な数値の幅で記載しています。このほか各時期とも指揮戦車（Befehlswagen）やIII号突撃砲などが別途存在します。
+※Because different sources use different criteria for "total number of tanks held by the entire army," "number including those under repair," and "number deployed in actual combat," the figures listed are representative ranges. In addition, command tanks (Befehlswagen) and StuG III assault guns also existed separately during each period.
+
 
 各時期における構成のポイント
 
@@ -72,13 +74,13 @@ Hetzer (Light Tank Destroyer) | Tank Destroyer | ~2,584 | 5.3% | Small tank dest
 Jagdpanzer IV (L/48, L/70) Lang| Tank Destroyer | ~1,977 | 4.0% | Low-profile, ambush-oriented vehicle based on the Panzer IV chassis
 Panzer I | Light Tank | ~1,893 | 3.9% | Pre-war to early war (used for training and in actual combat)
 Wespe, Hummel, Grille, etc. | Self-Propelled Howitzer | ~1,875 | 3.8% | Self-propelled artillery providing fire support for armored divisions
-Panzer II | Light Tank | Approx. 1,856 units | 3.8% | Mainstay in the early war (later repurposed for reconnaissance or as chassis for self-propelled guns)
-35(t) / 38(t) Tanks | Light Tank | Approx. 1,630 units | 3.3% | Czech-made vehicles (seized or produced; mainstay in the early war)
-Panzer VI Tiger I | Heavy Tank | Approx. 1,347 units | 2.7% | Late 1942–1944 (deployed to independent heavy tank battalions)
-Sturmgeschütz IV (StuG IV) | Assault Gun | Approx. 1,141 units | 2.3% | Produced to compensate for the shortfall in StuG III production caused by Allied bombing
-Panzer VI Ausf. B Tiger II | Heavy Tank | Approx. 492 units | 1.0% | 1944–end of the war ("King Tiger")
-Jagdpanther | Tank Destroyer | Approx. 415 units | 0.8% | High-performance vehicle; Panther chassis mounting an 88mm gun
-Jagdtiger / Elefant | Heavy Tank Destroyer | Approx. 178 units | 0.4% | Super-heavy vehicles mounting 128mm or 88mm guns (produced in small numbers)
+Panzer II | Light Tank | ~1,856 units | 3.8% | Mainstay in the early war (later repurposed for reconnaissance or as chassis for self-propelled guns)
+35(t) / 38(t) Tanks | Light Tank | ~1,630  | 3.3% | Czech-made vehicles (seized or produced; mainstay in the early war)
+Panzer VI Tiger I | Heavy Tank | ~1,347  | 2.7% | Late 1942–1944 (deployed to independent heavy tank battalions)
+Sturmgeschütz IV (StuG IV) | Assault Gun | ~1,141  | 2.3% | Produced to compensate for the shortfall in StuG III production caused by Allied bombing
+Panzer VI Ausf. B Tiger II | Heavy Tank | ~492  | 1.0% | 1944–end of the war ("King Tiger")
+Jagdpanther | Tank Destroyer | ~415  | 0.8% | High-performance vehicle; Panther chassis mounting an 88mm gun
+Jagdtiger / Elefant | Heavy Tank Destroyer | ~178  | 0.4% | Super-heavy vehicles mounting 128mm or 88mm guns (produced in small numbers)
 --- | --- |---|---|---
 Total | — | Approx. 49,054 units | 100.0% | Excludes anti-aircraft tanks, armored personnel carriers, and armored cars
 
