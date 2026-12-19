@@ -56,6 +56,7 @@ Military Tank
 資源不足もあって量産できませんでした。
 
 Country |Main Tanks |Production figures during the war (approximate)
+---|---|---
 France |Renault FT-17, Saint-Chamond, etc. |Approximately 3,800-4,000 units
 United Kingdom |Mark I to Mark V, Whippet, etc. |Approximately 2,600-2,800 units
 Germany |A7V (plus captured tanks from Britain, etc.) |20 units (domestically produced only)
@@ -84,9 +85,28 @@ During Operation Barbarossa (June 1941)	|約 180〜300 (前線投入分)	|約 74
 - ポーランド侵攻時（1939年9月）：本来の主力となるはずのIII号・IV号戦車の生産が間に合わず、全体の約8割が軽戦車（I号・II号）という苦しい台所事情でした。1939年3月のチェコスロバキア解体で接収した優秀な軽戦車（35(t)や38(t)）が、実戦の穴を埋める重要な役割を果たしました。
 - バルバロッサ作戦開始時（1941年6月）：フランス戦の戦訓を経てIII号戦車（37mm砲から50mm砲へ強化）の増産が進み、ようやく機甲師団の中核となりました。また、38(t)戦車も信頼性の高さから多数が投入されています。ただし、ソ連のT-34やKV-1といった重装甲戦車に対しては火力・装甲ともに力不足が露呈し、のちのIV号戦車長砲身化やパンサー開発へとつながっていきます。
 
+**主要車両別の生産・運用台数と割合**
 
-
-1. 主要車両別の生産・運用台数と割合
+Vehicle Name | Classification | Production/Operational Numbers (Approx.) | Percentage of Total | Notes / Primary Period of Use
+---|---|---|---|---
+Sturmgeschütz III (including StuH 42) | Assault Gun | ~10,548 | 21.5% | Most-produced German armored vehicle (based on the Panzer III chassis)
+Panzer IV | Medium Tank | ~8,553 | 17.4% | The "workhorse" of the German military throughout the war
+Panzer V "Panther" | Medium Tank | ~5,995 | 12.2% | Main battle tank from mid-1943 until the end of the war
+Panzer III | Medium Tank | ~5,774 | 11.8% | Main tank during the early-to-mid war (production shifted to assault guns later)
+Marder I–III, Nashorn, etc. | Self-Propelled Anti-Tank Gun | ~2,796 | 5.7% | Improvised vehicles mounting powerful anti-tank guns on older chassis
+Hetzer (Light Tank Destroyer) | Tank Destroyer | ~2,584 | 5.3% | Small tank destroyer mass-produced from 1944 to the end of the war
+Jagdpanzer IV (L/48, L/70) | Tank Destroyer | ~1,977 | 4.0% | Low-profile, ambush-oriented vehicle based on the Panzer IV chassis
+Panzer I | Light Tank | ~1,893 | 3.9% | Pre-war to early war (used for training and in actual combat)
+Wespe, Hummel, Grille, etc. | Self-Propelled Howitzer | ~1,875 | 3.8% | Self-propelled artillery providing fire support for armored divisions
+Panzer II | Light Tank | Approx. 1,856 units | 3.8% | Mainstay in the early war (later repurposed for reconnaissance or as chassis for self-propelled guns)
+35(t) / 38(t) Tanks | Light Tank | Approx. 1,630 units | 3.3% | Czech-made vehicles (seized or produced; mainstay in the early war)
+Panzer VI Tiger I | Heavy Tank | Approx. 1,347 units | 2.7% | Late 1942–1944 (deployed to independent heavy tank battalions)
+Sturmgeschütz IV (StuG IV) | Assault Gun | Approx. 1,141 units | 2.3% | Produced to compensate for the shortfall in StuG III production caused by Allied bombing
+Panzer VI Ausf. B Tiger II | Heavy Tank | Approx. 492 units | 1.0% | 1944–end of the war ("King Tiger")
+Jagdpanther | Tank Destroyer | Approx. 415 units | 0.8% | High-performance vehicle; Panther chassis mounting an 88mm gun
+Jagdtiger / Elefant | Heavy Tank Destroyer | Approx. 178 units | 0.4% | Super-heavy vehicles mounting 128mm or 88mm guns (produced in small numbers)
+--- | --- |---|---|---
+Total | — | Approx. 49,054 units | 100.0% | Excludes anti-aircraft tanks, armored personnel carriers, and armored cars
 
 
 車両名	|分類	|生産・運用台数（目安）	|全体に占める割合	|備考・主な運用時期
