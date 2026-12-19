@@ -90,12 +90,13 @@ The German military hastily responded by mounting long-barreled 7.5cm guns onto 
 Thereafter, driven by the need to counter Soviet armor as well as Hitler's fixation on heavy armor and massive guns, German tank design escalated in size and firepower—from the Panther (Panzer V) to the Tiger I (Panzer VI) and the Tiger II. Yet these complex, costly new tanks suffered from sluggish production numbers. Combined with Allied strategic bombing and severe shortages of fuel and raw materials that crippled the Luftwaffe's air superiority and ground mobility, Germany gradually lost ground on all fronts.
 As the war situation deteriorated, Hitler repeatedly issued "stand fast" orders (*Haltebefehl*) forbidding tactical retreats or flexible mobile defense, thereby accelerating the attrition of Germany's remaining armored forces.
 
-**主要車両別の生産・運用台数と割合**
+
+Production and Operational Numbers and Proportions by Major Vehicle**
 
 Vehicle Name | Classification | Production/Operational Numbers (Approx.) | Percentage of Total | Notes / Primary Period of Use
 ---|---|---|---|---
-Sturmgeschütz III (including StuH 42) | Assault Gun | ~10,548 | 21.5% | Most-produced German armored vehicle (based on the Panzer III chassis). Short barreled version: Ausf. A--E, Long barreled version: Ausf. F, F8, G.
-Panzer IV | Medium Tank | ~8,553 | 17.4% | The "workhorse" of the German military throughout the war
+Sturmgeschütz III (including StuH 42) | Assault Gun | ~10,548 | 21.5% | Most-produced German armored vehicle (based on the Panzer III chassis). Short barreled version: Ausf. A--E, Long barreled version: Ausf. F, F8, G, plus the 10.5 cm howitzer-armed StuH 42
+Panzer IV | Medium Tank | ~8,553 | 17.4% | The "workhorse" of the German military throughout the war. Up-gunned from short-barreled to long-barreled 7.5 cm guns mid-war.
 Panzer V "Panther" | Medium Tank | ~5,995 | 12.2% | Main battle tank from mid-1943 until the end of the war
 Panzer III | Medium Tank | ~5,774 | 11.8% | Main tank during the early-to-mid war (production shifted to assault guns later)
 Marder I–III, Nashorn, etc. | Self-Propelled Anti-Tank Gun | ~2,796 | 5.7% | Improvised vehicles mounting powerful anti-tank guns on older chassis
@@ -103,8 +104,8 @@ Hetzer (Light Tank Destroyer) | Tank Destroyer | ~2,584 | 5.3% | Small tank dest
 Jagdpanzer IV (L/48, L/70) | Tank Destroyer | ~1,977 | 4.0% | Low-profile, ambush-oriented vehicle based on the Panzer IV chassis. "Lang" is the L/70 version.
 Panzer I | Light Tank | ~1,893 | 3.9% | Pre-war to early war (used for training and in actual combat)
 Wespe, Hummel, Grille, etc. | Self-Propelled Howitzer | ~1,875 | 3.8% | Self-propelled artillery providing fire support for armored divisions
-Panzer II | Light Tank | ~1,856 units | 3.8% | Mainstay in the early war (later repurposed for reconnaissance or as chassis for self-propelled guns)
-35(t) / 38(t) Tanks | Light Tank | ~1,630  | 3.3% | Czech-made vehicles (seized or produced; mainstay in the early war)
+Panzer II | Light Tank | ~1,856 | 3.8% | Mainstay in the early war (later repurposed for reconnaissance or as chassis for self-propelled guns)
+35(t) / 38(t) Tanks | Light Tank | ~1,630  | 3.3% | Czech-made vehicles (seized or produced; mainstay in the early war). Later repurposed as chassis for tank destroyers.
 Panzer VI Tiger I | Heavy Tank | ~1,347  | 2.7% | Late 1942–1944 (deployed to independent heavy tank battalions)
 Sturmgeschütz IV (StuG IV) | Assault Gun | ~1,141  | 2.3% | Produced to compensate for the shortfall in StuG III production caused by Allied bombing
 Panzer VI Ausf. B Tiger II | Heavy Tank | ~492  | 1.0% | 1944–end of the war ("King Tiger")
