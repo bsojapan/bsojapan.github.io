@@ -5,33 +5,26 @@ permalink: /static/articles/20261219-number-of-tanks.html
 image_back: "/assets/images/p_wall_ground.jpg"
 ---
 
-## Introduction
+## Tanks and combat vehicles in Germany as seen from the number of vehicles
 
 
-Tanks and combat vehicles in Germany as seen from the number of vehicles
+Tanks were developed in Britain and France during World War I. The name "tank" is said to originate from the British military's effort to keep the project secret by referring to the vehicles as steel water tanks in official documents.
+Because each nation pursued development in secret, early tanks took on vastly different shapes when they first appeared on the battlefield. Having started development later than its rivals, Germany utilized existing tractor technology to create a tank with a remarkably straightforward, box-like design.
 
+##  the Sturmpanzerwagen A7V
 
-## Introduction
-{% capture my_tiles %}
-|https://webcateyes.tumblr.com/archive
-{% endcapture %}
-{% include multitile.html data=my_tiles size="150" %}
-<details markdown="1">
-  
-  <summary>contents</summary>
+Named the Sturmpanzerwagen A7V, this was the first production tank developed by the German Empire during World War I, though only 20 units were ever built. 
+• Hull & Armor: It featured a flattened pyramidal front and convex side profiles. Measuring 8.00 m in overall length (7.34 m hull length) and 3.3 m in height, the vehicle weighed over 30 tons. Its frontal armor was 30 mm thick—more than double that of the British Mark IV.
+• Armament & Crew: Operating much like a "moving pillbox," it carried a crew of roughly 18 to 25 soldiers. It was armed with six 7.92 mm heavy machine guns covering the sides and rear, and a single 5.7 cm cannon in the front with a limited traverse. Equipped with armor-piercing rounds, it possessed sufficient firepower to engage even the British "Male" Mark IV, which mounted two 5.7 cm guns.
+• Weaknesses: Because its chassis relied on tracks adapted from agricultural tractors, its mobility and cross-country performance were extremely poor, frequently causing it to become bogged down in trenches and mud or overturn.
 
+German Tank Operations in World War I
 
-第一次大戦におけるドイツの戦車運用
+• The First Tank-vs-Tank Battle: In late April 1918, during the Second Battle of Villers-Bretonneux, the German army launched a massive preliminary bombardment using poison gas (mustard gas) shells before advancing its tank units the following day. On this battlefield, three German A7Vs clashed with three British Mark IVs, resulting in the world's first tank-on-tank engagement. The battle ended with one German A7V being hit, overturning, and becoming immobilized, forcing its crew to abandon the vehicle and retreat.
+• Reliance on Captured Tanks (Beutepanzer): The actual backbone of Germany's tank force consisted of Beutepanzer—captured enemy tanks such as British Mark IVs that were repaired and modified on the battlefield. Approximately 170 captured tanks saw active service, far outnumbering the 20 domestically produced A7Vs.
 
-- 国産戦車「A7V」：1918年の春から実戦に投入しました。巨大な箱型の車体に18人もの乗員が乗り込む独特の戦車でしたが、生産数はわずか20両にとどまりました。
-- 鹵獲（ろかく）戦車（Beutepanzer）：ドイツ軍の戦車部隊の主力は、実は戦場でイギリス軍から奪って修理・改造したマークIV戦車などでした。その数は自国製のA7Vよりも多い数十両〜約170両（運用実態のあるもの）にのぼります。
-- 史上初の戦車戦：1918年4月のヴィレ＝ブルトヌーの戦いでは、ドイツのA7V（3両）とイギリスのマークIV（3両）が激突し、世界で初めての「戦車同士の戦闘」が発生しています。
-結果はドイツ1両装甲不能放棄撤退です。
-
-**第一次大戦の主要国・戦車生産数の比較**
-
-戦車を発明し大量投入したイギリス・フランスに対し、ドイツは戦車開発への着手が遅れ、
-資源不足もあって量産できませんでした。
+**Comparison of Tank Production Among Major WWI Powers**
+In contrast to Britain and France—which invented the tank and deployed it in massive numbers—Germany was never able to establish mass production due to its delayed start and severe resource shortages.
 
 Country |Main Tanks |Production figures during the war (approximate)
 ---|---|---
@@ -42,6 +35,10 @@ Germany |A7V (plus captured tanks from Britain, etc.) |20 units (domestically pr
 ※このほかアメリカやイタリアもごく少数の試作・導入を行いましたが、実戦運用の中心は英・仏と、それに対抗したドイツでした。
 
 - バルバロッサ作戦開始（1941年6月）までのドイツ軍の戦車構成は、本来は訓練用の軽戦車（I号・II号）が数の大半を占める状態から、中戦車（III号・IV号）とチェコ製の38(t)戦車を中心とする編成へ徐々に移行する過渡期でした。
+
+## 戦間期のドイツの動き
+
+## 第二次世界大戦開始頃のドイツの戦車の状況
 
 パンサー戦車が登場する1943年より前の、4つの節目における各戦車の投入数（配備・保有数）は以下の通りです。
 
@@ -72,8 +69,8 @@ Panzer IV | Medium Tank | ~8,553 | 17.4% | The "workhorse" of the German militar
 Panzer V "Panther" | Medium Tank | ~5,995 | 12.2% | Main battle tank from mid-1943 until the end of the war
 Panzer III | Medium Tank | ~5,774 | 11.8% | Main tank during the early-to-mid war (production shifted to assault guns later)
 Marder I–III, Nashorn, etc. | Self-Propelled Anti-Tank Gun | ~2,796 | 5.7% | Improvised vehicles mounting powerful anti-tank guns on older chassis
-Hetzer (Light Tank Destroyer) | Tank Destroyer | ~2,584 | 5.3% | Small tank destroyer mass-produced from 1944 to the end of the war
-Jagdpanzer IV (L/48, L/70) | Tank Destroyer | ~1,977 | 4.0% | Low-profile, ambush-oriented vehicle based on the Panzer IV chassis
+Hetzer (Light Tank Destroyer) | Tank Destroyer | ~2,584 | 5.3% | Small tank destroyer mass-produced from 1944 to the end of the war (based on the Panzer 38(t) chassis)
+Jagdpanzer IV (L/48, L/70) Lang| Tank Destroyer | ~1,977 | 4.0% | Low-profile, ambush-oriented vehicle based on the Panzer IV chassis
 Panzer I | Light Tank | ~1,893 | 3.9% | Pre-war to early war (used for training and in actual combat)
 Wespe, Hummel, Grille, etc. | Self-Propelled Howitzer | ~1,875 | 3.8% | Self-propelled artillery providing fire support for armored divisions
 Panzer II | Light Tank | Approx. 1,856 units | 3.8% | Mainstay in the early war (later repurposed for reconnaissance or as chassis for self-propelled guns)
@@ -86,6 +83,16 @@ Jagdtiger / Elefant | Heavy Tank Destroyer | Approx. 178 units | 0.4% | Super-he
 --- | --- |---|---|---
 Total | — | Approx. 49,054 units | 100.0% | Excludes anti-aircraft tanks, armored personnel carriers, and armored cars
 
+
+
+## Introduction
+{% capture my_tiles %}
+|https://webcateyes.tumblr.com/archive
+{% endcapture %}
+{% include multitile.html data=my_tiles size="150" %}
+<details markdown="1">
+  
+  <summary>contents</summary>
 
 </details>
 
