@@ -44,9 +44,14 @@ Military Tank
 
 
 
-
+ヨーロッパでは英，仏に遅れながらもいち早く戦車を配備したドイツ。
+ドイツはその戦争;第一次世界大戦で敗北し，1919年のヴェルサイユ条約で戦闘車両に関するあらゆる活動を厳しく禁じられました。
+しかし、共産主義国家になったソビエトと共同し、ソビエト国内で秘密裏にトラクター開発を偽装し、最新型の戦車による機甲師団構築の計画を進めます。
+1933年頃から本格的にPanzer I, II の生産を順次開始したドイツは、1935年に条約破棄を宣言します。
 
 </details>
+
+colum: [Tanks and combat vehicles in Germany as seen from the number of vehicles](https://bsojapan.github.io/static/articles/20261219-number-of-tanks.html)
 
 ## Vehicles
 
