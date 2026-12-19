@@ -113,16 +113,10 @@ Jagdtiger / Elefant | Heavy Tank Destroyer | ~178  | 0.4% | Super-heavy vehicles
 --- | --- |---|---|---
 Total | — | Approx. 49,054 units | 100.0% | Excludes anti-aircraft tanks, armored personnel carriers, and armored cars
 
+## Summary
+While German tanks enjoy enduring popularity in films, visual media, and scale modeling, looking closely at the numbers reveals a striking reality: aside from the relatively well-produced **Panzer V Panther** (from 1943; approx. 6,000 units) and the iconic **Panzer VI Tiger I** (from 1942; approx. 1,350 units), almost all subsequent heavy tanks and tank destroyers—such as the **Panzer VI Ausf. B Tiger II** (from 1944; approx. 490 units) and the **Jagdpanther** (approx. 415 units)—were rare vehicles produced in quantities of **fewer than 1,000 units**.
+
+Moreover, production of these later heavy designs largely began in **1944 or later**, as the war was nearing its end. Beneath their dominant image in pop culture, they were in reality scarce vehicles that arrived too late to turn the tide of the war.
 
 
-## Introduction
-{% capture my_tiles %}
-|https://webcateyes.tumblr.com/archive
-{% endcapture %}
-{% include multitile.html data=my_tiles size="150" %}
-<details markdown="1">
-  
-  <summary>contents</summary>
-
-</details>
 
