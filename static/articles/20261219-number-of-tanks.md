@@ -7,7 +7,6 @@ image_back: "/assets/images/p_wall_ground.jpg"
 
 ## Tanks and combat vehicles in Germany as seen from the number of vehicles
 
-
 Tanks were developed in Britain and France during World War I. The name "tank" is said to originate from the British military's effort to keep the project secret by referring to the vehicles as steel water tanks in official documents.
 Because each nation pursued development in secret, early tanks took on vastly different shapes when they first appeared on the battlefield. Having started development later than its rivals, Germany utilized existing tractor technology to create a tank with a remarkably straightforward, box-like design.
 
@@ -21,9 +20,9 @@ Named the Sturmpanzerwagen A7V, this was the first production tank developed by 
 ## German Tank Operations in World War I
 
 - The First Tank-vs-Tank Battle: In late April 1918, during the Second Battle of Villers-Bretonneux, the German army launched a massive preliminary bombardment using poison gas (mustard gas) shells before advancing its tank units the following day. On this battlefield, three German A7Vs clashed with three British Mark IVs, resulting in the world's first tank-on-tank engagement. The battle ended with one German A7V being hit, overturning, and becoming immobilized, forcing its crew to abandon the vehicle and retreat.
-- Reliance on Captured Tanks (Beutepanzer): The actual backbone of Germany's tank force consisted of Beutepanzer—captured enemy tanks such as British Mark IVs that were repaired and modified on the battlefield. Approximately 170 captured tanks saw active service, far outnumbering the 20 domestically produced A7Vs.
+- Reliance on Captured Tanks (Beutepanzer): The actual backbone of Germany's tank force consisted of Beutepanzern—captured enemy tanks such as British Mark IVs that were repaired and modified on the battlefield. Approximately 170 captured tanks saw active service, far outnumbering the 20 domestically produced A7Vs.
 
-**Comparison of Tank Production Among Major WWI Powers**
+**Comparison of Tank Production Among Major WWI Powers**   
 In contrast to Britain and France—which invented the tank and deployed it in massive numbers—Germany was never able to establish mass production due to its delayed start and severe resource shortages.
 
 Country |Main Tanks |Production figures during the war (approximate)
@@ -42,7 +41,7 @@ Germany |A7V (plus captured tanks from Britain, etc.) |20 units (domestically pr
 
 パンサー戦車が登場する1943年より前の、4つの節目における各戦車の投入数（配備・保有数）は以下の通りです。
 
-**Trends in the deployment and number of major tanks by period**
+**Trends in the deployment and number of major tanks by period**   
 
 時期	|Panzer I|	Panzer II|	Panzer 35(t)/38(t)|	Panzer III|	Panzer IV|	備考・構成の特徴
 ---|---|---|---|---|---|---
