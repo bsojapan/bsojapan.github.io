@@ -34,32 +34,61 @@ Germany |A7V (plus captured tanks from Britain, etc.) |20 units (domestically pr
 ※In addition, the United States and Italy also produced and introduced a very small number of prototypes, but the main players in actual combat use were Britain and France, and Germany, which countered them.
 
 - 
+## Germany's Moves During the Interwar Period
+Following World War I, Germany was completely prohibited from possessing, manufacturing, or importing tanks under the 1919 Treaty of Versailles. However, through secret military cooperation with the Soviet Union and covert development disguised as "agricultural tractors," Germany quietly accumulated technical expertise. Following the declaration of rearmament in 1935, it resumed full-scale tank development, leading to vehicles such as the Sturmgeschütz III (StuG III).
 
-## 戦間期のドイツの動き
-バルバロッサ作戦開始（1941年6月）までのドイツ軍の戦車構成は、本来は訓練用の軽戦車（I号・II号）が数の大半を占める状態から、中戦車（III号・IV号）とチェコ製の38(t)戦車を中心とする編成へ徐々に移行する過渡期でした。
+### Strict Tank Restrictions Under the Treaty of Versailles (1919–)
+As a defeated nation, Germany had its military capabilities severely restricted by the Treaty of Versailles (including Article 171).
+* **Total Ban on Tanks and Armored Vehicles**: The manufacture, possession, and import of tanks were strictly prohibited, and Germany was required to surrender or scrap all existing tanks as well as captured vehicles (*Beutepanzer*) to the Allies.
+* **"Cardboard" Dummy Tanks for Exercises**: Because even training armored units was forbidden, tactical theorists like Heinz Guderian conducted mobile warfare exercises using "dummy tanks"—automobiles fitted with tank-shaped frames made of wood and canvas.
 
-## 第二次世界大戦開始頃のドイツの戦車の状況
+### Covert Resumption of Development: Secret Pact with the USSR and the "Tractor" Disguise (1920s–Early 1930s)
+Shortly after signing the Treaty of Versailles, the German military pursued development through two secret channels—domestic camouflage and overseas testing—to evade Allied oversight.
+* **Secret Testing at the Kama Tank School in the USSR (1926–1933)**
+  * Germany concluded a secret agreement (military cooperation accompanying the 1922 Treaty of Rapallo) with the Soviet Union, which was also internationally isolated, establishing a covert tank testing and training facility named "Kama" near Kazan in Soviet territory.
+  * Prototype tanks built by companies such as Rheinmetall and Krupp (such as the *Grosstraktor*) were brought to Kama, where driving tests and tactical research were conducted in secret away from Allied inspectors.
+* **Covert Development as "Agricultural Tractors"**
+  * Orders were placed with domestic defense contractors under the guise of "tractors" (*Traktor*), having them develop prototype chassis without armor or turrets.
+  * Even the future Panzer I (whose prototype was completed in 1933) was initially developed under the code name "agricultural tractor" (*Landwirtschaftlicher Schlepper*, or *LaS*) and manufactured as an "armored tractor" for training purposes.
 
-パンサー戦車が登場する1943年より前の、4つの節目における各戦車の投入数（配備・保有数）は以下の通りです。
+### Declaration of Rearmament and the Birth of the "Assault Gun" (1935–)
+* **Repudiation of the Treaty of Versailles (1935)**
+  * With the Nazi regime's declaration of rearmament openly discarding treaty restrictions, Germany used the Panzer I and Panzer II for training before rapidly accelerating the mass production of its main battle tanks, the Panzer III and Panzer IV.
+* **Path to the Sturmgeschütz III (StuG III)**
+  * Amid this resumption of development, Erich von Manstein proposed an "armored artillery vehicle (assault gun) to accompany infantry and provide direct fire support against fortified positions" in 1935–1936.
+  * Based on this concept, the Sturmgeschütz III (StuG III) was born using the chassis of the Panzer III then under development. It started with short-barreled guns for infantry support (Ausf. A–E) and later evolved into long-barreled variants (Ausf. F–G) capable of anti-tank combat to counter Soviet T-34 tanks on the Eastern Front.
 
-**Trends in the deployment and number of major tanks by period**   
+---
 
-時期	|Panzer I|	Panzer II|	Panzer 35(t)/38(t)|	Panzer III|	Panzer IV|	備考・構成の特徴
----|---|---|---|---|---|---
-At the end of World War I（November 1918）|	0	|0	|0	|0	|0	|The only tanks available were A7Vs (about 20 units) and captured tanks. Later, a treaty prohibited the possession of tanks.
-At the time of the annexation of Austria (March 1938)|	1,400〜1,500 |	300〜400	|0 (Unmerged)	|Dozens of units  (prototype/early models)	|Several dozen units (early model)	|The entire army possess. It was an occupation, not a battle. The majority of the operational force consisted of Panzer I and II tanks, with only a very small number of Panzer III and IV tanks.
-During the invasion of Poland (September 1939)|	~1,445	|~1,223	|35(t): ~112,   38(t): 59〜100 |~98	|~211	|Panzer I and Panzer II accounted for approximately 80% of the total. The 38(t) tanks acquired through the annexation of Czechoslovakia compensated for the shortage of combat power.
-During Operation Barbarossa (June 1941)	|180〜300 (前線投入分)	| 746〜1,074	|35(t): ~160,   38(t): 625〜754 |	965〜1,440	|439〜572	|The Panzer III became the main battle tank. Light tanks such as the Panzer II and 38(t) still accounted for about half of the total fleet.
+## Status of German Tanks at the Outbreak of World War II
+Up until the start of Operation Barbarossa (the invasion of the Soviet Union in June 1941), the composition of Germany's armored forces was in a transitional phase—gradually shifting from a fleet dominated numerically by light training tanks (Panzer I and II) to formations centered around medium tanks (Panzer III and IV) and the Czech-built Panzer 38(t).
+Prior to the introduction of the Panther tank in 1943, the deployment and inventory figures of major German tanks at four key milestones were as follows:
 
-※Because different sources use different criteria for "total number of tanks held by the entire army," "number including those under repair," and "number deployed in actual combat," the figures listed are representative ranges. In addition, command tanks (Befehlswagen) and StuG III assault guns also existed separately during each period.
+**Trends in the Deployment and Number of Major Tanks by Period**
 
+| Period | Panzer I | Panzer II | Panzer 35(t) / 38(t) | Panzer III | Panzer IV | Notes & Force Composition |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **End of World War I**<br>(November 1918) | 0 | 0 | 0 | 0 | 0 | Only A7V tanks (approx. 20 units) and captured tanks were available. Tank possession was banned the following year. |
+| **Annexation of Austria**<br>(March 1938) | ~1,400–1,500 | ~300–400 | 0 (Not yet annexed) | Dozens<br>(Prototypes/early models) | Dozens<br>(Early models) | Total army inventory. As it was a bloodless occupation, operational forces consisted overwhelmingly of Panzer I and II tanks. |
+| **Invasion of Poland**<br>(September 1939) | ~1,445 | ~1,223 | 35(t): ~112<br>38(t): 59–100 | ~98 | ~211 | Panzer I and II accounted for roughly 80% of the total. Seized Czech 38(t) tanks helped compensate for the shortage of combat-capable tanks. |
+| **Operation Barbarossa**<br>(June 1941) | 180–300<br>(Frontline deployment) | 746–1,074 | 35(t): ~160<br>38(t): 625–754 | 965–1,440 | 439–572 | The Panzer III became the main battle tank, though light tanks like the Panzer II and 38(t) still made up nearly half the fleet. |
 
-各時期における構成のポイント
+*Note: Because historical sources use different criteria—such as total army inventory, figures including vehicles under repair, and actual frontline combat strength—representative ranges are listed. Command tanks (Befehlswagen) and StuG III assault guns also existed separately during each period.*
 
-- 第一次大戦終了時（1918年）：当時のドイツ軍はA7V突撃戦車などを運用していましたが、翌1919年のヴェルサイユ条約で戦車の開発・保有が全面禁止されたため、このリストの戦車はすべて未開発です。
-- オーストリア併合時（1938年3月）：再軍備宣言（1935年）から間もなく、機甲師団の編成を急いでいた時期です。I号戦車（機関銃のみ装備）とII号戦車（20mm機関砲装備）が中心で、進駐作戦には第2機甲師団などが投入されました。
-- ポーランド侵攻時（1939年9月）：本来の主力となるはずのIII号・IV号戦車の生産が間に合わず、全体の約8割が軽戦車（I号・II号）という苦しい台所事情でした。1939年3月のチェコスロバキア解体で接収した優秀な軽戦車（35(t)や38(t)）が、実戦の穴を埋める重要な役割を果たしました。
-- バルバロッサ作戦開始時（1941年6月）：フランス戦の戦訓を経てIII号戦車（37mm砲から50mm砲へ強化）の増産が進み、ようやく機甲師団の中核となりました。また、38(t)戦車も信頼性の高さから多数が投入されています。ただし、ソ連のT-34やKV-1といった重装甲戦車に対しては火力・装甲ともに力不足が露呈し、のちのIV号戦車長砲身化やパンサー開発へとつながっていきます。
+### Key Takeaways on Force Composition by Period
+* **End of World War I (1918)**: Although the German Army operated vehicles like the A7V assault tank during the war, the 1919 Treaty of Versailles banned all tank development and possession, meaning none of the tanks in this table had been developed yet.
+* **Annexation of Austria (March 1938)**: Shortly after the 1935 rearmament declaration, Germany was rushing to form Panzer divisions. Forces were centered on the Panzer I (armed only with machine guns) and Panzer II (armed with a 20mm autocannon), with units such as the 2nd Panzer Division participating in the march into Austria.
+* **Invasion of Poland (September 1939)**: Production of the intended mainstays—the Panzer III and IV—lagged behind schedule, leaving Germany in a difficult position where light tanks (Panzer I and II) made up roughly 80% of its force. Capable light tanks seized during the March 1939 dismantling of Czechoslovakia (the 35(t) and 38(t)) played a vital role in filling the gap in real combat.
+* **Start of Operation Barbarossa (June 1941)**: Incorporating lessons from the Battle of France, mass production of the up-gunned Panzer III (upgraded from a 37mm to a 50mm gun) progressed, finally making it the core of the Panzer divisions. The reliable 38(t) was also deployed in large numbers. However, against heavily armored Soviet tanks like the T-34 and KV-1, both firepower and armor proved inadequate, paving the way for the long-barreled Panzer IV and the development of the Panther.
+
+---
+
+## After the "T-34 Shock"
+Against the Soviet T-34 and KV-1 heavy tank—equipped with long-barreled anti-tank guns and sloped armor capable of deflecting German tank shells—the mainstay Panzer III was outmatched both offensively and defensively.
+The German military hastily responded by mounting long-barreled 7.5cm guns onto the StuG III and Panzer IV. However, in December 1941, just short of Moscow, the German advance was halted by the harsh Russian winter (deep snow and extreme cold) and a massive Soviet counteroffensive, forcing a retreat. Much like the Battle of Midway in the Pacific War, this marked the turning point where Germany's strategy of a "short, decisive war" failed against opponents superior in resources and industrial capacity.
+
+Thereafter, driven by the need to counter Soviet armor as well as Hitler's fixation on heavy armor and massive guns, German tank design escalated in size and firepower—from the Panther (Panzer V) to the Tiger I (Panzer VI) and the Tiger II. Yet these complex, costly new tanks suffered from sluggish production numbers. Combined with Allied strategic bombing and severe shortages of fuel and raw materials that crippled the Luftwaffe's air superiority and ground mobility, Germany gradually lost ground on all fronts.
+As the war situation deteriorated, Hitler repeatedly issued "stand fast" orders (*Haltebefehl*) forbidding tactical retreats or flexible mobile defense, thereby accelerating the attrition of Germany's remaining armored forces.
 
 **主要車両別の生産・運用台数と割合**
 
