@@ -1,5 +1,11 @@
 ---
+layout: articles
+title: "Tanks and combat vehicles in Germany as seen from the number of vehicles"
+permalink: /static/articles/20261219-number-of-tanks.html
+image_back: "/assets/images/p_wall_ground.jpg"
 ---
+
+## Introduction
 
 
 Tanks and combat vehicles in Germany as seen from the number of vehicles
