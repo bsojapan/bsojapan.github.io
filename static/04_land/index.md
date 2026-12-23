@@ -66,8 +66,8 @@ In actual tank and military engineering, the basic structure consists of three e
 • Automotive/Running gear: Engine, transmission, suspension, road wheels, tracks (caterpillars)
 • Turret: Turret hull, basket, traverse mechanism
 • Armament & FCS: Main gun, coaxial machine gun, sights, ammunition rack
+</details>
   
-  </details>
 ### One of the origins of the small-scale model boom in Japan
 <details markdown="1">
   
