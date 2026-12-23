@@ -56,6 +56,18 @@ INDEX
 </details>
 
 ## Outline
+### Regarding the assembly configuration of a tank
+<details markdown="1">
+  
+  <summary>contents</summary>
+  
+In actual tank and military engineering, the basic structure consists of three elements: "Hull," "Turret," and "Armament." However, in design and maintenance, these are further subdivided.
+• Hull: Armored body, driver's compartment, etc.
+• Automotive/Running gear: Engine, transmission, suspension, road wheels, tracks (caterpillars)
+• Turret: Turret hull, basket, traverse mechanism
+• Armament & FCS: Main gun, coaxial machine gun, sights, ammunition rack
+  
+  </details>
 ### One of the origins of the small-scale model boom in Japan
 <details markdown="1">
   
