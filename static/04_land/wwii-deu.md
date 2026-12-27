@@ -96,16 +96,34 @@ colum: [Tanks and combat vehicles in Germany as seen from the number of vehicles
   <summary>contents</summary>
 
 1936年から配備が始まったPanzer II は、スペイン内戦(1936--1939)に投入され、
-砲の威力不足と装甲の脆弱さを露呈する。
+砲の威力不足と装甲の脆弱さを露呈する。砲は KwK 38 20mm L/55 を搭載。
 
-type | ausf. | armor | cannon |  info.
---- | --- | --- | --- | --- 
-Increased Prototype | a1--a3 |  13 mm | | 130 hp , small 6 Road wheels
-Increased Prototype | b | 14.5 mm || 140hp
-Increased Prototype | c |  | | large 5 Road wheels, Independent leaf spring suspension
-Standard mass production model | A,B,C | | | Later, additional armor was added to the hull and the front of the turret.
-Standard mass production model | F | 30 mm| 2cm KwK 38 | 
-High-speed reconnaissance type | D,E | | | Larger road wheels and torsion bar suspension, Converted into flamethrower tanks and self-propelled guns (Marder II)
+
+Panzer II (Panzerkampfwagen II) Variants Detailed Comparison
+
+
+### Panzer II (Panzerkampfwagen II) Variants Detailed Comparison
+
+| Variant Type | Ausf. | Armor (Front / Side & Rear) | Hull Dimensions (L × W × H) | Road Wheels (per side) | Suspension | Engine Output | Introduction & Main Theaters | Approx. Production | Key Features & Notes |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **Pre-production (1st Series)** | **Ausf. a1–a3** | 13 mm / 13 mm | 4.38 × 2.14 × 1.95 m | 6 small wheels + 3 return rollers | Paired bogies with external girder & leaf springs | 130 hp *(Maybach HL 57 TR)* | **1935–1936**<br>Training, Spanish Civil War, Poland | **~75**<br>*(a1: 10, a2: 15, a3: 50)* | Initial prototype/training series. Exhaust, cooling, and idler wheels were refined across a1, a2, and a3. |
+| **Pre-production (2nd Series)** | **Ausf. b** | 13 mm / 13 mm | 4.76 × 2.14 × 1.96 m | 6 small wheels + 3 return rollers | Strengthened bogies with leaf springs | 140 hp *(Maybach HL 62 TR)* | **1937**<br>Training, Spanish Civil War, Poland | **~25** | Wider tracks, lengthened hull (+38 cm), and upgraded engine/drivetrain for improved reliability. |
+| **Pre-production (3rd Series)** | **Ausf. c** | 13 mm / 13 mm | 4.81 × 2.22 × 1.99 m | 5 medium wheels + 4 return rollers | Quarter-elliptic leaf springs with crank arms | 140 hp *(Maybach HL 62 TR)* | **1937**<br>Training, Poland | **~25**<br>*(Part of 1,113 c–C total)* | Introduced the standard 5-wheel running gear; external bogie girder was eliminated. |
+| **Early Standard Production** | **Ausf. A** | 14.5 mm / 14.5 mm | 4.81 × 2.22 × 1.99 m | 5 medium wheels + 4 return rollers | Quarter-elliptic leaf springs | 140 hp *(Maybach HL 62 TRM)* | **1937**<br>Poland, France, North Africa | **~175–210**<br>*(Part of 1,113 c–C total)* | First true mass-production model. Upgraded transmission (SSG 46) and narrower driver's visor. |
+| **Early Standard Production** | **Ausf. B** | 14.5 mm / 14.5 mm | 4.81 × 2.22 × 1.99 m | 5 medium wheels + 4 return rollers | Quarter-elliptic leaf springs | 140 hp *(Maybach HL 62 TRM)* | **1937–1938**<br>Poland, France, North Africa | **~330**<br>*(Part of 1,113 c–C total)* | Virtually identical to Ausf. A, incorporating minor manufacturing simplifications for mass production. |
+| **Early Standard Production** | **Ausf. C** | 14.5 mm / 14.5 mm<br>*(+20 mm appliqué added later)* | 4.81 × 2.22 × 1.99 m | 5 medium wheels + 4 return rollers | Quarter-elliptic leaf springs | 140 hp *(Maybach HL 62 TRM)* | **1938–1940**<br>Poland, France, N. Africa, Early Eastern Front | **~550–580**<br>*(Part of 1,113 c–C total)* | Most numerous early model. Modified engine cooling and thicker vision blocks; later up-armored with bolted flat plates. |
+| **High-Speed Cavalry Tank** | **Ausf. D** | 30 mm / 14.5 mm | 4.75 × 2.14 × 2.02 m | 4 large wheels *(no return rollers)* | Torsion bar | 140 hp *(Maybach HL 62 TRM)* | **1938–1939**<br>Invasion of Poland | **~43**<br>*(incl. 7 Ausf. E hulls)* | Redesigned hull by MAN for Light Divisions (55 km/h). Poor off-road performance; later converted to Marder II / Flammpanzer II. |
+| **High-Speed Cavalry Tank** | **Ausf. E** | 30 mm / 14.5 mm | 4.75 × 2.14 × 2.02 m | 4 large wheels *(different hub design)* | Torsion bar | 140 hp *(Maybach HL 62 TRM)* | **1939**<br>*(Trials only; no tank combat)* | **~7**<br>*(Included in D/E total)* | Modified tracks and drive sprockets over Ausf. D. All hulls were converted directly into Flammpanzer II (Flamingo). |
+| **Late Standard Production** | **Ausf. F** | **30–35 mm** / 14.5–15 mm | 4.81 × 2.28 × 2.15 m | 5 medium wheels + 4 return rollers | Reinforced leaf springs | 140 hp *(Maybach HL 62 TRM)* | **1941–1942**<br>Eastern Front, North Africa | **~524** | Final standard tank version. Flat, single-piece front hull armor, commander's cupola (increasing height), and faster 2cm KwK 38 gun. |
+| **High-Speed Recon Prototype** | **Ausf. G (VK 9.01)** | 30 mm / 14.5–20 mm | 4.24 × 2.38 × 2.05 m | 5 overlapping wheels *(slack track)* | Torsion bar *(Schachtellaufwerk)* | 150 hp *(Maybach HL 45 P)* | **1941–1942**<br>*(No combat deployment)* | **12** | Experimental fast recon tank (65 km/h). Shorter, wider hull; first Panzer II to feature interleaved road wheels. |
+| **Recon Prototype** | **Ausf. H (VK 9.03)** | 30 mm / 20 mm | ~4.24 × 2.38 × 2.05 m | 5 overlapping wheels *(slack track)* | Torsion bar *(Schachtellaufwerk)* | 200 hp *(Maybach HL 66 P)* | **1942**<br>*(Prototype only)* | **1–4** | Up-engined successor to Ausf. G with a new transmission; canceled in favor of the Ausf. L. |
+| **Heavy Recon Tank** | **Ausf. J (VK 16.01)** | **80 mm** / **50 mm** | 4.20 × 2.90 × 2.20 m | 5 overlapping wheels *(slack track)* | Torsion bar *(Schachtellaufwerk)* | 150 hp *(Maybach HL 45 P)* | **1942–1943**<br>Eastern Front (12th Panzer Div.) | **22–30** | Heavily armored "reconnaissance by force" tank (18 tonnes, 31 km/h) with very wide tracks/hull (2.90 m). |
+| **Dedicated Recon Tank** | **Ausf. L (VK 13.03)** *"Luchs"* | 30 mm / 20 mm | 4.63 × 2.48 × 2.21 m | 5 overlapping wheels *(slack track)* | Torsion bar *(Schachtellaufwerk)* | **180 hp** *(Maybach HL 66 P)* | **1943–1944**<br>Eastern Front, Western Front | **100** | Only interleaved-wheel variant to enter series production. High mobility (60 km/h) and enlarged 4-man turret. |
+| **Up-gunned Recon Prototype** | **Ausf. M (VK 13.05)** | 30 mm / 20 mm | ~4.63 × 2.48 × 2.21 m | 5 overlapping wheels *(slack track)* | Torsion bar *(Schachtellaufwerk)* | 180 hp *(Maybach HL 66 P)* | **1942**<br>*(Prototypes only)* | **4** | Enlarged hull/turret design intended to mount a 5cm KwK 39 gun in an open-topped turret; canceled and converted to Ausf. L. |
+
+*(Note: All combat-deployed variants were armed with the **20 mm (2cm) L/55** autocannon—KwK 30 on Ausf. a–E, and KwK 38 on Ausf. F–L.)*
+
+
 
 </details>
 
