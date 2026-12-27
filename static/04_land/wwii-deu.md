@@ -89,9 +89,16 @@ colum: [Tanks and combat vehicles in Germany as seen from the number of vehicles
   
   <summay>contents</summay>
   
-  ### Panzer I Variants Comparison
 
-### Panzer I (Panzerkampfwagen I) Variants Detailed Comparison
+Panzer I は、初期〜中期には MG 13 7.92mm 機関銃を（：開発当時の標準であった空冷式機関銃（25発バナナ型弾倉を使用）を2挺搭載していた。
+I号戦車の砲塔は小さすぎて、戦車長1人が上半身を入れるだけで精一杯の極小サイズでした。
+銃架（マウント）や防盾（防弾板）は、特定の機関銃（MG 13 または MG 34）の寸法にミリ単位で合わせて設計されています。
+そのため、現場の兵士が勝手に重機関銃や別の火器を持ち込んでも、物理的に砲塔へ収めることができませんでした。
+
+もともとI号戦車は「新型戦車（III号・IV号）が揃うまでの訓練車両」として設計されたため、最初から火力強化の拡張性は考慮されていませんでした。
+しかし、開発の遅れからスペイン内戦やポーランド侵攻にそのまま実戦投入された結果、「機関銃しか積んでいない戦車で敵戦車と戦わなければならない」という無理が生じました。
+
+Panzer I (Panzerkampfwagen I) Variants Detailed Comparison
 
 | Variant Type | Ausf. | Armor (Front / Side & Rear) | Hull Dimensions (L × W × H) | Road Wheels (per side) | Suspension | Engine Output | Introduction & Main Theaters | Approx. Production | Key Features & Notes |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
