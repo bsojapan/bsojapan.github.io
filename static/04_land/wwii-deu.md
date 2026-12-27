@@ -106,6 +106,7 @@ Increased Prototype | c |  | | large 5 Road wheels, Independent leaf spring susp
 Standard mass production model | A,B,C | | | Later, additional armor was added to the hull and the front of the turret.
 Standard mass production model | F | 30 mm| 2cm KwK 38 | 
 High-speed reconnaissance type | D,E | | | Larger road wheels and torsion bar suspension, Converted into flamethrower tanks and self-propelled guns (Marder II)
+
 </details>
 
 ### vehicle name
