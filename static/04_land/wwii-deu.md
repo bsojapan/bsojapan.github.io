@@ -74,10 +74,9 @@ Panzer I は1934年から量産、Panzer II は1935〜36年頃から開発・生
 モンロー主義のアメリカはヨーロッパから根を逸さざるを得なくなる。
 それはイギリスの降伏でヨーロッパ制覇と同義と考えました。
 
-ソビエトの短期決戦による攻略こそが勝負とヒトラーは考えました。
+Hitler believed that a quick, decisive Soviet campaign was the key to victory.
 
-そして、Panzer III, IV戦車の製造も不十分なまま、
-ソ連の最新鋭戦車の待つモスクワへと進軍しました。
+And so, with insufficient production of Panzer III and IV tanks, he advanced towards Moscow, where the Soviet Union's most advanced tanks awaited.
 
 </details>
 
@@ -86,6 +85,28 @@ colum: [Tanks and combat vehicles in Germany as seen from the number of vehicles
 ## Vehicles
 
 ###
+
+### Panzer II 
+{% capture my_tiles %}
+
+{% endcapture %}
+{% include multitile.html data=my_tiles size="150" %}
+<details markdown="1">
+  
+  <summary>contents</summary>
+
+1936年から配備が始まったPanzer II は、スペイン内戦(2936--1939)に投入され、
+砲の威力不足と装甲の脆弱さを露呈する。
+
+type | ausf. | armor | cannon | 
+Increased Prototype | a1--a3 |  13 mm | | 130 hp , small 6 Road wheels
+Increased Prototype | b | 14.5 mm || 140hp
+Increased Prototype | c |  | large 5 Road wheels, Independent leaf spring suspension
+Standard mass production model | A,B,C | | | Later, additional armor was added to the hull and the front of the turret.
+Standard mass production model | F | 30 mm| 2cm KwK 38 | 
+High-speed reconnaissance type | D | | | n.f. Larger road wheels and torsion bar suspension, 
+Converted into flamethrower tanks and self-propelled guns (Marder II)
+</details>
 
 ### vehicle name
 {% capture my_tiles %}
