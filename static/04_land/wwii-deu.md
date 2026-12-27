@@ -84,7 +84,29 @@ colum: [Tanks and combat vehicles in Germany as seen from the number of vehicles
 
 ## Vehicles
 
-###
+### Panzer I
+<details markdown="1">
+  
+  <summay>contents</summay>
+  
+  ### Panzer I Variants Comparison
+
+### Panzer I (Panzerkampfwagen I) Variants Detailed Comparison
+
+| Variant Type | Ausf. | Armor (Front / Side & Rear) | Hull Dimensions (L × W × H) | Road Wheels (per side) | Suspension | Engine Output | Introduction & Main Theaters | Approx. Production | Key Features & Notes |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **Pre-production / Training** | **Ausf. A ohne Aufbau** *(La.S.)* | 13 mm / 13 mm *(Mild steel)* | 4.02 × 2.06 × ~1.15 m *(Hull only)* | 4 wheels + 1 trailing idler on ground + 3 return rollers | Front wheel coil-sprung; rear 3 in girder with leaf springs | 60 hp *(Krupp M 305)* | **1934**<br>Driver Training Only | **15** | Turretless chassis built strictly for driver training before full tank production began. |
+| **Early Standard Production** | **Ausf. A** | 13 mm / 13 mm | 4.02 × 2.06 × 1.72 m | 4 wheels + 1 trailing idler on ground + 3 return rollers | Front wheel coil-sprung; rear 3 in girder with leaf springs | 60 hp *(Krupp M 305)* | **1934–1936**<br>Spanish Civil War, Poland, France, N. Africa | **~818** | First mass-produced German tank. Armed with twin 7.92 mm MG 13s; suffered from engine overheating and weak armor. |
+| **Standard Production** | **Ausf. B** | 13 mm / 13 mm<br>*(Later +14.5 mm appliqué on some)* | 4.42 × 2.06 × 1.72 m | 5 wheels + 4 return rollers *(raised idler)* | Front wheel coil-sprung; rear 4 in girder with leaf springs | 100 hp *(Maybach NL 38 TR)* | **1935–1937**<br>Spanish Civil War, Poland, France, N. Africa, Early Eastern Front | **~675**<br>*(Tank hulls only; excl. command/training)* | Lengthened hull (+40 cm) to house a water-cooled Maybach engine, solving overheating and adding an extra road wheel. |
+| **Turretless Training Chassis** | **Ausf. B ohne Aufbau** | 13 mm / 13 mm | 4.42 × 2.06 × ~1.20 m *(Hull only)* | 5 wheels + 4 return rollers | Front wheel coil-sprung; rear 4 in girder with leaf springs | 100 hp *(Maybach NL 38 TR)* | **1936–1938**<br>Training *(Later converted to Panzerjäger I / Bison I)* | **~164** | Turretless Ausf. B chassis built for driver training; many were later converted into self-propelled guns. |
+| **Fast Airborne / Recon Tank** | **Ausf. C (VK 6.01)** | **30 mm** / 14.5–20 mm | 4.19 × 1.92 × 1.94 m | 5 overlapping wheels *(slack track)* | Torsion bar *(Schachtellaufwerk)* | 150 hp *(Maybach HL 45 P)* | **1942**<br>Eastern Front, Normandy (1st & 58th Panzer Div.) | **40** | Completely new design for airborne/recon use (65–79 km/h). Armed with a 7.92 mm EW 141 anti-tank rifle and MG 34. |
+| **Heavy Infantry Support Tank** | **Ausf. F (VK 18.01)** | **80 mm** / **50 mm** | 4.38 × 2.64 × 2.05 m | 5 overlapping wheels *(slack track)* | Torsion bar *(Schachtellaufwerk)* | 150 hp *(Maybach HL 45 P)* | **1942**<br>Eastern Front (1st & 12th Panzer Div.), Yugoslavia | **30** | Heavily armored "Mini-Tiger" for close infantry assault (21 tonnes, 25 km/h). Armed with twin 7.92 mm MG 34s. |
+
+*(Note: Ausf. D and Ausf. E were never built. Total production across all Panzer I chassis variants, including command tanks (kl.Pz.Bef.Wg.) and training hulls, was approximately **2,000+ units**. Data verified via [Panzerworld - Pz.Kpfw. I](https://panzerworld.com "Panzerworld Panzer I") and [Tank Encyclopedia - Panzer I](https://tanks-encyclopedia.com "Tank Encyclopedia Panzer I").)*
+
+
+
+  </details>
 
 ### Panzer II 
 {% capture my_tiles %}
