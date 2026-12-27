@@ -98,13 +98,13 @@ colum: [Tanks and combat vehicles in Germany as seen from the number of vehicles
 1936年から配備が始まったPanzer II は、スペイン内戦(2936--1939)に投入され、
 砲の威力不足と装甲の脆弱さを露呈する。
 
-type | ausf. | armor | cannon | 
+type | ausf. | armor | cannon |  info.
 Increased Prototype | a1--a3 |  13 mm | | 130 hp , small 6 Road wheels
 Increased Prototype | b | 14.5 mm || 140hp
-Increased Prototype | c |  | large 5 Road wheels, Independent leaf spring suspension
+Increased Prototype | c |  | | large 5 Road wheels, Independent leaf spring suspension
 Standard mass production model | A,B,C | | | Later, additional armor was added to the hull and the front of the turret.
 Standard mass production model | F | 30 mm| 2cm KwK 38 | 
-High-speed reconnaissance type | D | | | n.f. Larger road wheels and torsion bar suspension, 
+High-speed reconnaissance type | D | | | Larger road wheels and torsion bar suspension, 
 Converted into flamethrower tanks and self-propelled guns (Marder II)
 </details>
 
