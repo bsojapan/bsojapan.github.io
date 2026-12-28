@@ -160,6 +160,28 @@ Panzer II (Panzerkampfwagen II) Variants Detailed Comparison
 
 </details>
 
+### Panzer 35(t)  
+{% capture my_tiles %}
+
+{% endcapture %}
+{% include multitile.html data=my_tiles size="150" %}
+<details markdown="1">
+  
+  <summary>contents</summary>
+
+</details>
+
+### Panzer 38(t)
+{% capture my_tiles %}
+
+{% endcapture %}
+{% include multitile.html data=my_tiles size="150" %}
+<details markdown="1">
+  
+  <summary>contents</summary>
+
+</details>
+
 ### vehicle name
 {% capture my_tiles %}
 
@@ -170,6 +192,8 @@ Panzer II (Panzerkampfwagen II) Variants Detailed Comparison
   <summary>contents</summary>
 
 </details>
+
+
 
 ### vehicle name
 {% capture my_tiles %}
