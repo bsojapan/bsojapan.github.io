@@ -90,18 +90,16 @@ colum: [Tanks and combat vehicles in Germany as seen from the number of vehicles
   <summay>contents</summay>
   
 
-Panzer I は、初期〜中期には MG 13 7.92mm 機関銃を（：開発当時の標準であった空冷式機関銃（25発バナナ型弾倉を使用）を2挺搭載していた。
-I号戦車の砲塔は小さすぎて、戦車長1人が上半身を入れるだけで精一杯の極小サイズでした。
-銃架（マウント）や防盾（防弾板）は、特定の機関銃（MG 13 または MG 34）の寸法にミリ単位で合わせて設計されています。
-そのため、現場の兵士が勝手に重機関銃や別の火器を持ち込んでも、物理的に砲塔へ収めることができませんでした。
+The Panzer I was initially equipped with two MG 13 7.92mm machine guns (air-cooled machine guns using 25-round banana-shaped magazines, which were standard at the time of development).
+The Panzer I's turret was so small that only the upper body of a tank commander could fit inside.
+The gun mounts and gun shields were designed to fit the dimensions of specific machine guns (MG 13 or MG 34) down to the millimeter.
+Therefore, even if soldiers on the field brought in heavy machine guns or other weapons, they could not physically fit them into the turret.
 
-もともとI号戦車は「新型戦車（III号・IV号）が揃うまでの訓練車両」として設計されたため、最初から火力強化の拡張性は考慮されていませんでした。
-しかし、開発の遅れからスペイン内戦やポーランド侵攻にそのまま実戦投入された結果、「機関銃しか積んでいない戦車で敵戦車と戦わなければならない」という無理が生じました。
+The Panzer I was originally designed as a training vehicle until the newer tanks (Panzer III and Panzer IV) were available, so the possibility of expanding its firepower was not considered from the start.
 
-フランスの戦いでも数的に20％前後を占め主戦級でした。しかし一年後のバルサロッサ作戦では、ソ連戦車・気候による損耗が進みます。
-装甲が13mmしかないため、ソ連軍の対戦車ライフルや45mm対戦車砲の格好の標的となり、1941年の夏〜秋にかけて投入車両の半数以上が撃破・行動不能になりました。また、泥濘（ぬかるみ）や厳冬期に小型の足回りが耐えきれず、故障で放棄される車両が続出しました。
-生き残ったわずかな車両も、1941年末〜1942年初頭にかけて第一線の機甲師団から引き揚げられました。
-その後は占領地の治安維持（パルチザン掃討）、訓練用、あるいは砲塔を外して自走砲（マルダーIやバイソンIなど）や弾薬運搬車へ改造され、戦車としての役目を終えました。
+However, due to development delays, it was deployed in combat during the Spanish Civil War and the invasion of Poland, resulting in the unfortunate situation of having to fight enemy tanks with a tank equipped only with a machine gun.
+
+In the Battle of France, they accounted for around 20% of the enemy forces, making them a major force in the fighting. However, in Operation Balsarossa a year later, Soviet tanks suffered heavy losses due to the weather and other factors. With only 13mm of armor, they became easy targets for Soviet anti-tank rifles and 45mm anti-tank guns, and more than half of the vehicles deployed were destroyed or disabled between the summer and autumn of 1941. Furthermore, their small undercarriage could not withstand muddy conditions and harsh winters, and many vehicles were abandoned due to breakdowns. The few surviving vehicles were withdrawn from frontline armored divisions between the end of 1941 and the beginning of 1942. After that, they were used for maintaining order in occupied territories (suppressing partisans), for training, or converted into self-propelled guns (such as the Marder I and Bison I) or ammunition carriers by removing their turrets, thus ending their role as tanks.
 
 
 Panzer I (Panzerkampfwagen I) Variants Detailed Comparison
