@@ -87,7 +87,7 @@ colum: [Tanks and combat vehicles in Germany as seen from the number of vehicles
 ### Panzer I
 <details markdown="1">
   
-  <summay>contents</summay>
+  <summary>contents</summary>
   
 
 The Panzer I was initially equipped with two MG 13 7.92mm machine guns (air-cooled machine guns using 25-round banana-shaped magazines, which were standard at the time of development).
