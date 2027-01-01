@@ -84,12 +84,13 @@ colum: [Tanks and combat vehicles in Germany as seen from the number of vehicles
 
 ## Vehicles
 
-### Panzer I
+### Panzerkampfwagen I
 <details markdown="1">
   
   <summary>contents</summary>
   
-
+• Formalization and deployment: July 1934 (Mass production begins)
+• Development begins: Around 1930 (Secret development under the name of the agricultural tractor "Crane Tractor")
 The Panzer I was initially equipped with two MG 13 7.92mm machine guns (air-cooled machine guns using 25-round banana-shaped magazines, which were standard at the time of development).
 The Panzer I's turret was so small that only the upper body of a tank commander could fit inside.
 The gun mounts and gun shields were designed to fit the dimensions of specific machine guns (MG 13 or MG 34) down to the millimeter.
@@ -119,7 +120,7 @@ Panzer I (Panzerkampfwagen I) Variants Detailed Comparison
 
   </details>
 
-### Panzer II 
+### Panzerkampfwagen II 
 {% capture my_tiles %}
 
 {% endcapture %}
@@ -128,6 +129,8 @@ Panzer I (Panzerkampfwagen I) Variants Detailed Comparison
   
   <summary>contents</summary>
 
+• Formalization and deployment: October 1935 (Mass production begins)
+• Development begins: January 1934
 1936年から配備が始まったPanzer II は、スペイン内戦(1936--1939)に投入され、
 砲の威力不足と装甲の脆弱さを露呈する。砲は KwK 38 20mm L/55 を搭載。
 
@@ -160,6 +163,32 @@ Panzer II (Panzerkampfwagen II) Variants Detailed Comparison
 
 </details>
 
+### Panzerkampfwagen IV
+{% capture my_tiles %}
+
+{% endcapture %}
+{% include multitile.html data=my_tiles size="150" %}
+<details markdown="1">
+  
+  <summary>contents</summary>
+
+• 制式化・配備： 1937年10月（A型生産開始）
+• 開発開始： 1934年1月（支援戦車「B.W.」計画として開始）
+</details>
+
+### Panzerkampfwagen III
+{% capture my_tiles %}
+
+{% endcapture %}
+{% include multitile.html data=my_tiles size="150" %}
+<details markdown="1">
+  
+  <summary>contents</summary>
+
+
+</details>
+
+
 ### Panzer 35(t)  
 {% capture my_tiles %}
 
@@ -191,6 +220,8 @@ Panzer II (Panzerkampfwagen II) Variants Detailed Comparison
   
   <summary>contents</summary>
 
+• 制式化・配備： 1937年10月（A型生産開始）
+• 開発開始： 1934年1月（支援戦車「B.W.」計画として開始）
 </details>
 
 
