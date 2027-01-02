@@ -82,7 +82,7 @@ colum: [Tanks and combat vehicles in Germany as seen from the number of vehicles
 
 ## Vehicles
 
-1934年〜1939年（大戦勃発前・戦間期）
+** ◆◆◆ 1934〜1939（Pre-war and interwar periods） ◆◆◆◆◆◆**
 ### Panzerkampfwagen I
 <details markdown="1">
   
@@ -201,7 +201,7 @@ In the Battle of France, they accounted for around 20% of the enemy forces, maki
 
 </details>
 
-1940年〜1941年（電撃戦〜独ソ戦初期）
+**◆◆◆  1940〜1941（Blitzkrieg ~ Early stages of the German-Soviet war） ◆◆◆◆◆◆**
 ### Panzerjäger I
 {% capture my_tiles %}
 
@@ -244,7 +244,7 @@ In the Battle of France, they accounted for around 20% of the enemy forces, maki
 	• 開発開始： 1940年後半（I号自走重歩兵砲の車体大型化改良）
 </details>
   
-1942年（独ソ戦激化・T-34ショックへの対応）
+**◆◆◆ 1942（Responding to the escalation of the German-Soviet war and the T-34 shock.） ◆◆◆◆◆◆**
 ### Marder II
 {% capture my_tiles %}
 
@@ -342,7 +342,7 @@ A German main battle tank. The later model was manufactured and used in 1944-194
 	• 開発開始： 1941年春
 </details>
 
-1943年（重戦車・本格駆逐戦車の登場）
+**1943（The emergence of heavy tanks and full-fledged tank destroyers） ◆◆◆◆◆◆**
 ### IV Brumubea
 {% capture my_tiles %}
 
