@@ -211,6 +211,21 @@ Panzer II (Panzerkampfwagen II) Variants Detailed Comparison
 
 </details>
 
+1940年〜1941年（電撃戦〜独ソ戦初期）
+### Panzerjäger I
+{% capture my_tiles %}
+
+{% endcapture %}
+{% include multitile.html data=my_tiles size="150" %}
+<details markdown="1">
+  
+  <summary>contents</summary>
+
+• • I号対戦車自走砲（※初の本格的な対戦車自走砲）
+	• 制式化・配備： 1940年3月（量産開始）
+	• 開発開始： 1939年後半（フランス戦に向けた急造計画）
+</details>
+
 ### vehicle name
 {% capture my_tiles %}
 
@@ -220,10 +235,53 @@ Panzer II (Panzerkampfwagen II) Variants Detailed Comparison
   
   <summary>contents</summary>
 
-• 制式化・配備： 1937年10月（A型生産開始）
-• 開発開始： 1934年1月（支援戦車「B.W.」計画として開始）
-</details>
+• III号突撃砲
+	• 制式化・配備： 1940年5月（A型配備開始）
+	• 開発開始： 1936年6月（歩兵支援用の装甲砲兵車両として開始）
+  </details>
 
+### vehicle name
+{% capture my_tiles %}
+
+{% endcapture %}
+{% include multitile.html data=my_tiles size="150" %}
+<details markdown="1">
+  
+  <summary>contents</summary>
+
+• II号自走重歩兵砲（バイソン）
+	• 制式化・配備： 1941年後半
+	• 開発開始： 1940年後半（I号自走重歩兵砲の車体大型化改良）
+  </details>
+  
+1942年（独ソ戦激化・T-34ショックへの対応）
+### vehicle name
+{% capture my_tiles %}
+
+{% endcapture %}
+{% include multitile.html data=my_tiles size="150" %}
+<details markdown="1">
+  
+  <summary>contents</summary>
+
+• マルダーII（II号対戦車自走砲）
+	• 制式化・配備： 1942年4月（ソ連製76.2mm砲搭載型）／同年6月（ドイツ製7.5cm砲搭載型）
+	• 開発開始： 1941年12月
+  </details>
+
+### vehicle name
+{% capture my_tiles %}
+
+{% endcapture %}
+{% include multitile.html data=my_tiles size="150" %}
+<details markdown="1">
+  
+  <summary>contents</summary>
+
+• マルダーIII（38(t)対戦車自走砲）
+	• 制式化・配備： 1942年4月（ソ連製76.2mm砲搭載型）／同年11月（ドイツ製7.5cm砲搭載型）
+	• 開発開始： 1941年12月
+  </details>
 
 
 ### vehicle name
@@ -235,7 +293,109 @@ Panzer II (Panzerkampfwagen II) Variants Detailed Comparison
   
   <summary>contents</summary>
 
-</details>
+• VI号戦車 ティーガーI
+	• 制式化・配備： 1942年8月（量産開始・レニングラード戦線へ初配備）
+	• 開発開始： 1937年春（30トン級重戦車「DW」計画として開始、1941年5月に45トン級へ大幅変更）</details>
+
+
+### vehicle name
+{% capture my_tiles %}
+
+{% endcapture %}
+{% include multitile.html data=my_tiles size="150" %}
+<details markdown="1">
+  
+  <summary>contents</summary>
+
+• III号突撃榴弾砲42
+	• 制式化・配備： 1942年10月（量産開始）
+	• 開発開始： 1941年春
+  </details>
+
+1943年（重戦車・本格駆逐戦車の登場）
+### vehicle name
+{% capture my_tiles %}
+
+{% endcapture %}
+{% include multitile.html data=my_tiles size="150" %}
+<details markdown="1">
+  
+  <summary>contents</summary>
+
+• ブルムベア（IV号突撃戦車）
+	• 制式化・配備： 1943年4月（量産開始）
+	• 開発開始： 1942年秋（スターリングラード戦の教訓による市街戦用車両）
+  </details>
+
+### vehicle name
+{% capture my_tiles %}
+
+{% endcapture %}
+{% include multitile.html data=my_tiles size="150" %}
+<details markdown="1">
+  
+  <summary>contents</summary>
+
+• フェルディナント（のちのエレファント重駆逐戦車）
+	• 制式化・配備： 1943年4月〜5月（ポルシェティーガーの車体を流用し改造・配備）
+	• 開発開始： 1942年11月
+  </details>
+
+### vehicle name
+{% capture my_tiles %}
+
+{% endcapture %}
+{% include multitile.html data=my_tiles size="150" %}
+<details markdown="1">
+  
+  <summary>contents</summary>
+
+• ナースホルン（IV号対戦車自走砲 / ホルニッセ）
+	• 制式化・配備： 1943年2月（量産開始）・5月（配備）
+	• 開発開始： 1942年7月（8.8cm砲搭載の暫定自走砲として開発）
+  </details>
+
+### vehicle name
+{% capture my_tiles %}
+
+{% endcapture %}
+{% include multitile.html data=my_tiles size="150" %}
+<details markdown="1">
+  
+  <summary>contents</summary>
+
+• V号戦車 パンター
+	• 制式化・配備： 1943年1月（D型量産開始）・5月〜7月（クルスク戦へ実戦投入）
+	• 開発開始： 1941年11月（ソ連のT-34に対抗する新型中戦車計画）</details>
+
+### vehicle name
+{% capture my_tiles %}
+
+{% endcapture %}
+{% include multitile.html data=my_tiles size="150" %}
+<details markdown="1">
+  
+  <summary>contents</summary>
+
+• IV号突撃砲
+	• 制式化・配備： 1943年12月（生産開始）
+	• 開発開始： 1943年2月（空襲で破壊されたIII号突撃砲工場の代替生産用）
+  </details>
+
+1944年〜1945年（大戦後期・防御戦の主力）
+### vehicle name
+{% capture my_tiles %}
+
+{% endcapture %}
+{% include multitile.html data=my_tiles size="150" %}
+<details markdown="1">
+  
+  <summary>contents</summary>
+
+• IV号駆逐戦車（ラング含む）
+	• 制式化・配備： 1944年1月（48口径砲型生産開始）／同年8月（70口径長砲身型生産開始）
+	• 開発開始： 1942年9月
+  </details>
 
 ### Jagdpanther heavy tank destroyer Heavy tank destroyer.
 {% capture my_tiles %}
@@ -246,7 +406,40 @@ https://64.media.tumblr.com/2cab9ecf3e58d42944ed8569aedd06c3/3a7010dcda4aea74-1d
   
   <summary>contents</summary>
 
-</details>
+• ヤークトパンター（V号駆逐戦車）
+	• 制式化・配備： 1944年1月（生産開始）・6月（ノルマンディー戦線へ初配備）
+	• 開発開始： 1942年8月
+  </details>
+  
+  ### vehicle name
+{% capture my_tiles %}
+
+{% endcapture %}
+{% include multitile.html data=my_tiles size="150" %}
+<details markdown="1">
+  
+  <summary>contents</summary>
+
+• ヘッツァー（軽駆逐戦車38(t)）
+	• 制式化・配備： 1944年4月（生産開始）・7月（実戦配備）
+	• 開発開始： 1943年12月（マルダー系の後継となる密閉式軽駆逐戦車）
+  </details>
+
+### vehicle name
+{% capture my_tiles %}
+
+{% endcapture %}
+{% include multitile.html data=my_tiles size="150" %}
+<details markdown="1">
+  
+  <summary>contents</summary>
+
+• VI号戦車B型 ティーガーII（キングティーガー）
+	• 制式化・配備： 1944年1月（量産開始）・5月〜7月（実戦配備）
+	• 開発開始： 1942年8月
+  </details>
+
+
 
 ### TIGER Porsche-type prototype
 {% capture my_tiles %}
@@ -285,49 +478,7 @@ A German main battle tank. The later model was manufactured and used in 1944-194
 - This is also a rare version. But what does this tank mean? It’s a parody of Japanese style. If you paint it red, it will move three times faster!
 </details>
 
-### vehicle name
-{% capture my_tiles %}
 
-{% endcapture %}
-{% include multitile.html data=my_tiles size="150" %}
-<details markdown="1">
-  
-  <summary>contents</summary>
-
-</details>
-
-### vehicle name
-{% capture my_tiles %}
-
-{% endcapture %}
-{% include multitile.html data=my_tiles size="150" %}
-<details markdown="1">
-  
-  <summary>contents</summary>
-
-</details>
-
-### vehicle name
-{% capture my_tiles %}
-
-{% endcapture %}
-{% include multitile.html data=my_tiles size="150" %}
-<details markdown="1">
-  
-  <summary>contents</summary>
-
-</details>
-
-### vehicle name
-{% capture my_tiles %}
-
-{% endcapture %}
-{% include multitile.html data=my_tiles size="150" %}
-<details markdown="1">
-  
-  <summary>contents</summary>
-
-</details>
 
 ### vehicle name
 {% capture my_tiles %}
