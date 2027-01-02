@@ -329,10 +329,7 @@ A German main battle tank. The later model was manufactured and used in 1944-194
 - This is also a rare version. But what does this tank mean? It’s a parody of Japanese style. If you paint it red, it will move three times faster!
 </details>
 
-
-
-
-### vehicle name
+### III 42
 {% capture my_tiles %}
 
 {% endcapture %}
