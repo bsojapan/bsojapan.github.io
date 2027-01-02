@@ -248,7 +248,7 @@ Sd.Kfz. 141	大戦前期の主力中戦車
 </details>
   
 **◆◆◆ 1942（Responding to the escalation of the German-Soviet war and the T-34 shock.） ◆◆◆◆◆◆**
-### Marder II
+### 7.5 cm PaK 40/2 auf Fahrgestell Panzerkampfwagen II (Sf.)
 {% capture my_tiles %}
 
 {% endcapture %}
@@ -262,7 +262,7 @@ Sd.Kfz. 141	大戦前期の主力中戦車
 	• 開発開始： 1941年12月
 </details>
 
-### Marder III
+### Panzerjäger 38(t) für 7.5 cm PaK 40/3
 {% capture my_tiles %}
 
 {% endcapture %}
@@ -276,7 +276,7 @@ Sd.Kfz. 141	大戦前期の主力中戦車
 	• 開発開始： 1941年12月
 </details>
 
-### Panzerkampfwagen VI Tiger
+### Panzerkampfwagen VI Tiger (Ausf. E)
 {% capture my_tiles %}
 
 {% endcapture %}
@@ -332,7 +332,7 @@ A German main battle tank. The later model was manufactured and used in 1944-194
 
 </details>
 
-### III 42
+### Sturmhaubitze 42 (StuH 42)
 {% capture my_tiles %}
 
 {% endcapture %}
@@ -347,7 +347,7 @@ A German main battle tank. The later model was manufactured and used in 1944-194
 </details>
 
 **1943（The emergence of heavy tanks and full-fledged tank destroyers） ◆◆◆◆◆◆**
-### IV Brumubea
+### Sturmpanzer IV
 {% capture my_tiles %}
 
 {% endcapture %}
@@ -361,7 +361,7 @@ A German main battle tank. The later model was manufactured and used in 1944-194
 	• 開発開始： 1942年秋（スターリングラード戦の教訓による市街戦用車両）
 </details>
 
-### Pherunand / Elephant
+### Panzerjäger Tiger (P) Ferdinand / Elefant
 {% capture my_tiles %}
 
 {% endcapture %}
@@ -375,7 +375,7 @@ A German main battle tank. The later model was manufactured and used in 1944-194
 	• 開発開始： 1942年11月
 </details>
 
-### Narseholn
+### 8.8 cm PaK 43/1 auf Fahrgestell Panzerkampfwagen III/IV (Sf.) 
 {% capture my_tiles %}
 
 {% endcapture %}
@@ -404,7 +404,7 @@ V号戦車 パンター
 	• 開発開始： 1941年11月（ソ連のT-34に対抗する新型中戦車計画）</details>
 </details>
 
-### IV  
+### Sturmgeschütz IV (StuG IV)  
 {% capture my_tiles %}
 
 {% endcapture %}
@@ -433,7 +433,7 @@ V号戦車 パンター
 	• 開発開始： 1942年9月
 </details>
 
-### Jagdpanther heavy tank destroyer Heavy tank destroyer.
+### Jagdpanzer IV / Panzer IV/70
 {% capture my_tiles %}
 https://64.media.tumblr.com/2cab9ecf3e58d42944ed8569aedd06c3/3a7010dcda4aea74-1d/s540x810/7d4c86cddd28279e72fbb822964d45f9b2405c00.jpg|https://www.tumblr.com/webcateyes/836327453912858624/jagdpanther-heavy-tank-destroyer-germany?source=share
 {% endcapture %}
@@ -447,7 +447,7 @@ https://64.media.tumblr.com/2cab9ecf3e58d42944ed8569aedd06c3/3a7010dcda4aea74-1d
 	• 開発開始： 1942年8月
 </details>
   
-  ### Hezzer
+  ### Jagdpanzer 38
 {% capture my_tiles %}
 
 {% endcapture %}
@@ -461,7 +461,7 @@ https://64.media.tumblr.com/2cab9ecf3e58d42944ed8569aedd06c3/3a7010dcda4aea74-1d
 	• 開発開始： 1943年12月（マルダー系の後継となる密閉式軽駆逐戦車）
 </details>
 
-### Panzerkampfwagen VI Tiger Ausf.B 
+### Panzerkampfwagen VI Ausf. B Tiger II
 {% capture my_tiles %}
 
 {% endcapture %}
@@ -478,11 +478,7 @@ VI号戦車B型 ティーガーII（ケーニヒスティーガー,キングテ�
 
 
 
-
-
-
-
-### JagdTiger 
+### Jagdpanzer VI Jagdtiger 
 {% capture my_tiles %}
 
 {% endcapture %}
@@ -496,7 +492,7 @@ VI号戦車B型 ティーガーII（ケーニヒスティーガー,キングテ�
 	• 開発開始： 1943年2月
 </details>
 
-### Shutoumtiger
+### Sturmmörserwagen 606/4 mit 38 cm RW 61
 {% capture my_tiles %}
 
 {% endcapture %}
