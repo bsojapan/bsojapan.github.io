@@ -26,11 +26,7 @@ Military Tank
     - Jagdtiger heavy tank destroyer
     - Nashorn / Hornisse tank destroyer
     - Elefant heavy tank destroyer
-    - 8.8 cm Flak 36 anti-aircraft gun
-    - Fieseler Fi 156 Storch liaison aircraft
-    - Kübelwagen
-    - Ferdinand heavy tank destroyer
-    - Sd.Kfz. 251 Ausf. D half-track
+
   </details>
   
 ## Introduction
@@ -524,7 +520,7 @@ https://64.media.tumblr.com/2cab9ecf3e58d42944ed8569aedd06c3/3a7010dcda4aea74-1d
 (Pz.Kpfw. VIII)
 </details>
 
-### vehicle name
+### 8.8 cm Flak 36 anti-aircraft gun
 {% capture my_tiles %}
 
 {% endcapture %}
@@ -535,7 +531,7 @@ https://64.media.tumblr.com/2cab9ecf3e58d42944ed8569aedd06c3/3a7010dcda4aea74-1d
 
 </details>
 
-### vehicle name
+### Fieseler Fi 156 Storch liaison aircraft
 {% capture my_tiles %}
 
 {% endcapture %}
@@ -546,7 +542,7 @@ https://64.media.tumblr.com/2cab9ecf3e58d42944ed8569aedd06c3/3a7010dcda4aea74-1d
 
 </details>
 
-### vehicle name
+### Kübelwagen
 {% capture my_tiles %}
 
 {% endcapture %}
@@ -557,7 +553,7 @@ https://64.media.tumblr.com/2cab9ecf3e58d42944ed8569aedd06c3/3a7010dcda4aea74-1d
 
 </details>
 
-### vehicle name
+###  Sd.Kfz. 251 Ausf. D half-track
 {% capture my_tiles %}
 
 {% endcapture %}
