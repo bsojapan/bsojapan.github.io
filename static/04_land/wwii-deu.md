@@ -156,8 +156,7 @@ Panzer II (Panzerkampfwagen II) Variants Detailed Comparison
 | **Dedicated Recon Tank** | **Ausf. L (VK 13.03)** *"Luchs"* | 30 mm / 20 mm | 4.63 × 2.48 × 2.21 m | 5 overlapping wheels *(slack track)* | Torsion bar *(Schachtellaufwerk)* | **180 hp** *(Maybach HL 66 P)* | **1943–1944**<br>Eastern Front, Western Front | **100** | Only interleaved-wheel variant to enter series production. High mobility (60 km/h) and enlarged 4-man turret. |
 | **Up-gunned Recon Prototype** | **Ausf. M (VK 13.05)** | 30 mm / 20 mm | ~4.63 × 2.48 × 2.21 m | 5 overlapping wheels *(slack track)* | Torsion bar *(Schachtellaufwerk)* | 180 hp *(Maybach HL 66 P)* | **1942**<br>*(Prototypes only)* | **4** | Enlarged hull/turret design intended to mount a 5cm KwK 39 gun in an open-topped turret; canceled and converted to Ausf. L. |
 
-*(Note: All combat-deployed variants were armed with the **20 mm (2cm) L/55** autocannon—KwK 30 on Ausf. a–E, and KwK 38 on Ausf. F–L.)*
-
+(*Note:* All combat-deployed variants were armed with the **20 mm (2cm) L/55** autocannon—KwK 30 on Ausf. a–E, and KwK 38 on Ausf. F–L.)
 
 
 </details>
