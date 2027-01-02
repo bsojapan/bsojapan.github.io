@@ -493,7 +493,10 @@ https://64.media.tumblr.com/2cab9ecf3e58d42944ed8569aedd06c3/3a7010dcda4aea74-1d
   
   <summary>contents</summary>
 
-</details>
+• ヤークトティーガー（VI号駆逐戦車）
+	• 制式化・配備： 1944年7月（生産開始）・9月（部隊配備）
+	• 開発開始： 1943年2月
+	</details>
 
 ### vehicle name
 {% capture my_tiles %}
@@ -504,9 +507,12 @@ https://64.media.tumblr.com/2cab9ecf3e58d42944ed8569aedd06c3/3a7010dcda4aea74-1d
   
   <summary>contents</summary>
 
-</details>
+• シュトゥルムティーガー（38cm突撃臼砲）
+	• 制式化・配備： 1944年8月（損傷したティーガーIの車体を流用し改造・配備）
+	• 開発開始： 1943年8月
+	</details>
 
-### vehicle name
+### Panzerkampfwagen VIII Maus 
 {% capture my_tiles %}
 
 {% endcapture %}
@@ -515,6 +521,7 @@ https://64.media.tumblr.com/2cab9ecf3e58d42944ed8569aedd06c3/3a7010dcda4aea74-1d
   
   <summary>contents</summary>
 
+(Pz.Kpfw. VIII)
 </details>
 
 ### vehicle name
