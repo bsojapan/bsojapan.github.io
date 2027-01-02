@@ -295,6 +295,7 @@ https://64.media.tumblr.com/699d07dafa14a499f5421e8fd3647e9f/071eff4a82a5eb88-c4
   
   <summary>contents</summary>
 
+  prototype
   </details>
 
 #### TIGER I Early Type Heavy Tank
@@ -306,6 +307,7 @@ https://64.media.tumblr.com/41f27477523d98e0c61583a401cd729c/d9acbdbbbeb3d140-ce
 
   <summary>contents</summary>
 
+  Early type.
   </details>
 
 #### TIGER I Late Model Heavy Tank
