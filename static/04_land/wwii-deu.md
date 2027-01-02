@@ -284,7 +284,7 @@ In the Battle of France, they accounted for around 20% of the enemy forces, maki
 
 • VI号戦車 ティーガーI
 	• 制式化・配備： 1942年8月（量産開始・レニングラード戦線へ初配備）
-	• 開発開始： 1937年春（30トン級重戦車「DW」計画として開始、1941年5月に45トン級へ大幅変更）</details>
+	• 開発開始： 1937年春（30トン級重戦車「DW」計画として開始、1941年5月に45トン級へ大幅変更）
 
 #### TIGER Porsche-type prototype
 {% capture my_tiles %}
