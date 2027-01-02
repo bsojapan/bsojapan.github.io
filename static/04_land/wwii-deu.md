@@ -88,7 +88,8 @@ colum: [Tanks and combat vehicles in Germany as seen from the number of vehicles
   
   <summary>contents</summary>
   
-• Formalization and deployment: July 1934 (Mass production begins)
+• Sd.Kfz. 101  機関銃搭載の訓練・軽戦車
+⚫︎ Formalization and deployment: July 1934 (Mass production begins)
 • Development begins: Around 1930 (Secret development under the name of the agricultural tractor "Crane Tractor")
 The Panzer I was initially equipped with two MG 13 7.92mm machine guns (air-cooled machine guns using 25-round banana-shaped magazines, which were standard at the time of development).
 The Panzer I's turret was so small that only the upper body of a tank commander could fit inside.
@@ -125,7 +126,8 @@ In the Battle of France, they accounted for around 20% of the enemy forces, maki
   
   <summary>contents</summary>
 
-• Formalization and deployment: October 1935 (Mass production begins)
+• Sd.Kfz. 121	2cm機関砲搭載の軽戦車
+Formalization and deployment: October 1935 (Mass production begins)
 • Development begins: January 1934
 1936年から配備が始まったPanzer II は、スペイン内戦(1936--1939)に投入され、
 砲の威力不足と装甲の脆弱さを露呈する。砲は KwK 38 20mm L/55 を搭載。
@@ -162,7 +164,8 @@ In the Battle of France, they accounted for around 20% of the enemy forces, maki
   
   <summary>contents</summary>
 
-• 制式化・配備： 1937年10月（A型生産開始）
+• Sd.Kfz. 161	大戦全期を通じた主力中戦車
+⚫︎ 制式化・配備： 1937年10月（A型生産開始）
 • 開発開始： 1934年1月（支援戦車「B.W.」計画として開始）
 </details>
 
@@ -175,7 +178,7 @@ In the Battle of France, they accounted for around 20% of the enemy forces, maki
   
   <summary>contents</summary>
 
-
+Sd.Kfz. 141	大戦前期の主力中戦車
 </details>
 
 
@@ -282,7 +285,8 @@ In the Battle of France, they accounted for around 20% of the enemy forces, maki
   
   <summary>contents</summary>
 
-• VI号戦車 ティーガーI
+• Sd.Kfz. 181	初期は「Ausf. H1」、のちに「Ausf. E」へ変更
+VI号戦車 ティーガーI
 	• 制式化・配備： 1942年8月（量産開始・レニングラード戦線へ初配備）
 	• 開発開始： 1937年春（30トン級重戦車「DW」計画として開始、1941年5月に45トン級へ大幅変更）
 
@@ -394,7 +398,8 @@ A German main battle tank. The later model was manufactured and used in 1944-194
   
   <summary>contents</summary>
 
-• V号戦車 パンター
+• Sd.Kfz. 171	1944年2月以降は「Panzerkampfwagen Panther」と数字を省く指示が出された
+V号戦車 パンター
 	• 制式化・配備： 1943年1月（D型量産開始）・5月〜7月（クルスク戦へ実戦投入）
 	• 開発開始： 1941年11月（ソ連のT-34に対抗する新型中戦車計画）</details>
 </details>
@@ -465,7 +470,8 @@ https://64.media.tumblr.com/2cab9ecf3e58d42944ed8569aedd06c3/3a7010dcda4aea74-1d
   
   <summary>contents</summary>
 
-• VI号戦車B型 ティーガーII（ケーニヒスティーガー,キングティーガー）aki
+• Sd.Kfz. 182	別名「ケーニヒスティーガー（キングティーガー）」
+VI号戦車B型 ティーガーII（ケーニヒスティーガー,キングティーガー）aki
 	• 制式化・配備： 1944年1月（量産開始）・5月〜7月（実戦配備）
 	• 開発開始： 1942年8月
 </details>
@@ -513,7 +519,9 @@ https://64.media.tumblr.com/2cab9ecf3e58d42944ed8569aedd06c3/3a7010dcda4aea74-1d
   
   <summary>contents</summary>
 
-(Pz.Kpfw. VIII)
+⚫︎ 
+Sd.Kfz. 205	試作車2両のみ完成した超重戦車
+Pz.Kpfw. VIII)
 </details>
 
 ### 8.8 cm Flak 36 anti-aircraft gun
