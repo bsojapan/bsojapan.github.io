@@ -116,7 +116,7 @@ In the Battle of France, they accounted for around 20% of the enemy forces, maki
 
 
 
-  </details>
+</details>
 
 ### Panzerkampfwagen II 
 {% capture my_tiles %}
@@ -155,7 +155,6 @@ Panzer II (Panzerkampfwagen II) Variants Detailed Comparison
 | **Up-gunned Recon Prototype** | **Ausf. M (VK 13.05)** | 30 mm / 20 mm | ~4.63 × 2.48 × 2.21 m | 5 overlapping wheels *(slack track)* | Torsion bar *(Schachtellaufwerk)* | 180 hp *(Maybach HL 66 P)* | **1942**<br>*(Prototypes only)* | **4** | Enlarged hull/turret design intended to mount a 5cm KwK 39 gun in an open-topped turret; canceled and converted to Ausf. L. |
 
 (*Note:* All combat-deployed variants were armed with the **20 mm (2cm) L/55** autocannon—KwK 30 on Ausf. a–E, and KwK 38 on Ausf. F–L.)
-
 
 </details>
 
@@ -217,12 +216,12 @@ Panzer II (Panzerkampfwagen II) Variants Detailed Comparison
   
   <summary>contents</summary>
 
-• • I号対戦車自走砲（※初の本格的な対戦車自走砲）
+•  I号対戦車自走砲（※初の本格的な対戦車自走砲）
 	• 制式化・配備： 1940年3月（量産開始）
 	• 開発開始： 1939年後半（フランス戦に向けた急造計画）
 </details>
 
-### vehicle name
+### III
 {% capture my_tiles %}
 
 {% endcapture %}
@@ -234,9 +233,9 @@ Panzer II (Panzerkampfwagen II) Variants Detailed Comparison
 • III号突撃砲
 	• 制式化・配備： 1940年5月（A型配備開始）
 	• 開発開始： 1936年6月（歩兵支援用の装甲砲兵車両として開始）
-  </details>
+</details>
 
-### vehicle name
+### II Vison
 {% capture my_tiles %}
 
 {% endcapture %}
@@ -248,10 +247,10 @@ Panzer II (Panzerkampfwagen II) Variants Detailed Comparison
 • II号自走重歩兵砲（バイソン）
 	• 制式化・配備： 1941年後半
 	• 開発開始： 1940年後半（I号自走重歩兵砲の車体大型化改良）
-  </details>
+</details>
   
 1942年（独ソ戦激化・T-34ショックへの対応）
-### vehicle name
+### Marder II
 {% capture my_tiles %}
 
 {% endcapture %}
@@ -263,9 +262,9 @@ Panzer II (Panzerkampfwagen II) Variants Detailed Comparison
 • マルダーII（II号対戦車自走砲）
 	• 制式化・配備： 1942年4月（ソ連製76.2mm砲搭載型）／同年6月（ドイツ製7.5cm砲搭載型）
 	• 開発開始： 1941年12月
-  </details>
+</details>
 
-### vehicle name
+### Marder III
 {% capture my_tiles %}
 
 {% endcapture %}
@@ -277,7 +276,7 @@ Panzer II (Panzerkampfwagen II) Variants Detailed Comparison
 • マルダーIII（38(t)対戦車自走砲）
 	• 制式化・配備： 1942年4月（ソ連製76.2mm砲搭載型）／同年11月（ドイツ製7.5cm砲搭載型）
 	• 開発開始： 1941年12月
-  </details>
+</details>
 
 
 ### Panzerkampfwagen VI Tiger
@@ -297,29 +296,29 @@ Panzer II (Panzerkampfwagen II) Variants Detailed Comparison
 https://64.media.tumblr.com/699d07dafa14a499f5421e8fd3647e9f/071eff4a82a5eb88-c4/s1280x1920/da5c4deaacf9ce5d926d16491e826358f5ba32cb.jpg|https://www.tumblr.com/webcateyes/836326548895318016/tiger-porsche-type-prototype?source=share
 {% endcapture %}
 {% include multitile.html data=my_tiles size="150" %}
-<details markdown="1">
+  <details markdown="1">
   
   <summary>contents</summary>
 
-</details>
+  </details>
 
 #### TIGER I Early Type Heavy Tank
 {% capture my_tiles %}
 https://64.media.tumblr.com/41f27477523d98e0c61583a401cd729c/d9acbdbbbeb3d140-ce/s1280x1920/38a8012e99639068e37a62834e1914db5eaa042e.jpg|https://www.tumblr.com/webcateyes/836325185719287808/tiger-i-early-type-heavy-tank
 {% endcapture %}
 {% include multitile.html data=my_tiles size="150" %}
-<details markdown="1">
+  <details markdown="1">
 
   <summary>contents</summary>
 
-</details>
+  </details>
 
 #### TIGER I Late Model Heavy Tank
 {% capture my_tiles %}
 https://64.media.tumblr.com/90857ddf810c6cdd5f06d73bae6cd597/8508a0fe6e8007f5-5d/s1280x1920/241a2a6e3d8b8fccef63864532f7f12c275c1710.jpg|https://www.tumblr.com/webcateyes/836324730289242112/tiger-i-late-model-heavy-tank
 {% endcapture %}
 {% include multitile.html data=my_tiles size="150" %}
-<details markdown="1">
+  <details markdown="1">
   
   <summary>contents</summary>
 
@@ -327,7 +326,7 @@ A German main battle tank. The later model was manufactured and used in 1944-194
 
 - German ace tank commander Wittmann’s Tiger tank. He was eventually destroyed by an ambush with an M4 in his Yakut Tiger.
 - This is also a rare version. But what does this tank mean? It’s a parody of Japanese style. If you paint it red, it will move three times faster!
-</details>
+  </details>
 </details>
 
 ### III 42
@@ -342,10 +341,10 @@ A German main battle tank. The later model was manufactured and used in 1944-194
 • III号突撃榴弾砲42
 	• 制式化・配備： 1942年10月（量産開始）
 	• 開発開始： 1941年春
-  </details>
+</details>
 
 1943年（重戦車・本格駆逐戦車の登場）
-### vehicle name
+### IV Brumubea
 {% capture my_tiles %}
 
 {% endcapture %}
@@ -357,9 +356,9 @@ A German main battle tank. The later model was manufactured and used in 1944-194
 • ブルムベア（IV号突撃戦車）
 	• 制式化・配備： 1943年4月（量産開始）
 	• 開発開始： 1942年秋（スターリングラード戦の教訓による市街戦用車両）
-  </details>
+</details>
 
-### vehicle name
+### Pherunand / Elephant
 {% capture my_tiles %}
 
 {% endcapture %}
@@ -371,9 +370,9 @@ A German main battle tank. The later model was manufactured and used in 1944-194
 • フェルディナント（のちのエレファント重駆逐戦車）
 	• 制式化・配備： 1943年4月〜5月（ポルシェティーガーの車体を流用し改造・配備）
 	• 開発開始： 1942年11月
-  </details>
+</details>
 
-### vehicle name
+### Narseholn
 {% capture my_tiles %}
 
 {% endcapture %}
@@ -385,7 +384,7 @@ A German main battle tank. The later model was manufactured and used in 1944-194
 • ナースホルン（IV号対戦車自走砲 / ホルニッセ）
 	• 制式化・配備： 1943年2月（量産開始）・5月（配備）
 	• 開発開始： 1942年7月（8.8cm砲搭載の暫定自走砲として開発）
-  </details>
+</details>
 
 ### Panzerkampfwagen V Panther
 {% capture my_tiles %}
@@ -399,8 +398,9 @@ A German main battle tank. The later model was manufactured and used in 1944-194
 • V号戦車 パンター
 	• 制式化・配備： 1943年1月（D型量産開始）・5月〜7月（クルスク戦へ実戦投入）
 	• 開発開始： 1941年11月（ソ連のT-34に対抗する新型中戦車計画）</details>
+</details>
 
-### vehicle name
+### IV  
 {% capture my_tiles %}
 
 {% endcapture %}
@@ -412,10 +412,10 @@ A German main battle tank. The later model was manufactured and used in 1944-194
 • IV号突撃砲
 	• 制式化・配備： 1943年12月（生産開始）
 	• 開発開始： 1943年2月（空襲で破壊されたIII号突撃砲工場の代替生産用）
-  </details>
+</details>
 
 1944年〜1945年（大戦後期・防御戦の主力）
-### vehicle name
+### IV  Lung
 {% capture my_tiles %}
 
 {% endcapture %}
@@ -427,7 +427,7 @@ A German main battle tank. The later model was manufactured and used in 1944-194
 • IV号駆逐戦車（ラング含む）
 	• 制式化・配備： 1944年1月（48口径砲型生産開始）／同年8月（70口径長砲身型生産開始）
 	• 開発開始： 1942年9月
-  </details>
+</details>
 
 ### Jagdpanther heavy tank destroyer Heavy tank destroyer.
 {% capture my_tiles %}
@@ -441,9 +441,9 @@ https://64.media.tumblr.com/2cab9ecf3e58d42944ed8569aedd06c3/3a7010dcda4aea74-1d
 • ヤークトパンター（V号駆逐戦車）
 	• 制式化・配備： 1944年1月（生産開始）・6月（ノルマンディー戦線へ初配備）
 	• 開発開始： 1942年8月
-  </details>
+</details>
   
-  ### vehicle name
+  ### Hezzer
 {% capture my_tiles %}
 
 {% endcapture %}
@@ -455,7 +455,7 @@ https://64.media.tumblr.com/2cab9ecf3e58d42944ed8569aedd06c3/3a7010dcda4aea74-1d
 • ヘッツァー（軽駆逐戦車38(t)）
 	• 制式化・配備： 1944年4月（生産開始）・7月（実戦配備）
 	• 開発開始： 1943年12月（マルダー系の後継となる密閉式軽駆逐戦車）
-  </details>
+</details>
 
 ### Panzerkampfwagen VI Tiger Ausf.B 
 {% capture my_tiles %}
@@ -469,7 +469,7 @@ https://64.media.tumblr.com/2cab9ecf3e58d42944ed8569aedd06c3/3a7010dcda4aea74-1d
 • VI号戦車B型 ティーガーII（ケーニヒスティーガー,キングティーガー）aki
 	• 制式化・配備： 1944年1月（量産開始）・5月〜7月（実戦配備）
 	• 開発開始： 1942年8月
-  </details>
+</details>
 
 
 
@@ -477,7 +477,7 @@ https://64.media.tumblr.com/2cab9ecf3e58d42944ed8569aedd06c3/3a7010dcda4aea74-1d
 
 
 
-### vehicle name
+### JagdTiger 
 {% capture my_tiles %}
 
 {% endcapture %}
@@ -489,9 +489,9 @@ https://64.media.tumblr.com/2cab9ecf3e58d42944ed8569aedd06c3/3a7010dcda4aea74-1d
 • ヤークトティーガー（VI号駆逐戦車）
 	• 制式化・配備： 1944年7月（生産開始）・9月（部隊配備）
 	• 開発開始： 1943年2月
-	</details>
+</details>
 
-### vehicle name
+### Shutoumtiger
 {% capture my_tiles %}
 
 {% endcapture %}
@@ -503,7 +503,7 @@ https://64.media.tumblr.com/2cab9ecf3e58d42944ed8569aedd06c3/3a7010dcda4aea74-1d
 • シュトゥルムティーガー（38cm突撃臼砲）
 	• 制式化・配備： 1944年8月（損傷したティーガーIの車体を流用し改造・配備）
 	• 開発開始： 1943年8月
-	</details>
+</details>
 
 ### Panzerkampfwagen VIII Maus 
 {% capture my_tiles %}
