@@ -325,6 +325,8 @@ A German main battle tank. The later model was manufactured and used in 1944-194
   
 </details>
 
+</details>
+
 ### III 42
 {% capture my_tiles %}
 
