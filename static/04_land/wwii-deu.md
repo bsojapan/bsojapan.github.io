@@ -462,7 +462,7 @@ https://64.media.tumblr.com/2cab9ecf3e58d42944ed8569aedd06c3/3a7010dcda4aea74-1d
 	• 開発開始： 1943年12月（マルダー系の後継となる密閉式軽駆逐戦車）
   </details>
 
-### Panzerkampfwagen VI Tiger Australian.B 
+### Panzerkampfwagen VI Tiger Ausf.B 
 {% capture my_tiles %}
 
 {% endcapture %}
