@@ -114,8 +114,6 @@ In the Battle of France, they accounted for around 20% of the enemy forces, maki
 
 *(Note: Ausf. D and Ausf. E were never built. Total production across all Panzer I chassis variants, including command tanks (kl.Pz.Bef.Wg.) and training hulls, was approximately **2,000+ units**. Data verified via [Panzerworld - Pz.Kpfw. I](https://panzerworld.com "Panzerworld Panzer I") and [Tank Encyclopedia - Panzer I](https://tanks-encyclopedia.com "Tank Encyclopedia Panzer I").)*
 
-
-
 </details>
 
 ### Panzerkampfwagen II 
@@ -131,9 +129,6 @@ In the Battle of France, they accounted for around 20% of the enemy forces, maki
 • Development begins: January 1934
 1936年から配備が始まったPanzer II は、スペイン内戦(1936--1939)に投入され、
 砲の威力不足と装甲の脆弱さを露呈する。砲は KwK 38 20mm L/55 を搭載。
-
-
-Panzer II (Panzerkampfwagen II) Variants Detailed Comparison
 
 #### Panzer II (Panzerkampfwagen II) Variants Detailed Comparison
 
