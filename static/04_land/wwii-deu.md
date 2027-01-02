@@ -84,6 +84,7 @@ colum: [Tanks and combat vehicles in Germany as seen from the number of vehicles
 
 ## Vehicles
 
+1934年〜1939年（大戦勃発前・戦間期）
 ### Panzerkampfwagen I
 <details markdown="1">
   
