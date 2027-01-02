@@ -278,7 +278,6 @@ Panzer II (Panzerkampfwagen II) Variants Detailed Comparison
 	• 開発開始： 1941年12月
 </details>
 
-
 ### Panzerkampfwagen VI Tiger
 {% capture my_tiles %}
 
@@ -291,6 +290,7 @@ Panzer II (Panzerkampfwagen II) Variants Detailed Comparison
 • VI号戦車 ティーガーI
 	• 制式化・配備： 1942年8月（量産開始・レニングラード戦線へ初配備）
 	• 開発開始： 1937年春（30トン級重戦車「DW」計画として開始、1941年5月に45トン級へ大幅変更）</details>
+
 #### TIGER Porsche-type prototype
 {% capture my_tiles %}
 https://64.media.tumblr.com/699d07dafa14a499f5421e8fd3647e9f/071eff4a82a5eb88-c4/s1280x1920/da5c4deaacf9ce5d926d16491e826358f5ba32cb.jpg|https://www.tumblr.com/webcateyes/836326548895318016/tiger-porsche-type-prototype?source=share
@@ -327,6 +327,7 @@ A German main battle tank. The later model was manufactured and used in 1944-194
 - German ace tank commander Wittmann’s Tiger tank. He was eventually destroyed by an ambush with an M4 in his Yakut Tiger.
 - This is also a rare version. But what does this tank mean? It’s a parody of Japanese style. If you paint it red, it will move three times faster!
   </details>
+  
 </details>
 
 ### III 42
