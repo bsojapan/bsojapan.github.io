@@ -101,8 +101,7 @@ However, due to development delays, it was deployed in combat during the Spanish
 
 In the Battle of France, they accounted for around 20% of the enemy forces, making them a major force in the fighting. However, in Operation Balsarossa a year later, Soviet tanks suffered heavy losses due to the weather and other factors. With only 13mm of armor, they became easy targets for Soviet anti-tank rifles and 45mm anti-tank guns, and more than half of the vehicles deployed were destroyed or disabled between the summer and autumn of 1941. Furthermore, their small undercarriage could not withstand muddy conditions and harsh winters, and many vehicles were abandoned due to breakdowns. The few surviving vehicles were withdrawn from frontline armored divisions between the end of 1941 and the beginning of 1942. After that, they were used for maintaining order in occupied territories (suppressing partisans), for training, or converted into self-propelled guns (such as the Marder I and Bison I) or ammunition carriers by removing their turrets, thus ending their role as tanks.
 
-
-Panzer I (Panzerkampfwagen I) Variants Detailed Comparison
+#### Panzer I (Panzerkampfwagen I) Variants Detailed Comparison
 
 | Variant Type | Ausf. | Armor (Front / Side & Rear) | Hull Dimensions (L × W × H) | Road Wheels (per side) | Suspension | Engine Output | Introduction & Main Theaters | Approx. Production | Key Features & Notes |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -136,8 +135,7 @@ Panzer I (Panzerkampfwagen I) Variants Detailed Comparison
 
 Panzer II (Panzerkampfwagen II) Variants Detailed Comparison
 
-
-### Panzer II (Panzerkampfwagen II) Variants Detailed Comparison
+#### Panzer II (Panzerkampfwagen II) Variants Detailed Comparison
 
 | Variant Type | Ausf. | Armor (Front / Side & Rear) | Hull Dimensions (L × W × H) | Road Wheels (per side) | Suspension | Engine Output | Introduction & Main Theaters | Approx. Production | Key Features & Notes |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
