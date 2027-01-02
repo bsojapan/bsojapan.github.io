@@ -7,6 +7,8 @@ image_back: "/assets/images/p_wall_ground.jpg"
 
 Military Tank
 
+
+
 <details markdown="1">
   
   <summary>index</summary>
@@ -186,7 +188,7 @@ Panzer II (Panzerkampfwagen II) Variants Detailed Comparison
 </details>
 
 
-### Panzer 35(t)  
+### Panzerkampfwagen 35(t)  
 {% capture my_tiles %}
 
 {% endcapture %}
@@ -197,7 +199,7 @@ Panzer II (Panzerkampfwagen II) Variants Detailed Comparison
 
 </details>
 
-### Panzer 38(t)
+### Panzerkampfwagen 38(t)
 {% capture my_tiles %}
 
 {% endcapture %}
@@ -281,7 +283,7 @@ Panzer II (Panzerkampfwagen II) Variants Detailed Comparison
   </details>
 
 
-### vehicle name
+### Panzerkampfwagen VI Tiger
 {% capture my_tiles %}
 
 {% endcapture %}
@@ -390,7 +392,7 @@ A German main battle tank. The later model was manufactured and used in 1944-194
 	• 開発開始： 1942年7月（8.8cm砲搭載の暫定自走砲として開発）
   </details>
 
-### vehicle name
+### Panzerkampfwagen V Panther
 {% capture my_tiles %}
 
 {% endcapture %}
@@ -460,7 +462,7 @@ https://64.media.tumblr.com/2cab9ecf3e58d42944ed8569aedd06c3/3a7010dcda4aea74-1d
 	• 開発開始： 1943年12月（マルダー系の後継となる密閉式軽駆逐戦車）
   </details>
 
-### vehicle name
+### Panzerkampfwagen VI Tiger Australian.B 
 {% capture my_tiles %}
 
 {% endcapture %}
@@ -469,7 +471,7 @@ https://64.media.tumblr.com/2cab9ecf3e58d42944ed8569aedd06c3/3a7010dcda4aea74-1d
   
   <summary>contents</summary>
 
-• VI号戦車B型 ティーガーII（キングティーガー）
+• VI号戦車B型 ティーガーII（ケーニヒスティーガー,キングティーガー）aki
 	• 制式化・配備： 1944年1月（量産開始）・5月〜7月（実戦配備）
 	• 開発開始： 1942年8月
   </details>
